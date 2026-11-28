@@ -1,6 +1,45 @@
 {
-  "catalogVersion": 268,
+  "catalogVersion": 269,
   "patches": [
+    {
+      "id": "attack-on-titan-3",
+      "gameName": "Attack on Titan 3",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Attack on Titan oyun serisinin muhteşem finalinde hikâyeyi başından sonuna kadar yaşayın. Geliştirilmiş ODM mekaniği, serinin en heyecan verici ve estetik dövüş deneyimini sunuyor.",
+      "genres": [
+        "Aksiyon",
+        "Açık dünya",
+        "Hikâye odaklı",
+        "Anime",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-11-29",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2916700
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "marvel-s-spider-man-remastered",
       "gameName": "Marvel’s Spider-Man Remastered",
