@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 267,
+  "catalogVersion": 268,
   "patches": [
+    {
+      "id": "marvel-s-spider-man-remastered",
+      "gameName": "Marvel’s Spider-Man Remastered",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "Marvel’s Spider-Man Remastered tamamı Claude ile çevrildi keyifli oyunlar",
+      "about": "Marvel’s Spider-Man Remastered’ın aksiyon dolu orijinal hikâyesinde, Peter Parker ile Spider-Man’in dünyaları çarpışıyor. Marvel’ın New York şehrindeki büyük suçlarla ve simgesel kötü karakterlerle savaşan, deneyimli bir Peter Parker olarak oynayın.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Açık dünya",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-11-29",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1817070
+      },
+      "package": {
+        "url": null,
+        "size": 12785318,
+        "sha256": "eece0c3beb6b459362f45f398525c04987d20d9c6b6f68e8a61c7555e4accc37",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/marvel-s-spider-man-remastered-v1.0/marvel-s-spider-man-remastered-1.0.mfp",
+          "size": 12785542,
+          "sha256": "424cef27812631110cb68a050794f71d5f2800a23499dbf88b6767a67b39a6bb"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "arkheron",
       "gameName": "Arkheron",
