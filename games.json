@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 271,
+  "catalogVersion": 272,
   "patches": [
     {
       "id": "naruto-shippuden-ultimate-ninja-storm-4",
@@ -4899,7 +4899,7 @@
       "id": "once-human-mobil",
       "gameName": "Once Human Mobil",
       "title": "Mobil Türkçe Yama",
-      "version": "1.3",
+      "version": "1.4",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -4916,7 +4916,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-10-28",
+      "updatedAt": "2026-11-29",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -4931,12 +4931,12 @@
       },
       "package": {
         "url": null,
-        "size": 125968888,
-        "sha256": "fe329498ebba6dce20f6d15e5e159f1b3bd9e108a9f9016a01db77039db87ed1",
+        "size": 156887716,
+        "sha256": "31d141132a2000a55d79ff6a3f6c0b431516b392523bbbe3616d66f3e6880594",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-mobil-v1.3/once-human-mobil-1.3.mfp",
-          "size": 125970840,
-          "sha256": "a4aa3841fc84c54f78c99382385c36fa036890ab2d01de6ee612b7aeb6fbce99"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-mobil-v1.4/once-human-mobil-1.4.mfp",
+          "size": 156890132,
+          "sha256": "457b2cf3b7ddefdf7a60828a4cc926e50490f0641d743b4a332086dc2e3f3094"
         }
       },
       "installer": null,
