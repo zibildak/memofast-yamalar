@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 272,
+  "catalogVersion": 273,
   "patches": [
+    {
+      "id": "the-night-games-collection",
+      "gameName": "The Night Games Collection",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bu koleksiyon, sizi izole yerlerde ve sıradan görünen işlerde geçen gizemli olaylara götürür, gece temalı sürükleyici deneyimler sunar. Her oyun, birden fazla sonuca ve unutulmaz anlara sahip, benzersiz, seçim odaklı hikayeler içerir.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Korku",
+        "Simülasyon",
+        "Nişancı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-11-29",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3337050
+      },
+      "package": {
+        "url": null,
+        "size": 35666056,
+        "sha256": "e5f24d7ffc9167dfc4034314734bc128cced7099ead5dbad58cbe7c65ba0362d",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-night-games-collection-v1.0/the-night-games-collection-1.0.mfp",
+          "size": 35666632,
+          "sha256": "d2d052db3d10eaca5e04cd1d9efa905721837172fe622a40785d152ad833dac3"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "naruto-shippuden-ultimate-ninja-storm-4",
       "gameName": "NARUTO SHIPPUDEN Ultimate Ninja STORM 4",
