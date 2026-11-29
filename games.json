@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 269,
+  "catalogVersion": 270,
   "patches": [
+    {
+      "id": "aethus",
+      "gameName": "AETHUS",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Hikâyenin her zaman daha derine inmek için bir neden sunduğu bu yukarıdan aşağıya bakış açılı bilimkurgu hayatta kalma-üretim oyununda yüzeyde modüler İleri Karakolunuzu inşa ederken maden çıkarmak ve yüzlerce eşya üretmek, değerli taşlar aramak, kaynakları rafine etmek ve hidroponik bitkiler yetiştirmek için geniş bir yeraltı dünyasını keşfedin.",
+      "genres": [
+        "Macera",
+        "Hayatta kalma",
+        "İnşa etme",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-11-29",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2541530
+      },
+      "package": {
+        "url": null,
+        "size": 1869895,
+        "sha256": "8878ef5a2466b8aead2799936c2860fede1c1dac06d4a2df4f086f2e49c3ff85",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/aethus-v1.0/aethus-1.0.mfp",
+          "size": 1869943,
+          "sha256": "bae037184752c548539b07d0dc878218a498c96c99225fa9255cfd373245faa5"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "attack-on-titan-3",
       "gameName": "Attack on Titan 3",
