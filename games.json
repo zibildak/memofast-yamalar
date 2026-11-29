@@ -1,6 +1,57 @@
 {
-  "catalogVersion": 270,
+  "catalogVersion": 271,
   "patches": [
+    {
+      "id": "naruto-shippuden-ultimate-ninja-storm-4",
+      "gameName": "NARUTO SHIPPUDEN Ultimate Ninja STORM 4",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "NARUTO SHIPPUDEN Ultimate Ninja STORM 4 tam çeviri yapıldı %100 claude çeviri",
+      "about": "Beğeniyle karşılanan STORM serisinin son yapıtı seni renkli ve nefes kesici bir yolculuğa çıkaracak. Tamamıyla yenilenen savaş sisteminden faydalan ve NARUTO SHIPPUDEN Ultimate Ninja STORM serisinde bugüne kadar gördüğün en destansı savaşlara katıl!",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Açık dünya",
+        "Hikâye odaklı",
+        "Dövüş",
+        "Anime",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-11-29",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 349040
+      },
+      "package": {
+        "url": null,
+        "size": 3010404,
+        "sha256": "4fd9063015b96db1f579169a27c9a459ae0fa1ffd20f66c688b90867f2b31a46",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/naruto-shippuden-ultimate-ninja-storm-4-v1.0/naruto-shippuden-ultimate-ninja-storm-4-1.0.mfp",
+          "size": 3010468,
+          "sha256": "33b719bbf2124a38c3424e5a85fca7fdac59695ca2937c5eedd2b13d68791f1b"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "aethus",
       "gameName": "AETHUS",
