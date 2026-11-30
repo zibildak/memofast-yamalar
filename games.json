@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 273,
+  "catalogVersion": 274,
   "patches": [
+    {
+      "id": "lost-camp",
+      "gameName": "Lost Camp",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Annenizin ölümünden sonra, başka seçeneğiniz kalmadığında elinizdeki tek işi alırsınız: dağlarda ıssız bir kamp alanını korumak ve bakımını yapmak. Ancak sessiz bir yer gibi görünen bu yer, her şeyi değiştirecek gizemleri saklıyor.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-11-30",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4476390
+      },
+      "package": {
+        "url": null,
+        "size": 879238,
+        "sha256": "75cc0f0c7d0af56af789f8ccb6e1fc55f21522880bd0c552ded8304752bebea4",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/lost-camp-v1.0/lost-camp-1.0.mfp",
+          "size": 879270,
+          "sha256": "1d20de5360a725cba70d6601fa98e283a859f6c62c9901338aea03d11c3c4271"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "the-night-games-collection",
       "gameName": "The Night Games Collection",
