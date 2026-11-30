@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 274,
+  "catalogVersion": 275,
   "patches": [
+    {
+      "id": "my-child-new-beginnings",
+      "gameName": "My Child New Beginnings",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-03T19:38:25.175524Z",
+      "freeKey": "mTXidmQpq6RSWaUjEMoZWW0wovkxmEHd96TWC7RfnvE=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Çocuğum Yeni Başlangıçlar, günlük yaşamda büyümeyi deneyimlediğiniz bir ebeveynlik simülatörüdür. Sizin ve çocuğunuzun yaşadığı bir dizi travmatik olaydan sonra artık Norveç'in yeni bir bölgesinde hayatı birlikte yeniden inşa edeceksiniz.",
+      "genres": [
+        "Simülasyon",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-11-30",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2669450
+      },
+      "package": {
+        "url": null,
+        "size": 31097814,
+        "sha256": "bd3c82beaffc78c8da547854105a2e3f54832522f7fdd9ca83ed2021e08142cb",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/my-child-new-beginnings-v1.0/my-child-new-beginnings-1.0.mfp",
+          "size": 31098310,
+          "sha256": "a68c48bb98b8c8005fdb49f4b6071c2363b2bb96c81e9ebce4779f5805944a49"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "lost-camp",
       "gameName": "Lost Camp",
