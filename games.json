@@ -1,6 +1,55 @@
 {
-  "catalogVersion": 276,
+  "catalogVersion": 277,
   "patches": [
+    {
+      "id": "zero-mass",
+      "gameName": "Zero Mass",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-03T21:54:21.3269681Z",
+      "freeKey": "qp2FZeNmqFwCAGpODihuLpO5N0OlIhACsm9opXfqCkU=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Büyük asteroitleri kesinlikle hiçbir şeye dönüştürün! Prosedürel olarak oluşturulan uzay kayalarını %100'den %0'a çıkarın, kırın ve parçalara ayırın. Bu tatmin edici uzay madenciliği artımlı oyununda değerli kaynakları toplayın, madencilik geminizi yükseltin, dronları konuşlandırın ve operasyonunuzu otomatikleştirin.",
+      "genres": [
+        "Aksiyon",
+        "Simülasyon",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-01",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5504190
+      },
+      "package": {
+        "url": null,
+        "size": 929940,
+        "sha256": "185b87c0447c4e6673111d9ed063071e43ac056d3a9dfe7eb2b08876ea2810c8",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/zero-mass-v1.0/zero-mass-1.0.mfp",
+          "size": 929972,
+          "sha256": "294c74ee1cf3b67642f794ac01218f91b08d2f38c3c56714932f2063d5d21500"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "astronomics",
       "gameName": "Astronomics",
