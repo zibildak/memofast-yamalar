@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 277,
+  "catalogVersion": 278,
   "patches": [
+    {
+      "id": "darwin-s-paradox",
+      "gameName": "Darwin's Paradox",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-03T22:38:28.7271148Z",
+      "freeKey": "vnjoaf89fP/0AaA/KIhga0RmHmapm51XOaU1ge5gjpA=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Darwin ahtapotu ile unutulmaz bir maceraya dalin.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Bulmaca",
+        "Platform"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-01",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2989180
+      },
+      "package": {
+        "url": null,
+        "size": 110239,
+        "sha256": "b1ddaa4c02a71de572bee4e74dc9ac9dceca6a4aef9c532cf377678890763d7f",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/darwin-s-paradox-v1.0/darwin-s-paradox-1.0.mfp",
+          "size": 110271,
+          "sha256": "fdd043e21c3121956382d9cd00c81b645b0e37ddf70713f020a8e7fbeb52f621"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "zero-mass",
       "gameName": "Zero Mass",
