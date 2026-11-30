@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 275,
+  "catalogVersion": 276,
   "patches": [
+    {
+      "id": "astronomics",
+      "gameName": "Astronomics",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-03T20:02:28.0069548Z",
+      "freeKey": "Ob/ho+GTrSTg+pa5cw5Oh6ZMtHHtPNTPteYMSbhqU3Y=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Asteroit kuşağına hoş geldiniz. Yapılan iş tehlikeli, asteroitler geçici ve Dünya aşırı derecede pahalı. Otomatik madencilik operasyonları oluşturun, sözleşmeleri tamamlayın ve evinize dönüş yolunu kazanın.",
+      "genres": [
+        "Strateji",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-11-30",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1975520
+      },
+      "package": {
+        "url": null,
+        "size": 307967,
+        "sha256": "172bfdf3a37542502a01878735cc6b1885ab8e849e49b3a02a5a49e45fbab691",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/astronomics-v1.0/astronomics-1.0.mfp",
+          "size": 307999,
+          "sha256": "9f30e3a171d0f3bf79ae9511818adc1ad398436c9fba79ebdac13ca2c3fd9ef1"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "my-child-new-beginnings",
       "gameName": "My Child New Beginnings",
