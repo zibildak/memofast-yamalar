@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 286,
+  "catalogVersion": 287,
   "patches": [
+    {
+      "id": "hela-of-mice-magic",
+      "gameName": "Hela of Mice & Magic",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bu büyüleyici üç boyutlu eşli macera oyununda dünyayı cesur küçük bir farenin gözlerinden gör. Kuzey İsveç'ten ilham alan manzaraları keşfet, bulmacaları çöz ve iç açıcı hikâye anlatımı ile güzel doğanın iç içe geçtiği bir diyarda iyilik için mücadele et.",
+      "genres": [
+        "Macera",
+        "Açık dünya",
+        "Bulmaca",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-01",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3161310
+      },
+      "package": {
+        "url": null,
+        "size": 3321737,
+        "sha256": "acd95c90d887af5a14d0901ba3ca42c9d5204e02d64a846ac863b6bf2416dbea",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/hela-of-mice-magic-v1.0/hela-of-mice-magic-1.0.mfp",
+          "size": 3321817,
+          "sha256": "34bb8ef8e107aefd0d74d65a736c789848b045c775e1d2b69e56967c4f239409"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "honeycomb-the-world-beyond",
       "gameName": "Honeycomb The World Beyond",
