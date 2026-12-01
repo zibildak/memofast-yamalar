@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 281,
+  "catalogVersion": 282,
   "patches": [
     {
       "id": "craftopia",
@@ -1175,7 +1175,7 @@
       "id": "soulframe-dublaj",
       "gameName": "Soulframe",
       "title": "Türkçe Yama",
-      "version": "1.4",
+      "version": "1.5",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -1208,12 +1208,12 @@
       },
       "package": {
         "url": null,
-        "size": 86807930,
-        "sha256": "b59fc07d7ee63f5b9fe9d973e2ec2c08ed606312d1da0f408afd67391fc428ad",
+        "size": 86808391,
+        "sha256": "999df0e03a5324d35cd75ec049bb32ad434c1f24bee7ebd3015c8c2533defee9",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-dublaj-v1.4/soulframe-dublaj-1.4.mfp",
-          "size": 86809274,
-          "sha256": "f24eba511688fec1d18befd20f38ffc788f8a795a88d342f5fb89183c567a6d5"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-dublaj-v1.5/soulframe-dublaj-1.5.mfp",
+          "size": 86809735,
+          "sha256": "6a6155e4700076f865c1afde94fb873d25d73225a8db8411b8be950f78347d7f"
         }
       },
       "installer": {
