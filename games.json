@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 287,
+  "catalogVersion": 288,
   "patches": [
     {
       "id": "hela-of-mice-magic",
@@ -993,7 +993,7 @@
       "id": "grand-theft-auto-v-enhanced",
       "gameName": "Grand Theft Auto V Enhanced",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -1011,7 +1011,7 @@
         "Çok oyunculu"
       ],
       "warning": "Rockstar Launcher'da Ayarlar → Grand Theft Auto V Enhanced → \"BattlEye'ı etkinleştir\" seçeneğini kapat sonra yamayı kur",
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-12-01",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -1024,12 +1024,12 @@
       },
       "package": {
         "url": null,
-        "size": 38502979,
-        "sha256": "b51b07f311fe82c1b98419124aa03df6b28b6f708f2c6e635fd93ab81c534347",
+        "size": 38521718,
+        "sha256": "d74a036b1cc00dac4f5c12f270f4cd288af5ed517101d39f57d62b4542a88bc2",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/grand-theft-auto-v-enhanced-v1.0/grand-theft-auto-v-enhanced-1.0.mfp",
-          "size": 38503587,
-          "sha256": "ef733a37e11518c11bfa4b7ac354a9c62de56e79f37c1d6ae56d6c1c4e8af7a5"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/grand-theft-auto-v-enhanced-v1.1/grand-theft-auto-v-enhanced-1.1.mfp",
+          "size": 38522326,
+          "sha256": "420205558ba411a37c51af66dc70dfab956cf93fa9f85b8448c8ae1f86e38d9b"
         }
       },
       "installer": {
