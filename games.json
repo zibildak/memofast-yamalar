@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 285,
+  "catalogVersion": 286,
   "patches": [
     {
       "id": "honeycomb-the-world-beyond",
@@ -653,7 +653,7 @@
       "id": "convrgence",
       "gameName": "CONVRGENCE",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -666,7 +666,7 @@
         "Nişancı"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-01",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -679,12 +679,12 @@
       },
       "package": {
         "url": null,
-        "size": 22218484,
-        "sha256": "3c337b84ca376beb0673176b53d5fbaf1b0be1e99ceb21a0066bfdccbaca1a42",
+        "size": 22333915,
+        "sha256": "83b047f0fbbb3732fbfc7efea363024f60ccbc5ced880c78fa0978d363ecfbbf",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/convrgence-v1.0/convrgence-1.0.mfp",
-          "size": 22218852,
-          "sha256": "73d27cd911b1f58b4a1b17e32ce66ba8ffb15849ffb459728853a80525605775"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/convrgence-v1.1/convrgence-1.1.mfp",
+          "size": 22334283,
+          "sha256": "a98912f00b2e399e097d727c7ee776b555fc3f930b528cccab54072d6a7ed4e7"
         }
       },
       "installer": {
