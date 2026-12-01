@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 278,
+  "catalogVersion": 279,
   "patches": [
     {
       "id": "darwin-s-paradox",
@@ -1130,7 +1130,7 @@
       "id": "soulframe-dublaj",
       "gameName": "Soulframe",
       "title": "Türkçe Yama",
-      "version": "1.2",
+      "version": "1.3",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -1146,7 +1146,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-01",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -1163,12 +1163,12 @@
       },
       "package": {
         "url": null,
-        "size": 86806638,
-        "sha256": "4166c98c5cbdb09da24b8bdf93d83219438d19c52416ac10e4be6db3967e9e47",
+        "size": 86807478,
+        "sha256": "447edb53dea0ae769f04721ee6f3a56b55296c301c8d01701270789f2b94c9d3",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-dublaj-v1.2/soulframe-dublaj-1.2.mfp",
-          "size": 86807982,
-          "sha256": "513ea69e7dbcbde629aa75e14f797b31c3cfebe10314be90892ce4d23d8dbf9d"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-dublaj-v1.3/soulframe-dublaj-1.3.mfp",
+          "size": 86808822,
+          "sha256": "a0c9b9f5a546e770bf00558c4d37562da0feb7e699f02ac8793fc6f308233579"
         }
       },
       "installer": {
