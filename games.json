@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 282,
+  "catalogVersion": 283,
   "patches": [
     {
       "id": "craftopia",
@@ -14,7 +14,16 @@
       "color": "#26352C",
       "description": "",
       "about": "Craftopia sesleri Atelier serisi müziklerini yaratan Tatsuya Yano tarafından besteleniyor.",
-      "genres": [],
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Hayatta kalma",
+        "Açık dünya",
+        "İnşa etme",
+        "Anime",
+        "Çok oyunculu"
+      ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
       "updatedAt": "2026-12-01",
       "comingSoon": false,
@@ -25,7 +34,7 @@
       },
       "detect": {
         "mustExist": [],
-        "steamAppId": 1412690
+        "steamAppId": 1307550
       },
       "package": {
         "url": null,
