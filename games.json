@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 284,
+  "catalogVersion": 285,
   "patches": [
+    {
+      "id": "honeycomb-the-world-beyond",
+      "gameName": "Honeycomb The World Beyond",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Honeycomb: The World Beyond, uzaylı gezegeni Sota7'de geçen bir bilimkurgu hayatta kalma macerasıdır. Üs inşa edip aletler üreterek ortama uyum sağla. Biyomları keşfet, gizemleri çözmek ve insanlığın geleceğini kurtarmak için biyomühendisliği kullan.",
+      "genres": [
+        "Hayatta kalma",
+        "Açık dünya",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-01",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1510440
+      },
+      "package": {
+        "url": null,
+        "size": 3419400,
+        "sha256": "8f0565e87a9ca64ac393d17f35bba64ac6e71d2d89095cb6c64abfa0df79e4b4",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/honeycomb-the-world-beyond-v1.0/honeycomb-the-world-beyond-1.0.mfp",
+          "size": 3419480,
+          "sha256": "8ad58b4470602543418b32ce3182226daed24c16c83a12e8769c72f7a389fdc7"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "craftopia",
       "gameName": "Craftopia",
