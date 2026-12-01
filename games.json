@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 289,
+  "catalogVersion": 290,
   "patches": [
     {
       "id": "deer-boy",
@@ -6478,13 +6478,13 @@
       "id": "where-winds-meet",
       "gameName": "Where Winds Meet",
       "title": "Türkçe Yama",
-      "version": "1.5",
+      "version": "1.6",
       "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
       "description": "Where Winds Meet son gelen güncelleme dahil tüm oyun metni türkçeye çevrildi",
-      "about": "",
+      "about": "Eski Çin'de geçen bir açık dünya aksiyon-macera RPG oyununa adım atın. Mütevazı bir köy gezgininden imparatorluk başkentinin kılıç ustasına yükselirken kendi kimliğinizin sırlarını ortaya çıkarın. Bu özgür wuxia dünyasında dövüş sanatlarını öğrenin ve bir kahraman ya da kargaşa getiren biri olarak ününüzü artırın.",
       "genres": [
         "Macera",
         "RPG",
@@ -6494,7 +6494,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-01",
       "comingSoon": false,
       "changelog": [
         {
@@ -6516,12 +6516,12 @@
       },
       "package": {
         "url": null,
-        "size": 512617839,
-        "sha256": "3d3ef764bb88f0454b248e692487388b2c81aaaa9818ad82bea65375bb1cd1fc",
+        "size": 469511488,
+        "sha256": "a29986be19716b37cc9896a2618ecea7b1b37ec5ebd5997a5675cceaec423602",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/where-winds-meet-v1.5/where-winds-meet-1.5.mfp",
-          "size": 512625679,
-          "sha256": "e8ecc94db16fca7479cd92033734beb3a7147b50696403c23c2f6d85cd1e0439"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/where-winds-meet-v1.6/where-winds-meet-1.6.mfp",
+          "size": 469518672,
+          "sha256": "0aa9b9ac4ae8dec58f2158af24bb72d47845967c56258f597c4b14758c23a050"
         }
       },
       "installer": null,
