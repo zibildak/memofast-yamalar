@@ -1,6 +1,51 @@
 {
-  "catalogVersion": 279,
+  "catalogVersion": 280,
   "patches": [
+    {
+      "id": "craftopia",
+      "gameName": "Craftopia",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-04T09:06:10.3154975Z",
+      "freeKey": "nh0LqAQYj+EN9lfU7GskKDHN/7WN1h5+H9u+GVfuttE=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Craftopia sesleri Atelier serisi müziklerini yaratan Tatsuya Yano tarafından besteleniyor.",
+      "genres": [],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-01",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1412690
+      },
+      "package": {
+        "url": null,
+        "size": 67321767,
+        "sha256": "207863e1dee3d2d1f7cfd9fe1731456d80dd2bdff7adef08fa8e913420b8324d",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/craftopia-v1.0/craftopia-1.0.mfp",
+          "size": 67322823,
+          "sha256": "eeaa76c6648015018bae22ef75508f7d9673c8dc0f68c67a09bcdc1c0446d9c3"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "darwin-s-paradox",
       "gameName": "Darwin's Paradox",
