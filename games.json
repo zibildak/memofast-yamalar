@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 288,
+  "catalogVersion": 289,
   "patches": [
+    {
+      "id": "deer-boy",
+      "gameName": "Deer & Boy",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-04T19:12:26.5887215Z",
+      "freeKey": "iDXs8TZENdlMxt3Pc23lt5qcwrDrpa+2F1/j/9aGLfw=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Evden kaçan bir çocuk, kayıp bir geyik yavrusuyla tanışır ve birlikte sessiz, tehlikeli bir dünyaya girerler. Bulmacaları çöz ve tehlikelere yakalanma. Çelimsiz yavru, güçlü bir geyiğe dönüşecek ve yalnız yapamadıklarını onunla yapmayı öğreneceksin.",
+      "genres": [
+        "Macera",
+        "Bulmaca",
+        "Hikâye odaklı",
+        "Platform"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-01",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1803140
+      },
+      "package": {
+        "url": null,
+        "size": 50947447,
+        "sha256": "bdb2d9a27a224ad633c8d4f8d76998029f0f7b419a09efed339482dbedc9dd25",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/deer-boy-v1.0/deer-boy-1.0.mfp",
+          "size": 50948247,
+          "sha256": "3ad9bada951cb72c768cfe779413786f47c2e20b254cda2bec26861b8bbdb529"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "hela-of-mice-magic",
       "gameName": "Hela of Mice & Magic",
