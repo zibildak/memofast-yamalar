@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 283,
+  "catalogVersion": 284,
   "patches": [
     {
       "id": "craftopia",
@@ -13,7 +13,7 @@
       "hero": null,
       "color": "#26352C",
       "description": "",
-      "about": "Craftopia sesleri Atelier serisi müziklerini yaratan Tatsuya Yano tarafından besteleniyor.",
+      "about": "Craftopia, Japonya'da yapılan yepyeni çok oyunculu hayatta kalma aksiyon oyunudur. Bu oyunu geliştirmek için avcılık, çiftçilik, hack-and-slash, inşa etme, otomasyon gibi eğlenceli bulduğumuz birçok özelliği bir araya getirdik.",
       "genres": [
         "Aksiyon",
         "Macera",
