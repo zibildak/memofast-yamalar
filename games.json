@@ -1,6 +1,54 @@
 {
-  "catalogVersion": 292,
+  "catalogVersion": 293,
   "patches": [
+    {
+      "id": "scrapscrap",
+      "gameName": "SCRAPSCRAP",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-05T13:14:04.4894193Z",
+      "freeKey": "Rv3BONCDDSX2wuQ4sAGo65qsI2UIXhd1+RbsiHOM2cI=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Sen, tüm insanlığın çöplerini temizlemek için geride bırakılmış bir robotsun. Çöpleri parça parça ayırın ve bunları aletlere, yükseltmelere ve bir sürü yardımcı robota dönüştürün. Bu fizik tabanlı artımlı oyunda tüm çöpleri toplayın ve gezegeni eski hâline getirin. Tek başınıza oynayın veya en fazla 2 arkadaşınızı davet edin.",
+      "genres": [
+        "Simülasyon",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-02",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5279840
+      },
+      "package": {
+        "url": null,
+        "size": 663052,
+        "sha256": "174bd44e2f515bee5b20ecfc9ded854f50a539a60a486d12b0b363ebec1fe75d",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/scrapscrap-v1.0/scrapscrap-1.0.mfp",
+          "size": 663084,
+          "sha256": "2a7d79414e3d06f0b6c704072ab79affb5cbc78d7cf4fbcf698d37082010dad0"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "schedule-i",
       "gameName": "Schedule I",
