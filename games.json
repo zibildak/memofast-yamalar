@@ -1,6 +1,58 @@
 {
-  "catalogVersion": 291,
+  "catalogVersion": 292,
   "patches": [
+    {
+      "id": "schedule-i",
+      "gameName": "Schedule I",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-05T13:04:51.9211808Z",
+      "freeKey": "PLP+V238APWDH12gguDYLvdJJGHa/PwmHwFxiOuqzZE=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Küçük çaplı bir uyuşturucu satıcısından mafya babasına kadar - Hyland Point'in sefil şehrinde çeşitli uyuşturucular üretin ve dağıtın. Mülkler, işletmeler, çalışanlar ve daha fazlasıyla imparatorluğunuzu genişletin.",
+      "genres": [
+        "Aksiyon",
+        "Simülasyon",
+        "Strateji",
+        "Açık dünya",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-02",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3164500
+      },
+      "package": {
+        "url": null,
+        "size": 9225420,
+        "sha256": "c92369fd031282ffcc5f504829967f73b5acad2d2fee1c2bfdc3afc18e65861c",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.0/schedule-i-1.0.mfp",
+          "size": 9225580,
+          "sha256": "84f657b742aaecdc1ed9cd9fa6adc2c82c8f856d365c1d663e62d7caf738d44f"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "alone-at-sea",
       "gameName": "Alone at Sea",
