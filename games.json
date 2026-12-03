@@ -1,6 +1,54 @@
 {
-  "catalogVersion": 293,
+  "catalogVersion": 294,
   "patches": [
+    {
+      "id": "geometry-dash",
+      "gameName": "Geometry Dash",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-06T10:45:19.6359422Z",
+      "freeKey": "F771TyR6xxR8lF/I8hbxOO90UxOc1rWPfRoQkG4BFVQ=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bu ritim tabanlı aksiyon platform oyununda tehlikelerin arasından zıplayarak ve uçarak geçin!",
+      "genres": [
+        "Korku",
+        "Platform"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-03",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 322170
+      },
+      "package": {
+        "url": null,
+        "size": 1267032,
+        "sha256": "f6a0c4afb3755fa606135c6b8b3c4f76a126de0a9e8ac1f4c561940b6e2553d0",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/geometry-dash-v1.0/geometry-dash-1.0.mfp",
+          "size": 1267080,
+          "sha256": "fcbae08ef982c643767c494ad842cca6c1eb8cff03208c0150457ce64b76c0ea"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "scrapscrap",
       "gameName": "SCRAPSCRAP",
