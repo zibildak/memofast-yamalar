@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 296,
+  "catalogVersion": 297,
   "patches": [
+    {
+      "id": "dumb-ways-to-build",
+      "gameName": "Dumb Ways to Build",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-06T20:36:50.4349552Z",
+      "freeKey": "e2quDf6KSkWc+QvPXqWZd5EXnJjLcv6pBxm6d5OpX+k=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Dumb Ways to Build kaos dolu, fizik temelli bir eşli inşa oyunudur. Arkadaşlarınla ekibini kur ve tehlikeli inşaat işlerine gir. Eksiksiz teçhizat ve sıfır bilgiyle birlikte çalışarak ileri giden yolu inşa edin veya denerken canınızdan olun!",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Platform",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-03",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4412320
+      },
+      "package": {
+        "url": null,
+        "size": 83134,
+        "sha256": "9a306e1bc1f1fcbe1b0740c035064d8c3a066d13f7ceff404b329af707870fdd",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dumb-ways-to-build-v1.0/dumb-ways-to-build-1.0.mfp",
+          "size": 83166,
+          "sha256": "61c820a000e861ca74e8fd80da69c0e61318b3fd2ed913e2c735c6799aa797cf"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "freestyle-football-2",
       "gameName": "FreeStyle Football 2",
@@ -563,8 +607,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-03T20:02:28.0069548Z",
-      "freeKey": "Ob/ho+GTrSTg+pa5cw5Oh6ZMtHHtPNTPteYMSbhqU3Y=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
