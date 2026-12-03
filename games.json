@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 295,
+  "catalogVersion": 296,
   "patches": [
+    {
+      "id": "freestyle-football-2",
+      "gameName": "FreeStyle Football 2",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-06T19:52:57.3068055Z",
+      "freeKey": "cJTs9fRZ0Jn4qRLq8zEVdh0dHoi6vkwrTeU06wmUlMU=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Freestyle Football 2, hızlı tempolu, 5v5 maça dayalı çevrimiçi çok oyunculu bir futbol oyunudur. Her pozisyonun benzersiz bir rolü vardır ve takımınızla birlikte zafere ulaşmak için çeşitli strateji ve becerilerden yararlanacaksınız. Şık oyun ve benzersiz karakterler sahayı bir sahneye dönüştürüyor.",
+      "genres": [
+        "Aksiyon",
+        "Spor",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-03",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4004820
+      },
+      "package": {
+        "url": null,
+        "size": 1772278,
+        "sha256": "4d9ad75ae1cff6fef5b9a3e935f71d42873333af0941c264412a9e91e77596bb",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/freestyle-football-2-v1.0/freestyle-football-2-1.0.mfp",
+          "size": 1772326,
+          "sha256": "b6db527696300899cc9d65e8d99e13e030a0f3a52bb9ea448d9e7d262818dd31"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "fantasy-blacksmith-simulator",
       "gameName": "Fantasy Blacksmith Simulator",
@@ -562,8 +605,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-03T19:38:25.175524Z",
-      "freeKey": "mTXidmQpq6RSWaUjEMoZWW0wovkxmEHd96TWC7RfnvE=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
