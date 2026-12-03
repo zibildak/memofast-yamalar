@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 294,
+  "catalogVersion": 295,
   "patches": [
+    {
+      "id": "fantasy-blacksmith-simulator",
+      "gameName": "Fantasy Blacksmith Simulator",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bu samimi fantezi simülatöründe bir Usta Demirci olun. Atölyenizi onarın, sihirli silahlar ve zırhlar dövün, takılar yapın ve güçlü eşyaları efsunlayın. Tek başınıza veya arkadaşlarınızla co-op modunda keyfini çıkarın.",
+      "genres": [
+        "Simülasyon",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-03",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4461460
+      },
+      "package": {
+        "url": null,
+        "size": 101721,
+        "sha256": "066bf4644cbdf0582e7d384eeb64b8e220947cc0491a091a0a6d7a3b38bccf3a",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/fantasy-blacksmith-simulator-v1.0/fantasy-blacksmith-simulator-1.0.mfp",
+          "size": 101753,
+          "sha256": "844db36fd308cbe4ae514af7496536bc2c2c3a56524f060571102a78cf7886dc"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "geometry-dash",
       "gameName": "Geometry Dash",
