@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 301,
+  "catalogVersion": 302,
   "patches": [
     {
       "id": "dumb-ways-to-build",
@@ -6412,7 +6412,7 @@
       "id": "aion-2",
       "gameName": "Aion 2",
       "title": "Türkçe Yama",
-      "version": "1.14",
+      "version": "1.15",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -6427,7 +6427,7 @@
         "Çok oyunculu"
       ],
       "warning": "Yamayı yapma süreci oyunda doğru yapılmışmı tüm süreci lütfen Discort sohbet veya Youtube videosu altına belirtin çalıştı veya şu hatayı aldım diye.",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-06",
       "comingSoon": false,
       "changelog": [
         {
@@ -6449,12 +6449,12 @@
       },
       "package": {
         "url": null,
-        "size": 8194442,
-        "sha256": "63e69f01baebeb752e080e4638dbb88d1fb0b6f382a745fe380a611b100a47e0",
+        "size": 68608925,
+        "sha256": "8720792997bd25686343494794ce124f38d645379af71bd526dc53d7581fb530",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/aion-2-v1.14/aion-2-1.14.mfp",
-          "size": 8194586,
-          "sha256": "b0e72f0b17b4d8bd2c0da8b753b2abb99353e61f35801809fb5338fcdf4e33c3"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/aion-2-v1.15/aion-2-1.15.mfp",
+          "size": 68609997,
+          "sha256": "8ed91ebb249bbebaf16e0b04c709c826fac1775a8baf4548e34a87da681f0e28"
         }
       },
       "installer": null,
