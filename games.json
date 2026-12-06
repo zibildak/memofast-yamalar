@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 298,
+  "catalogVersion": 299,
   "patches": [
     {
       "id": "dumb-ways-to-build",
@@ -225,7 +225,7 @@
       "id": "schedule-i",
       "gameName": "Schedule I",
       "title": "Türkçe Yama",
-      "version": "1.1",
+      "version": "1.2",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -254,12 +254,12 @@
       },
       "package": {
         "url": null,
-        "size": 9225281,
-        "sha256": "977c4ab1ed2d4c4f19f4fb727e33025d27edd22d2d1264d0fa3a584e7b54e94b",
+        "size": 9201815,
+        "sha256": "e3203c769a6ae1515ac25a423b67879141c423e8176e80658611a35825aeed00",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.1/schedule-i-1.1.mfp",
-          "size": 9225441,
-          "sha256": "2ea3ed9f592a8c8dfea0649779e6dad8fbb88b56c498191e44592df0e16e5768"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.2/schedule-i-1.2.mfp",
+          "size": 9201975,
+          "sha256": "6ab60389b3eede94256a31dac0c5807fb455bb9bc274defd4c548e4be666aa64"
         }
       },
       "installer": {
