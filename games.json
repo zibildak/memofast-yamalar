@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 306,
+  "catalogVersion": 307,
   "patches": [
     {
       "id": "hunger",
@@ -223,7 +223,7 @@
       "id": "scrapscrap",
       "gameName": "SCRAPSCRAP",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -235,7 +235,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-06",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -248,12 +248,12 @@
       },
       "package": {
         "url": null,
-        "size": 663052,
-        "sha256": "174bd44e2f515bee5b20ecfc9ded854f50a539a60a486d12b0b363ebec1fe75d",
+        "size": 665453,
+        "sha256": "cf2b0385e09140b2c85e7582be24a41925778e13d8818d02bbf3f4703dcc5d83",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/scrapscrap-v1.0/scrapscrap-1.0.mfp",
-          "size": 663084,
-          "sha256": "2a7d79414e3d06f0b6c704072ab79affb5cbc78d7cf4fbcf698d37082010dad0"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/scrapscrap-v1.1/scrapscrap-1.1.mfp",
+          "size": 665485,
+          "sha256": "3b973c9fd45eb19f76eec15c23c69bf96391e31d0059a65b70fce152ba686338"
         }
       },
       "installer": {
