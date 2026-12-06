@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 305,
+  "catalogVersion": 306,
   "patches": [
+    {
+      "id": "hunger",
+      "gameName": "Hunger",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-09T19:19:31.1700888Z",
+      "freeKey": "lZQL565DFm/F3czh/fRd0H7SnL+nj4LOi9vAOzHO71M=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "HUNGER, RYO ögeleri barındıran, PvPvE birinci şahıs korku extraction shooter ve slasher oyunudur. Bacterium sonrasını yaşayan Napolyon dönemi Avrupası'nda hayatta kal. Kendine dünyaya adım atacak, görevler tamamlayacak, yağmalayacak, savaşacak ve zafer kazanacak benzersiz bir hayatta kalan seç.",
+      "genres": [
+        "Aksiyon",
+        "Korku",
+        "Nişancı",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-06",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1752080
+      },
+      "package": {
+        "url": null,
+        "size": 2093038,
+        "sha256": "9d149701d0c1e92c2fb56b6aa563ca9dbe45eeba053629fbd92499763f4e8462",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/hunger-v1.0/hunger-1.0.mfp",
+          "size": 2093086,
+          "sha256": "afdf2f00bb02dc30b87c3e71229675d2f799b40b86b6a689faf7ef4ac7e8776f"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "dumb-ways-to-build",
       "gameName": "Dumb Ways to Build",
