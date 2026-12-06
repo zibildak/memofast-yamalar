@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 304,
+  "catalogVersion": 305,
   "patches": [
     {
       "id": "dumb-ways-to-build",
@@ -6566,7 +6566,7 @@
       "id": "once-human",
       "gameName": "Once Human",
       "title": "Türkçe Yama",
-      "version": "1.11",
+      "version": "1.12",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -6583,7 +6583,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-11",
+      "updatedAt": "2026-12-06",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -6598,11 +6598,11 @@
       "package": {
         "url": null,
         "size": 11315300,
-        "sha256": "d48e34b677ad50c184791cc4556f6eb3cd8c1135e958000986f1828c4e2d0ffc",
+        "sha256": "adfd7648d701493eb0ab0449d2bb1c4609babc663d9763c6189a91226a6c534b",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-v1.11/once-human-1.11.mfp",
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-v1.12/once-human-1.12.mfp",
           "size": 11315492,
-          "sha256": "f208e000a86dcf9467f1cb4caa8321b8b11e4e0c11f7602d2e6dfed053660c81"
+          "sha256": "179ad6f04677471e8ca715afbe841d8845cc39671a552f86c077f83817f91890"
         }
       },
       "installer": null,
