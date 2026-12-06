@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 308,
+  "catalogVersion": 309,
   "patches": [
     {
       "id": "hunger",
@@ -51,8 +51,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-06T20:36:50.4349552Z",
-      "freeKey": "e2quDf6KSkWc+QvPXqWZd5EXnJjLcv6pBxm6d5OpX+k=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -267,7 +265,7 @@
       "id": "schedule-i",
       "gameName": "Schedule I",
       "title": "Türkçe Yama",
-      "version": "1.4",
+      "version": "1.5",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -299,9 +297,9 @@
         "size": 9261031,
         "sha256": "30bb0939fb90fbaefc8eb37ab5e0ab022d1c1062303812ca0e2718987c97705b",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.4/schedule-i-1.4.mfp",
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.5/schedule-i-1.5.mfp",
           "size": 9261191,
-          "sha256": "dda47eab794a9d4c9ce2e0f93ccc2168c72bb380a9b71bad63cd9f2dc0db766b"
+          "sha256": "acea728aa02e12f3f11cc999e067a1af85c2a8acd39c2589f05a6cc3d1e64470"
         }
       },
       "installer": {
