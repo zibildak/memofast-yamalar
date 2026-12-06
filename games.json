@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 299,
+  "catalogVersion": 300,
   "patches": [
     {
       "id": "dumb-ways-to-build",
@@ -259,7 +259,7 @@
         "sealed": {
           "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.2/schedule-i-1.2.mfp",
           "size": 9201975,
-          "sha256": "6ab60389b3eede94256a31dac0c5807fb455bb9bc274defd4c548e4be666aa64"
+          "sha256": "381410626efc9f4c6e40340d5813df6c02ef2468267883ca437e7062742a7271"
         }
       },
       "installer": {
