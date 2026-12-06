@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 297,
+  "catalogVersion": 298,
   "patches": [
     {
       "id": "dumb-ways-to-build",
@@ -135,8 +135,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-06T10:45:19.6359422Z",
-      "freeKey": "F771TyR6xxR8lF/I8hbxOO90UxOc1rWPfRoQkG4BFVQ=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -183,8 +181,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-05T13:14:04.4894193Z",
-      "freeKey": "Rv3BONCDDSX2wuQ4sAGo65qsI2UIXhd1+RbsiHOM2cI=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -229,10 +225,8 @@
       "id": "schedule-i",
       "gameName": "Schedule I",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
-      "freeUntil": "2026-12-05T13:04:51.9211808Z",
-      "freeKey": "PLP+V238APWDH12gguDYLvdJJGHa/PwmHwFxiOuqzZE=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -247,7 +241,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-06",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -260,12 +254,12 @@
       },
       "package": {
         "url": null,
-        "size": 9225420,
-        "sha256": "c92369fd031282ffcc5f504829967f73b5acad2d2fee1c2bfdc3afc18e65861c",
+        "size": 9225281,
+        "sha256": "977c4ab1ed2d4c4f19f4fb727e33025d27edd22d2d1264d0fa3a584e7b54e94b",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.0/schedule-i-1.0.mfp",
-          "size": 9225580,
-          "sha256": "84f657b742aaecdc1ed9cd9fa6adc2c82c8f856d365c1d663e62d7caf738d44f"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.1/schedule-i-1.1.mfp",
+          "size": 9225441,
+          "sha256": "2ea3ed9f592a8c8dfea0649779e6dad8fbb88b56c498191e44592df0e16e5768"
         }
       },
       "installer": {
@@ -283,8 +277,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-05T12:48:57.45172Z",
-      "freeKey": "/LGJ9cr0bBGg+wpHTMMW2mNFuOfXU0crIhKuwegEojE=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -333,8 +325,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-04T19:12:26.5887215Z",
-      "freeKey": "iDXs8TZENdlMxt3Pc23lt5qcwrDrpa+2F1/j/9aGLfw=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -460,8 +450,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-04T09:06:10.3154975Z",
-      "freeKey": "nh0LqAQYj+EN9lfU7GskKDHN/7WN1h5+H9u+GVfuttE=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -514,8 +502,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-03T22:38:28.7271148Z",
-      "freeKey": "vnjoaf89fP/0AaA/KIhga0RmHmapm51XOaU1ge5gjpA=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -558,8 +544,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-03T21:54:21.3269681Z",
-      "freeKey": "qp2FZeNmqFwCAGpODihuLpO5N0OlIhACsm9opXfqCkU=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
