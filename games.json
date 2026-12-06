@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 300,
+  "catalogVersion": 301,
   "patches": [
     {
       "id": "dumb-ways-to-build",
@@ -6063,7 +6063,7 @@
       "id": "dragon-shelter",
       "gameName": "Dragon Shelter",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -6074,7 +6074,7 @@
         "Simülasyon"
       ],
       "warning": "3 gün ücretsiz kullanılabilir",
-      "updatedAt": "2026-10-05",
+      "updatedAt": "2026-12-06",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -6089,11 +6089,11 @@
       "package": {
         "url": null,
         "size": 160714,
-        "sha256": "30ca9320546ae7dd69b8e8f6381b04523df39538dd6502933c3571719e13c99a",
+        "sha256": "c0a214f1d2fccd72d6659ff8e02bd09251a4721b512f380e109f52fb8dd2b8f4",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dragon-shelter-v1.0/dragon-shelter-1.0.mfp",
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dragon-shelter-v1.1/dragon-shelter-1.1.mfp",
           "size": 160746,
-          "sha256": "4026a907e2783948741833ccd5830ea93c26dff8382a8545f701199953fd44b2"
+          "sha256": "034deeb8eb310ebfa48be8cc85fbb881b174c8e8d3eea44bb105f5a9b7044ecb"
         }
       },
       "installer": null,
