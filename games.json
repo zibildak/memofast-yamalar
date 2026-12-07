@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 309,
+  "catalogVersion": 310,
   "patches": [
     {
       "id": "hunger",
@@ -582,7 +582,7 @@
       "id": "zero-mass",
       "gameName": "Zero Mass",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -595,7 +595,7 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-07",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -608,12 +608,12 @@
       },
       "package": {
         "url": null,
-        "size": 929940,
-        "sha256": "185b87c0447c4e6673111d9ed063071e43ac056d3a9dfe7eb2b08876ea2810c8",
+        "size": 871529,
+        "sha256": "528384bdfe4941607759297d9710346f557310ac1ea3f540f7c4021e458fe4fd",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/zero-mass-v1.0/zero-mass-1.0.mfp",
-          "size": 929972,
-          "sha256": "294c74ee1cf3b67642f794ac01218f91b08d2f38c3c56714932f2063d5d21500"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/zero-mass-v1.1/zero-mass-1.1.mfp",
+          "size": 871561,
+          "sha256": "b3e9615ddf50467018efcb6d31149ebfbc6f526c49c60f36cca9c255fe5e0d86"
         }
       },
       "installer": {
