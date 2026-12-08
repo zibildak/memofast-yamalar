@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 314,
+  "catalogVersion": 315,
   "patches": [
     {
       "id": "corner-cutters",
@@ -6914,7 +6914,7 @@
       "id": "where-winds-meet",
       "gameName": "Where Winds Meet",
       "title": "Türkçe Yama",
-      "version": "1.6",
+      "version": "1.7",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -6930,7 +6930,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-09",
       "comingSoon": false,
       "changelog": [
         {
@@ -6952,12 +6952,12 @@
       },
       "package": {
         "url": null,
-        "size": 469511488,
-        "sha256": "a29986be19716b37cc9896a2618ecea7b1b37ec5ebd5997a5675cceaec423602",
+        "size": 320361994,
+        "sha256": "1017a7d1402f6b2a4f74ab0efc5178511833abbd9c29ff659078a9211fab5bc7",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/where-winds-meet-v1.6/where-winds-meet-1.6.mfp",
-          "size": 469518672,
-          "sha256": "0aa9b9ac4ae8dec58f2158af24bb72d47845967c56258f597c4b14758c23a050"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/where-winds-meet-v1.7/where-winds-meet-1.7.mfp",
+          "size": 320366906,
+          "sha256": "619b899862ced017bcc659b9be0974bd6dfe0ddac45e0a80df00afb5f1a1a0af"
         }
       },
       "installer": null,
