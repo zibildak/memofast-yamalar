@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 313,
+  "catalogVersion": 314,
   "patches": [
+    {
+      "id": "corner-cutters",
+      "gameName": "Corner Cutters",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Korner için iyi bir mücadele vermeyi seven insanlar için yukarıdan aşağıya yarış. Yapay zeka sürücüleri savunma yapıyor ve hata yapıyor. Lastikler sıcakken en iyi şekilde aşınır ve kavrama sağlar. Hat üzerinde lastik birikiyor ve değişen hava koşullarında, arabaların gittiği yerde pist kuruyor. En iyi kontrol cihazıyla oynanır. Bir sezon yarışın veya çevrimiçi olun.",
+      "genres": [
+        "Yarış",
+        "Spor",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5406740
+      },
+      "package": {
+        "url": null,
+        "size": 4739556,
+        "sha256": "e024f94e5b5a22a9bf49beb17150244ce7a3caabee84c9a84ce04499902b37eb",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/corner-cutters-v1.0/corner-cutters-1.0.mfp",
+          "size": 4739652,
+          "sha256": "0049566410e0306304c96027cb9cd1a32922d9a2b51dbf584f4dae799d08be58"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "dumpster-gang",
       "gameName": "Dumpster Gang",
