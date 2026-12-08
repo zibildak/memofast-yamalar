@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 311,
+  "catalogVersion": 312,
   "patches": [
     {
       "id": "hunger",
@@ -1916,7 +1916,7 @@
       "gameName": "Embers of the Uncrowned",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1940,10 +1940,14 @@
         "steamAppId": 3767660
       },
       "package": {
-        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/embers-of-the-uncrowned-v1.0/embers-of-the-uncrowned-1.0.zip",
+        "url": null,
         "size": 4554277,
         "sha256": "c1d56d0096beca660b7ce87cc59e92579b39a7411d944a497624121c24a19540",
-        "sealed": null
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/embers-of-the-uncrowned-v1.0/embers-of-the-uncrowned-1.0.mfp",
+          "size": 4554373,
+          "sha256": "edf3e8fb1a47d8016d9e749853f843393318236cce7bd981ba2655e91d6a513e"
+        }
       },
       "installer": null,
       "mobile": null
