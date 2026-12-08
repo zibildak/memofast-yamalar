@@ -1,6 +1,51 @@
 {
-  "catalogVersion": 312,
+  "catalogVersion": 313,
   "patches": [
+    {
+      "id": "dumpster-gang",
+      "gameName": "Dumpster Gang",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-11T22:32:36.9311632Z",
+      "freeKey": "2pgG6mtm4NY/ZgHpq/xNH9oLULLFO814m/w1KJr8rx0=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "1-4 oyunculu bu kaotik ortak sanal alanda haylaz rakunlardan oluşan bir çete olarak oynayın. Saçma görevleri tamamlayın, taşıyabileceğiniz her şeyi çalın ve çetenizi parmaklıklar ardına atmaya kararlı amansız bir İmha Ediciyi zekanızla alt edin.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Simülasyon",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2870790
+      },
+      "package": {
+        "url": null,
+        "size": 787986,
+        "sha256": "5d48f8fdebd8703a2e28848a8d11759d4852baf2b57803d76e8e676dcf5c20f9",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dumpster-gang-v1.0/dumpster-gang-1.0.mfp",
+          "size": 788018,
+          "sha256": "b60b50d0c2a4e17788412e4bfe3936bad60b6aeeda4c3d90b5d1f6c741d2ba25"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "hunger",
       "gameName": "Hunger",
