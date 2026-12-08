@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 310,
+  "catalogVersion": 311,
   "patches": [
     {
       "id": "hunger",
@@ -1928,8 +1928,8 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-18",
-      "comingSoon": true,
+      "updatedAt": "2026-12-08",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1940,9 +1940,9 @@
         "steamAppId": 3767660
       },
       "package": {
-        "url": null,
-        "size": 0,
-        "sha256": "",
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/embers-of-the-uncrowned-v1.0/embers-of-the-uncrowned-1.0.zip",
+        "size": 4554277,
+        "sha256": "c1d56d0096beca660b7ce87cc59e92579b39a7411d944a497624121c24a19540",
         "sealed": null
       },
       "installer": null,
