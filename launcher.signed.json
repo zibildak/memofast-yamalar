@@ -1,4 +1,4 @@
 {
-  "data": "{\r\n  \"version\": \"1.0.27\",\r\n  \"notes\": [\r\n    \"Oylama sistemi geldi oyunları oylayarak haftanın oyununu seçebilirsiniz\"\r\n  ],\r\n  \"url\": \"https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.27.exe\",\r\n  \"sha256\": \"81511fbac4f139eb7ab4cadc90a1f7c846c6e22ac01ca1401f42a91ee3b5f172\",\r\n  \"size\": 83932593,\r\n  \"mandatory\": true,\r\n  \"publishedAt\": \"2026-11-29\"\r\n}",
-  "sig": "Dppaeys2Y0FWfXzgS1+K4wgP0p31IFjGggOlElLlv4act/BivjHoDQe6COvo41X5PY81ufVQuha9wOMabkfW7w=="
+  "data": "{\r\n  \"version\": \"1.0.28\",\r\n  \"notes\": [\r\n    \"Güvenlik eklentileri\",\r\n    \"Birkaç küçük düzeltme\"\r\n  ],\r\n  \"url\": \"https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.28.exe\",\r\n  \"sha256\": \"ed3531634da40fdbce6ba55abc356bc1e9ecae34845a47b245ad85aa2236672b\",\r\n  \"size\": 83933608,\r\n  \"mandatory\": true,\r\n  \"publishedAt\": \"2026-12-08\"\r\n}",
+  "sig": "jcVwDWWNbaWU3Y7qioU/izGXT71LTla/qvVpAUYGFNtYdVhrghj7xyxKjaR3e7YBj3t7j3TRKI9k7P8AWvCrfw=="
 }
