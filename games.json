@@ -1,6 +1,55 @@
 {
-  "catalogVersion": 315,
+  "catalogVersion": 316,
   "patches": [
+    {
+      "id": "defilade",
+      "gameName": "Defilade",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-11T23:39:49.1483158Z",
+      "freeKey": "2i2Rd4vs6tdmnqJVEXLN4ViQtZtjfzJDenwJ9Iuhifg=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Defilade, daha önce hiç görülmemiş bir akıllı yapay zeka asker sistemini türe getiren iddialı bir gerçek zamanlı strateji oyunudur. Günümüzde geçen oyunda, gelişmiş siper savaşlarından şehir çatışmalarına ve çöl düzlüklerine kadar savaşan üç grup (Batı, Doğu ve İsyancılar) bulunuyor.",
+      "genres": [
+        "Strateji",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5246700
+      },
+      "package": {
+        "url": null,
+        "size": 14816695,
+        "sha256": "0597bf4e2ff7d2c828f4d9210042534735406ce3f26df30e90e7bbfa74e904ba",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/defilade-v1.0/defilade-1.0.mfp",
+          "size": 14816951,
+          "sha256": "ab08053096751f58d43d2b164c27772294798abbd914e4f4b61efc835bc268d8"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "corner-cutters",
       "gameName": "Corner Cutters",
