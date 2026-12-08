@@ -1,11 +1,12 @@
 {
-  "version": "1.0.27",
+  "version": "1.0.28",
   "notes": [
-    "Oylama sistemi geldi oyunları oylayarak haftanın oyununu seçebilirsiniz"
+    "Güvenlik eklentileri",
+    "Birkaç küçük düzeltme"
   ],
-  "url": "https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.27.exe",
-  "sha256": "81511fbac4f139eb7ab4cadc90a1f7c846c6e22ac01ca1401f42a91ee3b5f172",
-  "size": 83932593,
+  "url": "https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.28.exe",
+  "sha256": "ed3531634da40fdbce6ba55abc356bc1e9ecae34845a47b245ad85aa2236672b",
+  "size": 83933608,
   "mandatory": true,
-  "publishedAt": "2026-11-29"
+  "publishedAt": "2026-12-08"
 }
