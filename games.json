@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 319,
+  "catalogVersion": 320,
   "patches": [
+    {
+      "id": "apple-crumble",
+      "gameName": "Apple Crumble",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-12T16:51:48.0871088Z",
+      "freeKey": "4Uj5HAHfoh0KkY1itPQ/D2D/86nOTPlimROwvIsXC2U=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bugün büyükannenizin 84. doğum günü ve aileniz... tuhaf davranıyor. Çok geç olmadan gerçeği anlayabilecek misiniz? Duck Detective'in yaratıcılarından ürkütücü ve keyifli yeni bir gizem draması.",
+      "genres": [
+        "Macera",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4110770
+      },
+      "package": {
+        "url": null,
+        "size": 12461906,
+        "sha256": "9bf0365a1a68d58c27174c046d99216a319ce77849f2377bd2376d7fc4369d1a",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/apple-crumble-v1.0/apple-crumble-1.0.mfp",
+          "size": 12462114,
+          "sha256": "acd0ec193ca069df5c88b60f2b450debd9564db5a7c2f6aae6e254d11f0c58cb"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "unfriendly-friend",
       "gameName": "Unfriendly Friend",
