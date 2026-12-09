@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 323,
+  "catalogVersion": 324,
   "patches": [
+    {
+      "id": "moomin-midsummer-madness",
+      "gameName": "Moomin Midsummer Madness",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-12T19:45:17.749826Z",
+      "freeKey": "NOyND6tq/uhdtyrWGpkkm4SVJOPE93Q6EIQj34d1hK4=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Moomin Vadisi'nde yaz ortası yaklaşırken aniden gelen bir sel Moominleri sürükler! Tove Jansson'ın sevilen Mumintroller ailesine ve arkadaşlarına gizemli bir yüzen tiyatroda neşe ve yaramazlık dolu bir macerada katılın.",
+      "genres": [
+        "Macera",
+        "Bulmaca",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4463520
+      },
+      "package": {
+        "url": null,
+        "size": 44984598,
+        "sha256": "cf2970a32063bd2fa8a78efa0a196a6e4fbc197dea60cddd77527be366feba3a",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/moomin-midsummer-madness-v1.0/moomin-midsummer-madness-1.0.mfp",
+          "size": 44985302,
+          "sha256": "a9b31b8cd0d11837cf5c081ff495911f58cb35a4c2e7cf40d79036d15dd5e353"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "sloppy-forgeries",
       "gameName": "Sloppy Forgeries",
@@ -402,8 +445,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-09T19:19:31.1700888Z",
-      "freeKey": "lZQL565DFm/F3czh/fRd0H7SnL+nj4LOi9vAOzHO71M=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
