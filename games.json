@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 321,
+  "catalogVersion": 322,
   "patches": [
+    {
+      "id": "dinghai-the-ocean-pillar",
+      "gameName": "Dinghai The Ocean Pillar",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-12T17:15:05.0134561Z",
+      "freeKey": "mPCOPMDA0d9oyjTq4TTdF6bNFsT6G1AM7lyUStSHsmA=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Dinghai: The Ocean Pillar, kadim tanrıların, iblislerin ve unutulmuş güçlerin çarpıştığı Dağlar ve Denizler Klasikleri'nin efsanevi dünyasında geçen bir aksiyon RPG-roguelike oyunudur.",
+      "genres": [
+        "Aksiyon",
+        "RPG"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4542740
+      },
+      "package": {
+        "url": null,
+        "size": 2810563,
+        "sha256": "f841a8269abdd2944a0a56df0865ae71b33478eeae4e3b72cc1d127e10fc9ae5",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dinghai-the-ocean-pillar-v1.0/dinghai-the-ocean-pillar-1.0.mfp",
+          "size": 2810627,
+          "sha256": "15b5801a0ca44ffd04b374457e97c66e95e5c487e5fd68c4d8aca48332b8ec59"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "cozy-game-restoration",
       "gameName": "Cozy Game Restoration",
