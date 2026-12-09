@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 324,
+  "catalogVersion": 325,
   "patches": [
+    {
+      "id": "sid-meier-s-civilization-vi",
+      "gameName": "Sid Meier's Civilization VI",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Civilization VI, dünyanızla etkileşim kurmanın, imparatorluğunuzu daha fazla genişletmenin, kültürünüzü geliştirmenin ve zamana meydan okuyan bir uygarlık inşa etmek üzere tarihin en büyük liderleriyle mücadele etmenin yeni yollarını sunuyor.",
+      "genres": [
+        "Simülasyon",
+        "Strateji",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-10",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 289070
+      },
+      "package": {
+        "url": null,
+        "size": 2196033,
+        "sha256": "f4feab4398ce811dce356a326e6558e5124e6e943f891c62f824761f65ec8820",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sid-meier-s-civilization-vi-v1.0/sid-meier-s-civilization-vi-1.0.mfp",
+          "size": 2196097,
+          "sha256": "cafe17d5221956f17c435d4bdd2ac84c18f2c7cfdd6bbfdeb1e4d740379ced9e"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "moomin-midsummer-madness",
       "gameName": "Moomin Midsummer Madness",
