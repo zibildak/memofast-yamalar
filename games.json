@@ -1,6 +1,57 @@
 {
-  "catalogVersion": 318,
+  "catalogVersion": 319,
   "patches": [
+    {
+      "id": "unfriendly-friend",
+      "gameName": "Unfriendly Friend",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-12T13:11:13.080069Z",
+      "freeKey": "ORuWYfXzkTGbKvonsHwpAKipt9rFuN+97syAqBhB6XA=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Arkadaşlarınızla terk edilmiş St. Mercy Hastanesi'nde bir maceraya çıkın ve sırlarını ortaya çıkarın. Arkadaşlarınızı kurtarabilir misiniz ya da en azından kendinizi bekleyen dehşetten kurtarabilir misiniz?",
+      "genres": [
+        "Macera",
+        "RPG",
+        "Korku",
+        "Bulmaca",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2938980
+      },
+      "package": {
+        "url": null,
+        "size": 2056969,
+        "sha256": "f55e441487306bb60a7ca714c726afbe4e2ed546220516a5cfb4093758930916",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/unfriendly-friend-v1.0/unfriendly-friend-1.0.mfp",
+          "size": 2057017,
+          "sha256": "44fa40d9b18e1c0b077b34569f18fd1f6a989abbeca53a1c4fbbf4f0e569c231"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "the-last-caretaker",
       "gameName": "The Last Caretaker",
