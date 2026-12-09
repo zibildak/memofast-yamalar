@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 320,
+  "catalogVersion": 321,
   "patches": [
+    {
+      "id": "cozy-game-restoration",
+      "gameName": "Cozy Game Restoration",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-12T17:01:32.0979382Z",
+      "freeKey": "u79+J31TM3tAS+HAXuar1pBXLJHI8Oh+/HDG5vpvjZI=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Cozy Game Restoration, unutulmuş video oyunu kartuşlarını nazikçe hayata döndürdüğünüz sakinleştirici bir simülatördür. Ambalaj kâğıdını yırtın, eski çıkartmaları soyun, kiri temizleyin ve tozlu eserleri değerli koleksiyon parçalarına dönüştürün. Baskı veya başarısızlık yok, sadece anıları geri getirmenin sessiz keyfi var.",
+      "genres": [
+        "Simülasyon"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3581230
+      },
+      "package": {
+        "url": null,
+        "size": 2767456,
+        "sha256": "d99c93bcff9d0d267a6e591595a0e3ac10082c670c5cb61428f02865880a2d87",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/cozy-game-restoration-v1.0/cozy-game-restoration-1.0.mfp",
+          "size": 2767520,
+          "sha256": "39d1c258e73340c0c9cd63cc3682d5bcb32ee8d024ef6ba2bf812a6a2f1c3830"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "apple-crumble",
       "gameName": "Apple Crumble",
