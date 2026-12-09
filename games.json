@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 322,
+  "catalogVersion": 323,
   "patches": [
+    {
+      "id": "sloppy-forgeries",
+      "gameName": "Sloppy Forgeries",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-12T17:54:01.0424975Z",
+      "freeKey": "jd4DCsk7zXGcEaMpcuF+7KXns2uDyi68n8+Pi9ljMXs=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Sloppy Forgeries, hızlı tempolu bir rekabetçi resim oyunudur. Doğruluğu gerçek zamanlı olarak piksel piksel ölçen nadir çizim oyunlarından birinde ikonik başyapıtları mahvederek becerilerinizi geliştirin.",
+      "genres": [
+        "Aksiyon",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3030560
+      },
+      "package": {
+        "url": null,
+        "size": 19638663,
+        "sha256": "798bf019c33e973738f9e5fe11aa451a9be6df60b53a8dad3b83e6b414e850dc",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sloppy-forgeries-v1.0/sloppy-forgeries-1.0.mfp",
+          "size": 19638983,
+          "sha256": "3603fab15a742cc00869a39e29198a3f6d822fcd802aebb8cf841db0c6483402"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "dinghai-the-ocean-pillar",
       "gameName": "Dinghai The Ocean Pillar",
