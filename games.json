@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 316,
+  "catalogVersion": 317,
   "patches": [
+    {
+      "id": "the-last-caretaker",
+      "gameName": "The Last Caretaker",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bu birinci şahıs hayatta kalma ve üretim macerasında sular altında kalmış bir dünyayı keşfedin, kayıp sistemleri eski hâline getirin ve son insan tohumlarını yetiştirin. İnsanlığı yeniden yıldızlara göndermek için inşa edin, yağmalayın, savunun ve fırlatın.",
+      "genres": [
+        "Simülasyon",
+        "Hayatta kalma",
+        "Açık dünya",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-09",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1783560
+      },
+      "package": {
+        "url": null,
+        "size": 7300153,
+        "sha256": "672e34b86ae4ae93048e198066083f1c73e84834f152a4e5109dcbf832c1daf9",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-last-caretaker-v1.0/the-last-caretaker-1.0.mfp",
+          "size": 7300281,
+          "sha256": "16d59894725f1cadfae539b1c9579f435e6c6e7c75437d868ee2b311a4096a43"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "defilade",
       "gameName": "Defilade",
