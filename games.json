@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 327,
+  "catalogVersion": 328,
   "patches": [
+    {
+      "id": "professor-layton-and-the-new-world-of-steam",
+      "gameName": "Professor Layton and the New World of Steam",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-13T19:15:13.0456723Z",
+      "freeKey": "RkHD1DCbAE8ACMNUUD4Uh7bD85zxsPgSBS/GTlsgmlQ=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Dünya çapında 20 milyondan fazla satan, bulmaca dolu fantastik macera serisi Professor Layton yeni macerasıyla geri dönüyor. Professor Layton ve Luke, buhar makinesi teknolojisiyle gelişen, icatlarla dolu sıra dışı Steam Bison kasabasında kendilerini gizemli bir olayın içinde buluyor.",
+      "genres": [
+        "Macera",
+        "Bulmaca",
+        "Hikâye odaklı",
+        "Anime"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-10",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3384600
+      },
+      "package": {
+        "url": null,
+        "size": 17944150,
+        "sha256": "323dca684e1834d610b5b2983fb8e600003847e001b8672d8969f8cc7000877e",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/professor-layton-and-the-new-world-of-steam-v1.0/professor-layton-and-the-new-world-of-steam-1.0.mfp",
+          "size": 17944454,
+          "sha256": "3dbdaebcefbe211ae986c42595c15e2a639b17721cbf2cf35f09c227efc039be"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "winter-whiskers",
       "gameName": "Winter Whiskers",
