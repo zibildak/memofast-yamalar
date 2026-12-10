@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 326,
+  "catalogVersion": 327,
   "patches": [
+    {
+      "id": "winter-whiskers",
+      "gameName": "Winter Whiskers",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-13T09:11:47.9702944Z",
+      "freeKey": "E5h7orMt2qRoL0OmnMdFbPVW/y5QW5f08FI4daLpc3g=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bu kısa ve keyifli kar temizleme macerasında, ani bir kar fırtınasından sonra Winterlight Harbor'ı yeniden canlandırmaya yardımcı olun! Karı süpürün, buhara dönüştürün ve kasabayı enerjilendirin. Buzlu yolları eritin, komşularınıza yardım edin ve Kış Festivali'ne hazırlanın!",
+      "genres": [
+        "Simülasyon"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-10",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4484810
+      },
+      "package": {
+        "url": null,
+        "size": 319042402,
+        "sha256": "9ef6cba0dd56b0389b82ccff3e2bbef8f9d0fa3747b5faca5cf83c134800b69b",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/winter-whiskers-v1.0/winter-whiskers-1.0.mfp",
+          "size": 319047298,
+          "sha256": "bfa99fc5cd31e960aa49b64d28ed0de90604b8497e4f7511680ef57c6408f0a5"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "a-game-about-digging-a-hole-together",
       "gameName": "A Game About Digging A Hole™ Together",
