@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 334,
+  "catalogVersion": 335,
   "patches": [
     {
       "id": "professor-layton-and-the-new-world-of-steam",
@@ -6296,7 +6296,7 @@
       "id": "once-human-mobil",
       "gameName": "Once Human Mobil",
       "title": "Mobil Türkçe Yama",
-      "version": "1.5",
+      "version": "1.6",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -6324,16 +6324,16 @@
       },
       "detect": {
         "mustExist": [],
-        "steamAppId": null
+        "steamAppId": 2139460
       },
       "package": {
         "url": null,
         "size": 457941254,
         "sha256": "b4f2489786a32c949aa40cba3392a10905a0646e5d3d4fac5ac1f40c32941b8f",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-mobil-v1.5/once-human-mobil-1.5.mfp",
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-mobil-v1.6/once-human-mobil-1.6.mfp",
           "size": 457948262,
-          "sha256": "aaba13b568d094da875ba09df6f63f6382998d2d69a5e23202bd267ecf6133e6"
+          "sha256": "13c40f86d04d1ea4f6f4a89c627a4c333c1847f378fa794b0dd1d12da19192b1"
         }
       },
       "installer": null,
