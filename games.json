@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 330,
+  "catalogVersion": 331,
   "patches": [
     {
       "id": "professor-layton-and-the-new-world-of-steam",
@@ -1187,6 +1187,8 @@
       "title": "Türkçe Yama",
       "version": "1.1",
       "tier": "pro",
+      "freeUntil": "2026-12-13T19:56:48.2421379Z",
+      "freeKey": "2t8vNCo+WpHNOHSvxIYayezru+E+8kd23ek8IS8G97U=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
