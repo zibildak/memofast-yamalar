@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 329,
+  "catalogVersion": 330,
   "patches": [
     {
       "id": "professor-layton-and-the-new-world-of-steam",
@@ -3898,7 +3898,7 @@
       "cover": null,
       "hero": null,
       "color": "#26352C",
-      "description": "",
+      "description": "OYUNA GELEN GÜNCELLEME SONRASI YAMA ÇALIŞMIYOR AYRICA OYUNUN GÜVENLİK YAZILIMI GELİŞTİRİLDİĞİ İÇİN BAN RİSKİ OLABİLİR BU YÜZDEN YENİ BİR YÖNTEM YÜKLENENE KADAR YAMA KURULUMU KAPATILMIŞTIR.",
       "about": "ROB RUN, binlerce oyuncunun yer aldığı acımasız bir suç sanal alanıdır. Cesaret, kir ve mücadeleyle herkesin üstüne çıkın. Özgürleşin ve ne şekilde olursa olsun kendinizi sefaletten kurtarın.",
       "genres": [
         "Aksiyon",
