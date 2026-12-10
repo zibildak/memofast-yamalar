@@ -1,6 +1,46 @@
 {
-  "catalogVersion": 325,
+  "catalogVersion": 326,
   "patches": [
+    {
+      "id": "a-game-about-digging-a-hole-together",
+      "gameName": "A Game About Digging A Hole™ Together",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Sahilde çukur kazmaya dair minimalist bir oyun, artık arkadaşlarınla birlikte. Birlikte kazın, kaynak toplayıp satın, ekipmanınızı geliştirin ve kumun derinliklerine gömülmüş, vadedilen bir hazineyi arayın. 1 ila 4 oyuncu ve crossplay desteğiyle.",
+      "genres": [
+        "Simülasyon",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-10",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4018610
+      },
+      "package": {
+        "url": null,
+        "size": 195460,
+        "sha256": "2358c77185df7d9355f825d89f5e722422c85a88b4bbea4a0f3291240a476892",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/a-game-about-digging-a-hole-together-v1.0/a-game-about-digging-a-hole-together-1.0.mfp",
+          "size": 195492,
+          "sha256": "7ff7203b3f99f22ae9fbbbc4ab89b0efddfb3410cf0532569e80153aae195c9a"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "sid-meier-s-civilization-vi",
       "gameName": "Sid Meier's Civilization VI",
