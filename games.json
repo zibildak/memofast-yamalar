@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 331,
+  "catalogVersion": 332,
   "patches": [
     {
       "id": "professor-layton-and-the-new-world-of-steam",
@@ -3911,8 +3911,8 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-13",
-      "comingSoon": false,
+      "updatedAt": "2026-12-10",
+      "comingSoon": true,
       "changelog": [],
       "info": {
         "Kurulum": "Oyun dosyasına işlenir",
