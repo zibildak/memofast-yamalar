@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 332,
+  "catalogVersion": 333,
   "patches": [
     {
       "id": "professor-layton-and-the-new-world-of-steam",
@@ -7215,7 +7215,7 @@
       "id": "once-human",
       "gameName": "Once Human",
       "title": "Türkçe Yama",
-      "version": "1.12",
+      "version": "1.13",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -7232,7 +7232,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-11",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -7246,12 +7246,12 @@
       },
       "package": {
         "url": null,
-        "size": 11315300,
-        "sha256": "adfd7648d701493eb0ab0449d2bb1c4609babc663d9763c6189a91226a6c534b",
+        "size": 27043225,
+        "sha256": "6cb505f29d5783b3670cdfa10c0c1b7b6565a1b0a4c2d1ffaabc3b1c707e33d2",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-v1.12/once-human-1.12.mfp",
-          "size": 11315492,
-          "sha256": "179ad6f04677471e8ca715afbe841d8845cc39671a552f86c077f83817f91890"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-v1.13/once-human-1.13.mfp",
+          "size": 27043657,
+          "sha256": "c4c7098057915d1452a495667c3c35ca6b8687b9a7efe0b726a55f79a1d130b0"
         }
       },
       "installer": null,
