@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 328,
+  "catalogVersion": 329,
   "patches": [
     {
       "id": "professor-layton-and-the-new-world-of-steam",
@@ -7059,7 +7059,7 @@
       "id": "aion-2",
       "gameName": "Aion 2",
       "title": "Türkçe Yama",
-      "version": "1.15",
+      "version": "1.16",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -7074,7 +7074,7 @@
         "Çok oyunculu"
       ],
       "warning": "Yamayı yapma süreci oyunda doğru yapılmışmı tüm süreci lütfen Discort sohbet veya Youtube videosu altına belirtin çalıştı veya şu hatayı aldım diye.",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-10",
       "comingSoon": false,
       "changelog": [
         {
@@ -7096,12 +7096,12 @@
       },
       "package": {
         "url": null,
-        "size": 68608925,
-        "sha256": "8720792997bd25686343494794ce124f38d645379af71bd526dc53d7581fb530",
+        "size": 68610818,
+        "sha256": "7747211a1d10c9199841b5ec13148b8f20c92a6b77c146853b53157b02747b19",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/aion-2-v1.15/aion-2-1.15.mfp",
-          "size": 68609997,
-          "sha256": "8ed91ebb249bbebaf16e0b04c709c826fac1775a8baf4548e34a87da681f0e28"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/aion-2-v1.16/aion-2-1.16.mfp",
+          "size": 68611890,
+          "sha256": "f5c7a25eed1fbe50c4e8fc7a9a55652b9d2996e4cf0441116b19120045b0bfc2"
         }
       },
       "installer": null,
