@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 333,
+  "catalogVersion": 334,
   "patches": [
     {
       "id": "professor-layton-and-the-new-world-of-steam",
@@ -6296,7 +6296,7 @@
       "id": "once-human-mobil",
       "gameName": "Once Human Mobil",
       "title": "Mobil Türkçe Yama",
-      "version": "1.4",
+      "version": "1.5",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -6313,7 +6313,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-12-11",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -6324,16 +6324,16 @@
       },
       "detect": {
         "mustExist": [],
-        "steamAppId": 2139460
+        "steamAppId": null
       },
       "package": {
         "url": null,
-        "size": 156887716,
-        "sha256": "31d141132a2000a55d79ff6a3f6c0b431516b392523bbbe3616d66f3e6880594",
+        "size": 457941254,
+        "sha256": "b4f2489786a32c949aa40cba3392a10905a0646e5d3d4fac5ac1f40c32941b8f",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-mobil-v1.4/once-human-mobil-1.4.mfp",
-          "size": 156890132,
-          "sha256": "457b2cf3b7ddefdf7a60828a4cc926e50490f0641d743b4a332086dc2e3f3094"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-mobil-v1.5/once-human-mobil-1.5.mfp",
+          "size": 457948262,
+          "sha256": "aaba13b568d094da875ba09df6f63f6382998d2d69a5e23202bd267ecf6133e6"
         }
       },
       "installer": null,
