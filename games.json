@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 336,
+  "catalogVersion": 337,
   "patches": [
+    {
+      "id": "10-million-pixels",
+      "gameName": "10 Million Pixels",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-14T19:57:10.2110622Z",
+      "freeKey": "w8sxTwLJA+WkM/Jc4/O0xmPRQ2kRCRuHl1uZvBIR7yY=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Tek bir Altın Piksel'i bulmak için milyonlarca piksel arasından seken topları vurun.",
+      "genres": [
+        "Korku",
+        "Simülasyon",
+        "Strateji",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-11",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4738100
+      },
+      "package": {
+        "url": null,
+        "size": 12784,
+        "sha256": "3324442f028efc06285719a13cb8a18af42e206e0a9a0ffaa647270307402bd8",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/10-million-pixels-v1.0/10-million-pixels-1.0.mfp",
+          "size": 12816,
+          "sha256": "8024e9c4d4995c017d15502108a43e867b347f40b2dd5cd57d4ab3646f7a8131"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "professor-layton-and-the-new-world-of-steam",
       "gameName": "Professor Layton and the New World of Steam",
