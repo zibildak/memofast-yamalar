@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 341,
+  "catalogVersion": 342,
   "patches": [
+    {
+      "id": "seven-nights-ghost-2",
+      "gameName": "Seven Nights Ghost 2",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-14T21:35:09.2985915Z",
+      "freeKey": "FpG5eSt7D1CbhOzcCcmVmLkECdHckNR7ttO0pVL1+kI=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "\"Bu Aşk, Bu Lanet - Sadece 7 Gün Kaldı\" Gösterişli bir hayalet kızla yedi gün boyunca birlikte yaşayın ve onun aşırı aşk saldırılarından sağ çıkın. Gençlik, korku ve öz kontrol hakkında şık, biraz karanlık ama içten bir korku romantizmi.",
+      "genres": [
+        "Korku"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-12",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4426010
+      },
+      "package": {
+        "url": null,
+        "size": 79427835,
+        "sha256": "d20e23af0ca2a153671a753ba24ca789fe10c570cfe7977f99b5dd69640a041e",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/seven-nights-ghost-2-v1.0/seven-nights-ghost-2-1.0.mfp",
+          "size": 79429067,
+          "sha256": "2bf1906c0836a9529fa9913c408c081c75174d21cf0e96317929503745679733"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "moonyblack-lotus",
       "gameName": "MoonyBlack_Lotus",
