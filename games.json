@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 337,
+  "catalogVersion": 338,
   "patches": [
+    {
+      "id": "abyssal-lapidary",
+      "gameName": "Abyssal Lapidary",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-14T20:16:01.4985896Z",
+      "freeKey": "91+6dpQpW4seY1i3aEmlbf3St8qxex+o4vfVMaFOTeA=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Viktorya döneminden ilham alan bir yeraltı metropolünde geçen gotik bir yönetim simülasyonu. Ham cevherleri değerlendirin, enfes mücevherleri kesin ve garip müşteriler için benzersiz mücevherler üretin. Bazı taşlar bir servete bedeldir. Diğerleri geriye bakıyor.",
+      "genres": [
+        "RPG",
+        "Korku",
+        "Simülasyon"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-11",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3797790
+      },
+      "package": {
+        "url": null,
+        "size": 63011911,
+        "sha256": "02d269833124a0a11664a703521427780129dcacebca09b2f7a3ca6cafebbd52",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/abyssal-lapidary-v1.0/abyssal-lapidary-1.0.mfp",
+          "size": 63012903,
+          "sha256": "f37be5526dcac2e66bae1f03d384cc9f4a164b9f8de120341b5531e94d85e75c"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "10-million-pixels",
       "gameName": "10 Million Pixels",
