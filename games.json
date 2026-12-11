@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 340,
+  "catalogVersion": 341,
   "patches": [
+    {
+      "id": "moonyblack-lotus",
+      "gameName": "MoonyBlack_Lotus",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-14T21:25:04.5663444Z",
+      "freeKey": "xxbmjHkm5EVhFiNuZ4C47c/0a6LlEeQ+hLjfs5P2zXI=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bozulmuş anılarla dolu bir dünyada, bir zamanlar gelişen bir şehrin kalıntıları arasında geziniyorsunuz. Etrafınızda gölgeler titriyor ve metalik yankılar zihninizde nabız gibi atıyor. Unutulan geçmişinizi yeniden kazanmak için babanızın mirasını arayın. Ama dikkatli olun! Her adım sizi uyanık bir kabusun derinliklerine götürür.",
+      "genres": [
+        "Macera",
+        "Bulmaca",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-12",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2900900
+      },
+      "package": {
+        "url": null,
+        "size": 8646,
+        "sha256": "e81921e207e40ceeba54b98aa2591498e1e7bc83bcb0165c25f3bdad7a32e1bd",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/moonyblack-lotus-v1.0/moonyblack-lotus-1.0.mfp",
+          "size": 8678,
+          "sha256": "8cf2e83c59e40c512d5f25ee5e0a58e658c34d2c28255b7336b5ccf3a4d31d83"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "silver-palace",
       "gameName": "Silver Palace",
