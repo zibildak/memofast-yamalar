@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 350,
+  "catalogVersion": 351,
   "patches": [
+    {
+      "id": "exodus",
+      "gameName": "EXODUS",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Yeni bir bilim kurgu evreninde, uzak gelecekte geçen sinematik, tek oyunculu aksiyon rol yapma oyunu EXODUS™'un dünyasına adım at. Bir yağmacıdan Gezgine dönüş, zamana yenik düşen yeni dünyaları keşfet ve uzayın en tehlikeli köşelerinde insanlığın kurtuluşunun anahtarını ara.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Nişancı",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-12",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3230960
+      },
+      "package": {
+        "url": null,
+        "size": 6159632,
+        "sha256": "afd5fbbc5d60b527e681c942b514a287de889fcd05046af696b4760d6045862c",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/exodus-v1.0/exodus-1.0.mfp",
+          "size": 6159744,
+          "sha256": "dc2cd7bae336782b6e9ff6902d340e4e62daa0b890c81ede9303529445845f40"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "warframe",
       "gameName": "Warframe",
