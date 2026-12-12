@@ -1,10 +1,10 @@
 {
-  "catalogVersion": 349,
+  "catalogVersion": 350,
   "patches": [
     {
       "id": "warframe",
       "gameName": "Warframe",
-      "title": "Türkçe Yama",
+      "title": "Türkçe Dublaj",
       "version": "1.0",
       "tier": "pro",
       "cover": null,
@@ -18,13 +18,13 @@
         "Nişancı",
         "Çok oyunculu"
       ],
-      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "warning": "Dublaj oyun dosyalarını değiştirmez; launcher arka planda açık kalmalıdır. Replik tanıma gürültülü sahnelerde 1-3 sn gecikebilir.",
       "updatedAt": "2026-12-12",
       "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Oyun dosyasına işlenir",
-        "Çeviren": "MemoFast ekibi"
+        "Kurulum": "Launcher içinde (oyun dosyası değişmez)",
+        "Seslendirme": "MemoFast ekibi"
       },
       "detect": {
         "mustExist": [],
@@ -42,12 +42,13 @@
       },
       "installer": {
         "script": "kur.ps1",
-        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
-        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "installArgs": "",
+        "uninstallArgs": "",
         "env": {},
         "watchFiles": []
       },
-      "mobile": null
+      "mobile": null,
+      "kind": "dublaj"
     },
     {
       "id": "seven-nights-ghost-2",
@@ -1731,8 +1732,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-12T17:54:01.0424975Z",
-      "freeKey": "jd4DCsk7zXGcEaMpcuF+7KXns2uDyi68n8+Pi9ljMXs=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1773,8 +1772,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-12T17:15:05.0134561Z",
-      "freeKey": "mPCOPMDA0d9oyjTq4TTdF6bNFsT6G1AM7lyUStSHsmA=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1815,8 +1812,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-12T17:01:32.0979382Z",
-      "freeKey": "u79+J31TM3tAS+HAXuar1pBXLJHI8Oh+/HDG5vpvjZI=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1856,8 +1851,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-12T16:51:48.0871088Z",
-      "freeKey": "4Uj5HAHfoh0KkY1itPQ/D2D/86nOTPlimROwvIsXC2U=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
