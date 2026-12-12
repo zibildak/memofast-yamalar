@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 354,
+  "catalogVersion": 355,
   "patches": [
     {
       "id": "click-clock",
@@ -3970,7 +3970,7 @@
       "id": "my-child-new-beginnings",
       "gameName": "My Child New Beginnings",
       "title": "Türkçe Yama",
-      "version": "1.1",
+      "version": "1.2",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -3982,7 +3982,7 @@
         "Hikâye odaklı"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-13",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -3995,12 +3995,12 @@
       },
       "package": {
         "url": null,
-        "size": 31106656,
-        "sha256": "e50811af373534776c270d465b4f83fd21c44d8a1ca814d91269b692b8c6f980",
+        "size": 31217036,
+        "sha256": "e6a52ec7018f5e629d7ae6b42d62ee0472bc63a8e3e1f97f188b6cec978dc68c",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/my-child-new-beginnings-v1.1/my-child-new-beginnings-1.1.mfp",
-          "size": 31107152,
-          "sha256": "b0227673fb6dc035cd69783611f8d2e0b863f0586197b296b5ed49b45c744ae7"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/my-child-new-beginnings-v1.2/my-child-new-beginnings-1.2.mfp",
+          "size": 31217532,
+          "sha256": "75ee8305da446c4403f44c1b85eaa9b639474c50bc29c93ade0a4d6a4dd78510"
         }
       },
       "installer": null,
