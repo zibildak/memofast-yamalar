@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 342,
+  "catalogVersion": 343,
   "patches": [
     {
       "id": "seven-nights-ghost-2",
@@ -1820,8 +1820,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-12T13:11:13.080069Z",
-      "freeKey": "ORuWYfXzkTGbKvonsHwpAKipt9rFuN+97syAqBhB6XA=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1913,8 +1911,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-11T23:39:49.1483158Z",
-      "freeKey": "2i2Rd4vs6tdmnqJVEXLN4ViQtZtjfzJDenwJ9Iuhifg=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2003,8 +1999,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-11T22:32:36.9311632Z",
-      "freeKey": "2pgG6mtm4NY/ZgHpq/xNH9oLULLFO814m/w1KJr8rx0=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -8806,7 +8800,7 @@
       "id": "aniimo",
       "gameName": "Aniimo",
       "title": "Türkçe Yama",
-      "version": "1.12",
+      "version": "1.13",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -8821,7 +8815,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-12",
       "comingSoon": false,
       "changelog": [
         {
@@ -8843,12 +8837,12 @@
       },
       "package": {
         "url": null,
-        "size": 3893039,
-        "sha256": "2a1009dcc1c763f4cba09ed9af672dc7744fe8a731627e61d8a3352d0de41dc1",
+        "size": 4887222,
+        "sha256": "bd6a801464be3721417bab9db39e3edacfea3c96b10d9288a824a3a0964127b4",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/aniimo-v1.12/aniimo-1.12.mfp",
-          "size": 3893119,
-          "sha256": "2f661d44a111dcd22bc0c9b24caf409b1cc1ae8320e14a991255b214aabc7aa6"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/aniimo-v1.13/aniimo-1.13.mfp",
+          "size": 4887318,
+          "sha256": "65cd8bd12ae312acdc18172ad92aa76fdc0e8d4d7503ba6d76f65dfc61445297"
         }
       },
       "installer": {
