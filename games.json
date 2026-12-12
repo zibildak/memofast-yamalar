@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 348,
+  "catalogVersion": 349,
   "patches": [
     {
       "id": "warframe",
@@ -1314,11 +1314,11 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-12",
+      "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Dosya ekleme / değiştirme",
+        "Kurulum": "Oyun dosyasına işlenir",
         "Çeviren": "MemoFast ekibi"
       },
       "detect": {
@@ -1326,12 +1326,18 @@
         "steamAppId": 4745300
       },
       "package": {
-        "url": null,
-        "size": 0,
-        "sha256": "",
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/flightline-airline-sim-v1.0/flightline-airline-sim-1.0.zip",
+        "size": 380102,
+        "sha256": "0efc0e4558a949fd94de138d77ff55abe8eb333b59655532640235716d34a882",
         "sealed": null
       },
-      "installer": null,
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
       "mobile": null
     },
     {
