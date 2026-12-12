@@ -1,6 +1,1116 @@
 {
-  "catalogVersion": 353,
+  "catalogVersion": 354,
   "patches": [
+    {
+      "id": "click-clock",
+      "gameName": "Click Clock",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Karanlık bir odada mahsur kaldın ve zaman üretmeye mecbursun. Ürkütücü jeneratörlerin kilidini aç, onları güçlendirmek için kan akıt ve duvarların ardında neyin gizlendiğini keşfet. Kafatası ağacını tutuşturmak için yüksel ve bu tekinsiz birinci şahıs artımlı oyunda daha güçlü reenkarnasyon geçir.",
+      "genres": [
+        "Korku",
+        "Simülasyon",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4986850
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "fakutori",
+      "gameName": "Fakutori",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Ateş, Su, Toprak ve Hava ile başlayın ve bir araya geldiklerinde ne olduğunu görün. Fakutori, her kombinasyonun yeni bir şey ortaya çıkarabileceği keyifli bir otomasyon oyunudur. 100'den fazla elementi keşfedin, vızır vızır çalışan üretim hatları kurun ve gizemli Efsanevi Blokları bulun!",
+      "genres": [
+        "Simülasyon",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1459800
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "beer-thirty",
+      "gameName": "Beer Thirty",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "14 gün içinde 1.000.000 $ kazanmazsan evine el koyacaklar. Sorun: Ev hapsindesin. Malzemeler için arka bahçeye delikler açın, kimsenin içmemesi gereken bira yapın ve bunu müşterilerin yüzüne fırlatın. 3 arkadaşını bul, evi kurtar ve diğer tüm ekiplerden daha hızlı bir süre elde et.",
+      "genres": [
+        "Aksiyon",
+        "Simülasyon",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5499680
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "crush-zone-demolition-derby",
+      "gameName": "Crush Zone: Demolition Derby",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Arenaya girin ve hızlı tempolu, atari tarzı araçlı çatışmayı deneyimleyin. Güçlü silahlar kullanın, çevreyi kendi avantajınıza çevirin veya sadece en güçlülerin hayatta kaldığı Crush Zone'da zafere giden yolu ezip geçin.",
+      "genres": [
+        "Yarış",
+        "Spor",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1249820
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "orion",
+      "gameName": "ORION",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "ORION, prosedürel olarak oluşturulmuş bir galaksiyi keşfettiğiniz, yıldızlararası bir imparatorluk kurduğunuz, toplumunu şekillendirdiğiniz, güçlü filolar tasarladığınız ve rakiplerinizi fethettiğiniz, birleştirdiğiniz veya onlardan daha uzun süre ayakta kaldığınız gerçek zamanlı bir bilimkurgu 4X büyük strateji oyunudur.",
+      "genres": [
+        "Strateji",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4914960
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "dog-escape-extraction-shooter",
+      "gameName": "Dog Escape: Extraction Shooter",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "**Dog Escape: Extraction Shooter** Sevimli bir meme temalı, yukarıdan aşağıya bakış açısıyla oynanan bir nişancı-hayatta kalma oyunu. Cesur bir yavru köpeğin patilerine girin, düşman kuvvetler ve devasa patronlar arasında malzeme arayın. Nadir ganimetler peşine düş, ekipmanını geliştir, üst düzey silahlar üret ve sıfırdan başlayıp muazzam bir savaşçıya dönüş.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Hayatta kalma",
+        "Nişancı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5150590
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "spyro-a-realm-beyond",
+      "gameName": "Spyro: A Realm Beyond",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Ejderha Spyro™ ile yeni zirvelere süzül ve çözülmeyi bekleyen kadim gizemler, toplanacak sihirli mücevherler, dostluk kuracağın sevimli karakterler ve yepyeni destansı bir macerayla dolu büyüleyici Emestria diyarını keşfet.",
+      "genres": [
+        "Aksiyon",
+        "Macera"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4245560
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "years-of-fire-a-nation-unbroken",
+      "gameName": "Years of Fire: A Nation Unbroken",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Çin'in Japonya'ya karşı Direniş Savaşı döneminde geçen tek oyunculu tarihi bir RTS oynayın. Erken Erişim sürümü, Jiangqiao ve Şanghay 1932 olmak üzere iki tam senaryonun yanı sıra çatışmalar, eğitimler, yerel kayıtlar ve arşivleri içerir. Erken Erişim sırasında ücretsizdir; tam sürümü ücretli hâle getirmeyi planlıyoruz.",
+      "genres": [
+        "Strateji",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5623830
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "arcade-collection-snake-brick-breaker-falling-blocks-tank-maze-pinball-maze-lights",
+      "gameName": "Arcade Collection: Snake, Brick Breaker, Falling Blocks, Tank Maze, Pinball, Maze Lights",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Altı retro piksel atari oyunu oynayın. Yılanınızı yönlendirin, tuğlaları kırın, çizgileri temizleyin, tank üssünüzü savunun, pinball kanatlarını kullanın ve labirentteki tüm ışıkları toplayın. Kendi başınıza kişisel yüksek skorların peşine düşün veya yerel karşılaşmalar ve iş birliğiyle oynama için ekranı paylaşın.",
+      "genres": [
+        "Aksiyon",
+        "Bulmaca",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5770260
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "chemistry-lab",
+      "gameName": "Chemistry Lab",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Chemistry Lab, tuzun çözülmesinden sıvı kromatografisine kadar 125 deney içeren tek oyunculu bir simülatördür. Reaktiflere ve araçlara tıklayın veya sürükleyin, renklerin değişmesini ve kristallerin oluşmasını izleyin, ardından gözlemlediklerinizi seçin. Seçilen okul laboratuvarı sınav görevlerini kendi hızınızda uygulayın.",
+      "genres": [
+        "Simülasyon"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5143690
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "steam-4255030",
+      "gameName": "纤维",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bağlantılar lif iplikleri gibidir; çekilir ve dolaşır. Bazıları sıkılaşır; bazıları yıpranır. Notlar, gelecek ve ailenin beklentileri nefesini kesiyor. Yakınlık ve uzaklık, umut ve kaçınma arasında bir yerde, anlamaya ve anlaşılmaya çalışıyor.",
+      "genres": [
+        "RPG",
+        "Korku",
+        "Hikâye odaklı",
+        "Anime"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4255030
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "innkeeping",
+      "gameName": "Innkeeping",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Sıcak bir orta çağ hanı işletme simülasyonu. Hanınızı inşa edin, biranızı yapın, fiyatlarınızı belirleyin ve misafirlerinizle ilgilenin. Sessiz bir yol kenarı mola yerini efsanevi bir mekâna dönüştürmek için mutlu müşterilerle artan maliyetler arasında denge kurarak itibarınızı ve işinizi büyütün.",
+      "genres": [
+        "Simülasyon",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5085730
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "the-simpsons-hit-run",
+      "gameName": "The Simpsons: Hit & Run",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "2027 Yazında Geliyor - Şimdi İstek Listenize Ekleyin! The Simpsons™: Hit & Run'da Springfield'e dönme vakti geldi!",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Açık dünya"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4231510
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "waywardens",
+      "gameName": "Waywardens",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Karanlık bir fantezi dünyasında geçen taktiksel bir roguelite oyununda, tek bir ortak desteyle üç kahramana liderlik edin. Her kartı bir eylem veya satrançtan esinlenilmiş bir hamle olarak oynayın. Düşman saldırılarını okuyun, dizilişlerini bozun ve umutsuz bir eli kazanan bir plana dönüştürün. Kendi ekibini kur. Yola cesurca çık.",
+      "genres": [
+        "RPG",
+        "Strateji"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4682090
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "dismal-night",
+      "gameName": "Dismal Night",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "1990'ların Polonya'sında geçen, hikâye odaklı bir 2D halk korku gizemi. Bir adam, köyde söylendiğine göre yıllardır boş duran ormandaki bir evin yakınlarında kayboldu. İpuçlarını arayın, bunları polis defterinize kaydedin ve eski suçlarla köyün sırlarını ortaya çıkarmak için bulmacaları çözün.",
+      "genres": [
+        "Macera",
+        "Korku",
+        "Bulmaca",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3924650
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "eva-awakening",
+      "gameName": "EVA Awakening",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Gizemli Aeon Express'te geçen sinematik bir VR psikolojik bilim kurgu deneyimi. Sürükleyici bulmacaları çözün, hikâyeyi şekillendirin ve bilincin doğasını sorgulayın.",
+      "genres": [
+        "Macera",
+        "Bulmaca"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4946180
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "star-wars-knights-of-the-old-republic-remake",
+      "gameName": "STAR WARS: Knights of the Old Republic Remake",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Yepyeni bir görsel ve ses kalitesiyle yeniden tasarlanan STAR WARS: Knights of the Old Republic Remake™'i yeniden keşfet. Galaktik İmparatorluk'tan 4.000 sene önce geçen bu hikâyede kendi karakterini yarat ve yoldaşlarınla Ebon Hawk'a atlayıp maceralara atıl.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2715540
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "grand-bonk-co-op-horde-survival",
+      "gameName": "Grand Bonk: Co-op Horde Survival",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Ekibiniz, şehirdeki tüm polislere karşı. Grand Bonk, 4 oyunculu bir iş birliğiyle sürülerden kurtulma roguelite oyunudur: Tüm polis teşkilatına karşı mahallenizi koruyun, tamamen size ait bir yapıyı geliştirin, yıkılana kadar üst üste ekleyin ve ortaya çıkmaya cüret eden her dalgayı indirin.",
+      "genres": [
+        "Aksiyon",
+        "Hayatta kalma",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5365220
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "steam-5617830",
+      "gameName": "你摆我猜",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "PropWhisper, oyuncuların kelimeleri ifade etmek için nesneleri düzenlediği, birleştirdiği ve çizdiği gündelik bir kelime tahmin oyunudur. Tek başınıza oynayın veya Steam arkadaşlarınızı bir odaya katılmaya davet edin! Bir oyuncu nesneleri düzenler veya ipuçları çizerken diğerleri hayal güçlerini kullanarak cevabı tahmin eder.",
+      "genres": [
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5617830
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "tribes-of-the-ridge",
+      "gameName": "Tribes of the Ridge",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bu yandan kaydırmalı koloni simülasyonunda kabilenize liderlik edin! Mütevazı bir yerleşim yerini gelişen bir uygarlığa dönüştürün. Sert kışlarda hayatta kalın, kaynakları yönetin, verimli üretim zincirleri oluşturun, yeni mesleklerin kilidini açın ve görkemli anıtlar inşa edin!",
+      "genres": [
+        "Strateji",
+        "Hayatta kalma",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2413370
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "tomb-raider-legacy-of-atlantis",
+      "gameName": "Tomb Raider: Legacy of Atlantis",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Lara Croft'un efsanevi ilk macerası yeniden hayat buluyor. Atlantis'in kayıp sırlarını keşfederken nefes kesen görseller, modern oyun mekanikleri ve orijinal oyunun ruhuna sadık kalan yepyeni sürprizler seni bekliyor.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Açık dünya",
+        "Bulmaca",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3558670
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "snowed-in",
+      "gameName": "Snowed In",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Tonlarca karı kazın, dondurucu soğukta hayatta kalın, aletlerinizi geliştirin ve çığın altında gömülü sırları ortaya çıkarın.",
+      "genres": [
+        "Macera",
+        "Simülasyon",
+        "Hayatta kalma",
+        "Açık dünya",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5049110
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "judas",
+      "gameName": "Judas",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Parçalanan bir uzay gemisi. Çaresiz bir kaçış planı. Siz, zeki ve sorunlu Judas'sınız. Hayatta kalmak için tek umudun, eski düşmanlarınla ittifak kurmak ya da bu ittifakları bozmak. Bozduğunuzu düzeltmek için birlikte çalışacak mısınız yoksa yanıp kül olmasına mı izin vereceksiniz?",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Nişancı",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 388860
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "doomsday-tidy-up",
+      "gameName": "Doomsday tidy up",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Kıyamette her santim alan önemlidir. Sığınak içinde ateşli silahları ve hayatta kalma malzemelerini düzenleyin, her eşya için bir yer bulun ve dağınık depolama alanını önümüzdeki günler için düzenli rezervlere dönüştürün.",
+      "genres": [
+        "Simülasyon"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5292920
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "salt-and-soil-a-frontier-family-sim",
+      "gameName": "Salt and Soil: A Frontier Family Sim",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "1607–1900 yıllarında Amerikan sınır bölgelerinde geçen sıra tabanlı bir koloni simülasyonu. Şehirler büyür, ticaret yolları değişir ve tarihî çalkantılar çevrenizdeki dünyayı dönüştürürken bir aileye nesiller boyunca yön verin.",
+      "genres": [
+        "Simülasyon",
+        "Strateji",
+        "Hayatta kalma",
+        "Açık dünya",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4551060
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "hoodies-squad-alcoholypse",
+      "gameName": "Hoodies Squad: Alcoholypse",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Grochów'da tuhaf bir şey, sakinlerin anormal davranmasına neden oluyor. Birbirinden ayrılamayan üç arkadaş, bu kargaşanın nedenlerini keşfederek ve gizemli Alkolipsis'in derinliklerine dalarak dengeyi yeniden sağlamalıdır. Mahalle çökmeden önce normale dönmeyi başarabilecekler mi?",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2845310
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "bioshock",
+      "gameName": "BioShock",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Sulara gömülü bir ütopyaya inin, çöküşünün ardındaki gerçeği su yüzüne çıkarın ve imkânsız bir hayalin doğurduğu kâbusla yüzleşin. Baştan yaratılan BioShock, yeni korkular, keşfedilecek derinlikler ve şehrin hep sakladığı sırlarla geri dönüyor.",
+      "genres": [
+        "Aksiyon",
+        "Korku",
+        "Nişancı",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4029400
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "million-layer-gift-simulator",
+      "gameName": "Million Layer Gift Simulator",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "1.000.000 kat ambalaj kâğıdıyla sarılmış dev bir hediye. Kat kat açın, kâğıdı satın ve tırnak makasından yaprak üfleyiciye kadar daha iyi aletler satın alın. Tek başınıza veya en fazla 4 arkadaşınızla oynayın. İçinde ne var? Bunu öğrenmenin tek bir yolu var.",
+      "genres": [
+        "Simülasyon",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5598710
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "too-hot-to-be-true",
+      "gameName": "Too Hot to Be True",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "“Bir haftada eş bulmak mı? Ciddi misin?!\" Ailen gelecek hafta ziyarete geliyor ve yanında bir gelinle gelmeni bekliyorlar. Sadece birkaç gün kalmışken tek umudun deniz kenarındaki misafirhanende kalan beş muhteşem kadın olabilir. Duygular hızla değişirken kimi seçeceksiniz?",
+      "genres": [
+        "Macera",
+        "RPG",
+        "Simülasyon",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4575010
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
+    {
+      "id": "untangle-the-internet",
+      "gameName": "Untangle The Internet",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Dünyadaki her kablo, bir veri merkezi zemininde devasa bir yığın hâlinde toplanmış. Kabloları birbirinden ayırın, takın ve karmaşanın düzgün ışık sıralarına dönüştüğünü izleyin. İnterneti tek başına veya en fazla 5 arkadaşınla birlikte geri getir.",
+      "genres": [
+        "Simülasyon",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5577160
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "witch-the-showdown",
       "gameName": "Witch the Showdown",
