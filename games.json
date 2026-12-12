@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 344,
+  "catalogVersion": 345,
   "patches": [
     {
       "id": "warframe",
@@ -787,11 +787,11 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-12",
+      "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Dosya ekleme / değiştirme",
+        "Kurulum": "Oyun dosyasına işlenir",
         "Çeviren": "MemoFast ekibi"
       },
       "detect": {
@@ -799,12 +799,18 @@
         "steamAppId": 5467120
       },
       "package": {
-        "url": null,
-        "size": 0,
-        "sha256": "",
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/gearsmith-v1.0/gearsmith-1.0.zip",
+        "size": 2080873,
+        "sha256": "dee832d44aa807d60984825e0ec97319882276f4fb975a4bbeb61c43bda60a00",
         "sealed": null
       },
-      "installer": null,
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
       "mobile": null
     },
     {
