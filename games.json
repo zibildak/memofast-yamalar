@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 355,
+  "catalogVersion": 356,
   "patches": [
     {
       "id": "click-clock",
@@ -3564,7 +3564,7 @@
       "id": "schedule-i",
       "gameName": "Schedule I",
       "title": "Türkçe Yama",
-      "version": "1.5",
+      "version": "1.6",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -3580,7 +3580,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-13",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -3593,12 +3593,12 @@
       },
       "package": {
         "url": null,
-        "size": 9261031,
-        "sha256": "30bb0939fb90fbaefc8eb37ab5e0ab022d1c1062303812ca0e2718987c97705b",
+        "size": 26545791,
+        "sha256": "9a5b753fc176cd9c8c20117a71ad2a892df0b363f5cde876dae6f9d833514893",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.5/schedule-i-1.5.mfp",
-          "size": 9261191,
-          "sha256": "acea728aa02e12f3f11cc999e067a1af85c2a8acd39c2589f05a6cc3d1e64470"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/schedule-i-v1.6/schedule-i-1.6.mfp",
+          "size": 26546223,
+          "sha256": "b208f85ba8a305c3bf2eb3ef4c139f76326d647951ce62d2b89730f3d00af648"
         }
       },
       "installer": {
