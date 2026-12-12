@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 351,
+  "catalogVersion": 352,
   "patches": [
+    {
+      "id": "witch-the-showdown",
+      "gameName": "Witch the Showdown",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "freeUntil": "2026-12-15T21:05:13.2874313Z",
+      "freeKey": "vadE8PiYHGEWjXBqYjhbm3ajn/9vfFlkh0OfujXIUWQ=",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Witch the Showdown, yüksek hızlı savuşturma aksiyonu ve deste kurmaya dayanan roguelike ögeleriyle birleştirip özel boss saldırısı formatında sunan yeni bir tür oyun. Bilim ve fantezinin buluştuğu bir dünyadaki savunma sanatı turnuvasında en sevdiğin cadıyı zafere götür!",
+      "genres": [
+        "Aksiyon",
+        "Souls-like",
+        "Dövüş",
+        "Anime"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3103620
+      },
+      "package": {
+        "url": null,
+        "size": 331472,
+        "sha256": "86c5fd507c5d0bdfb250ec66c43760f0299fb77afc52e1c3d09624004e389d1c",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/witch-the-showdown-v1.0/witch-the-showdown-1.0.mfp",
+          "size": 331504,
+          "sha256": "4c012aeed3964780ab9158edb48269c365e19af2ab20948830d6c5a62ac24f89"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "exodus",
       "gameName": "EXODUS",
@@ -1732,8 +1776,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-12T19:45:17.749826Z",
-      "freeKey": "NOyND6tq/uhdtyrWGpkkm4SVJOPE93Q6EIQj34d1hK4=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
