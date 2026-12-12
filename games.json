@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 346,
+  "catalogVersion": 347,
   "patches": [
     {
       "id": "warframe",
@@ -1371,7 +1371,9 @@
       "gameName": "Blood of Rome",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
+      "freeUntil": "2026-12-15T15:58:30.4986882Z",
+      "freeKey": "TgA/T+YDXXixi/JDiQ7lrorVx6AiLH/P/BGnw2Oxkbw=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1396,10 +1398,14 @@
         "steamAppId": 2659460
       },
       "package": {
-        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/blood-of-rome-v1.0/blood-of-rome-1.0.zip",
+        "url": null,
         "size": 191243,
         "sha256": "5a3763ad64e2716b8529fa62e6cefc71a21bf2c09d2349f123c49b9ed2719087",
-        "sealed": null
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/blood-of-rome-v1.0/blood-of-rome-1.0.mfp",
+          "size": 191275,
+          "sha256": "1e64f3634ee58729a9579d87cff88ec2da0c4ea4d2eafacb94aee0163aa46a4b"
+        }
       },
       "installer": {
         "script": "kur.ps1",
