@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 352,
+  "catalogVersion": 353,
   "patches": [
     {
       "id": "witch-the-showdown",
@@ -91,8 +91,8 @@
     {
       "id": "warframe",
       "gameName": "Warframe",
-      "title": "Türkçe Dublaj",
-      "version": "1.0",
+      "title": "Türkçe Yama",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -105,13 +105,14 @@
         "Nişancı",
         "Çok oyunculu"
       ],
-      "warning": "Dublaj oyun dosyalarını değiştirmez; launcher arka planda açık kalmalıdır. Replik tanıma gürültülü sahnelerde 1-3 sn gecikebilir.",
-      "updatedAt": "2026-12-12",
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
       "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Launcher içinde (oyun dosyası değişmez)",
-        "Seslendirme": "MemoFast ekibi"
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi",
+        "Çeviren": "MemoFast ekibi"
       },
       "detect": {
         "mustExist": [],
@@ -119,23 +120,22 @@
       },
       "package": {
         "url": null,
-        "size": 1759948761,
-        "sha256": "8ef9a9f11d55ec1811ce03b976b1083ffde2f0790e0b5cc75dc05166b80f6e07",
+        "size": 1851276273,
+        "sha256": "2b53351c91b59c1f7480f3da406949bc498c768e2ff93b8151ee7ca2929c869f",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/warframe-v1.0/warframe-1.0.mfp",
-          "size": 1759975641,
-          "sha256": "addb01ecccf7901be5c67190fb58ce0657d210e986dd79a308d81e8365bda499"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/warframe-v1.1/warframe-1.1.mfp",
+          "size": 1851304545,
+          "sha256": "eb1f45bf254f0335c6a4e9bb4bf1af44110372ab8f8a36c69362886c76f8745c"
         }
       },
       "installer": {
         "script": "kur.ps1",
-        "installArgs": "",
-        "uninstallArgs": "",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
         "env": {},
         "watchFiles": []
       },
-      "mobile": null,
-      "kind": "dublaj"
+      "mobile": null
     },
     {
       "id": "seven-nights-ghost-2",
