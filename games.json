@@ -1,6 +1,54 @@
 {
-  "catalogVersion": 343,
+  "catalogVersion": 344,
   "patches": [
+    {
+      "id": "warframe",
+      "gameName": "Warframe",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Hikaye odaklı, oynaması ücretsiz çevrimiçi aksiyon oyununda durdurulamaz bir savaşçı olarak uyan ve arkadaşlarınla birlikte savaş.",
+      "genres": [
+        "Aksiyon",
+        "RPG",
+        "Nişancı",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-12",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 230410
+      },
+      "package": {
+        "url": null,
+        "size": 1759948761,
+        "sha256": "8ef9a9f11d55ec1811ce03b976b1083ffde2f0790e0b5cc75dc05166b80f6e07",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/warframe-v1.0/warframe-1.0.mfp",
+          "size": 1759975641,
+          "sha256": "addb01ecccf7901be5c67190fb58ce0657d210e986dd79a308d81e8365bda499"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "seven-nights-ghost-2",
       "gameName": "Seven Nights Ghost 2",
