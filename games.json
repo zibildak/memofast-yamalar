@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 347,
+  "catalogVersion": 348,
   "patches": [
     {
       "id": "warframe",
@@ -776,7 +776,9 @@
       "gameName": "GEARSMITH",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
+      "freeUntil": "2026-12-15T15:58:57.6732011Z",
+      "freeKey": "dzcZLVcu7raH5XhbUPGKR+tf2Iqk6x3IVRnWKdkF4AQ=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -799,10 +801,14 @@
         "steamAppId": 5467120
       },
       "package": {
-        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/gearsmith-v1.0/gearsmith-1.0.zip",
+        "url": null,
         "size": 2080873,
         "sha256": "dee832d44aa807d60984825e0ec97319882276f4fb975a4bbeb61c43bda60a00",
-        "sealed": null
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/gearsmith-v1.0/gearsmith-1.0.mfp",
+          "size": 2080921,
+          "sha256": "40c7dc60c7ee8cdd2cc8f651df51c9194a24ccc517c1c9723f1643251f3b1e7c"
+        }
       },
       "installer": {
         "script": "kur.ps1",
