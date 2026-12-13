@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 357,
+  "catalogVersion": 358,
   "patches": [
     {
       "id": "click-clock",
@@ -1935,7 +1935,9 @@
       "gameName": "General Jeon",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
+      "freeUntil": "2026-12-16T07:55:21.0002534Z",
+      "freeKey": "PmONzIJCRyHkY/+6HGtR2Sc0Jqsey/puQiXzhYCKNXo=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1961,10 +1963,14 @@
         "steamAppId": 4898730
       },
       "package": {
-        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/general-jeon-v1.0/general-jeon-1.0.zip",
+        "url": null,
         "size": 7342015,
         "sha256": "1e11b8ccf675b5ca0ba58d2920ab4d6fa70835540504e39908814e9066e1a7e4",
-        "sealed": null
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/general-jeon-v1.0/general-jeon-1.0.mfp",
+          "size": 7342159,
+          "sha256": "33819440908eaf733559fc96d40e1d2c8bfb0151546dc630509b497c676b9a6a"
+        }
       },
       "installer": {
         "script": "kur.ps1",
