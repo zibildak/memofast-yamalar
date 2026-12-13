@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 359,
+  "catalogVersion": 360,
   "patches": [
     {
       "id": "pawshot",
@@ -6901,7 +6901,7 @@
       "id": "can-em-all",
       "gameName": "Can 'Em All",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -6915,7 +6915,7 @@
         "Nişancı"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-03",
+      "updatedAt": "2026-12-13",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -6928,12 +6928,12 @@
       },
       "package": {
         "url": null,
-        "size": 22305561,
-        "sha256": "fac7c6d6d54b98297348b417a73a21368bb7038497d1a0d49e4ce330ccf4d709",
+        "size": 60405979,
+        "sha256": "ecd0339af26698fcf0b200f274bae30926acfab81660ef21f127dcb1cc51c1e2",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/can-em-all-v1.0/can-em-all-1.0.mfp",
-          "size": 22305929,
-          "sha256": "002711850bf4357aeca946ce434e987749b90b792513f828ecc1fbb715b34031"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/can-em-all-v1.1/can-em-all-1.1.mfp",
+          "size": 60406923,
+          "sha256": "f3263e890bbcdaed4f44fb33c2b4a6e53e6e66cc7b7deb361afa1163cf1a4f81"
         }
       },
       "installer": null,
