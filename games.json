@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 361,
+  "catalogVersion": 362,
   "patches": [
+    {
+      "id": "sailwind",
+      "gameName": "Sailwind",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Gerçekçi yelken fiziği ve keşfedilecek geniş bir açık dünya sunan yelken simülatörü. Kargo teslimat görevlerine çıkın, teknenizi özelleştirin, balık tutmayı ve yemek yapmayı deneyin. Rahatlatıcı bir günlük yelken gezintisi mi yoksa destansı bir okyanus yolculuğu mu? Yelken maceranız burada başlıyor!",
+      "genres": [
+        "Macera",
+        "Simülasyon",
+        "Hayatta kalma",
+        "Açık dünya"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-13",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1764530
+      },
+      "package": {
+        "url": null,
+        "size": 202723391,
+        "sha256": "5251236b6aead8a50646bbad9e117f03ce5548f28f2638b62f3138e23ae78543",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sailwind-v1.0/sailwind-1.0.mfp",
+          "size": 202726511,
+          "sha256": "1957722ac4a6b97b4aa5ac10ddf02e825d06b5208c0c4cee92628cd3275b1589"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "pawshot",
       "gameName": "PAWSHOT",
