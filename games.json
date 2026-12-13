@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 356,
+  "catalogVersion": 357,
   "patches": [
     {
       "id": "click-clock",
@@ -1949,11 +1949,11 @@
         "Anime"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-13",
+      "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Dosya ekleme / değiştirme",
+        "Kurulum": "Oyun dosyasına işlenir",
         "Çeviren": "MemoFast ekibi"
       },
       "detect": {
@@ -1961,12 +1961,18 @@
         "steamAppId": 4898730
       },
       "package": {
-        "url": null,
-        "size": 0,
-        "sha256": "",
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/general-jeon-v1.0/general-jeon-1.0.zip",
+        "size": 7342015,
+        "sha256": "1e11b8ccf675b5ca0ba58d2920ab4d6fa70835540504e39908814e9066e1a7e4",
         "sealed": null
       },
-      "installer": null,
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
       "mobile": null
     },
     {
