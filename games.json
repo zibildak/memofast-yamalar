@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 360,
+  "catalogVersion": 361,
   "patches": [
     {
       "id": "pawshot",
@@ -2774,8 +2774,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-13T19:15:13.0456723Z",
-      "freeKey": "RkHD1DCbAE8ACMNUUD4Uh7bD85zxsPgSBS/GTlsgmlQ=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -3936,8 +3934,6 @@
       "title": "Türkçe Yama",
       "version": "1.1",
       "tier": "pro",
-      "freeUntil": "2026-12-13T19:56:48.2421379Z",
-      "freeKey": "2t8vNCo+WpHNOHSvxIYayezru+E+8kd23ek8IS8G97U=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -9236,7 +9232,7 @@
       "id": "archeage-chronicles",
       "gameName": "ArcheAge Chronicles",
       "title": "Türkçe Yama",
-      "version": "1.2",
+      "version": "1.3",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -9251,7 +9247,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-13",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -9264,12 +9260,12 @@
       },
       "package": {
         "url": null,
-        "size": 1793345,
-        "sha256": "8bf6d8aa465e2142670d0de385583d3da2b30f9f456b440ba8d2a6e0b688e6c5",
+        "size": 1910163,
+        "sha256": "5c99ebf7620a94634f34f24cd5aa7e474f67a5774302d348c1109792c350c821",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/archeage-chronicles-v1.2/archeage-chronicles-1.2.mfp",
-          "size": 1793393,
-          "sha256": "00496f055fbacf6a982efadef9ac6418fd63407720b4caf4008ef42844089571"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/archeage-chronicles-v1.3/archeage-chronicles-1.3.mfp",
+          "size": 1910211,
+          "sha256": "0bef90cdaed0d42f77eccbd46dd475fe4c80761c983a1037639a1cdad6507156"
         }
       },
       "installer": {
