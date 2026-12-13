@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 362,
+  "catalogVersion": 363,
   "patches": [
+    {
+      "id": "inner-scales-2",
+      "gameName": "Inner Scales 2",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Inner Scales 2, birinci şahıs bakış açısıyla oynanan sürükleyici bir FMV oyunudur. Xinyuan web sitesinin ardındaki uğursuz komployu gizlice araştıran Zhang Cheng rolündesiniz. Birden fazla acımasız meydan okuma turunda on üç kadın başrole katılın. Seçimleriniz, dallanan hikâyeleri tetikler ve farklı kahramanlarla benzersiz sonların kilidini açar.",
+      "genres": [
+        "Macera",
+        "RPG",
+        "Simülasyon",
+        "Hayatta kalma",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-14",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5427600
+      },
+      "package": {
+        "url": null,
+        "size": 4747962,
+        "sha256": "7f8f8cae8f7520333778e5742c29d750e0c64f946c883e90c9670589a0f79b78",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/inner-scales-2-v1.0/inner-scales-2-1.0.mfp",
+          "size": 4748058,
+          "sha256": "00421d34280f0ac6b04d65338841b6968ecd225d1e36c3a7aa59f272d11b5617"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "sailwind",
       "gameName": "Sailwind",
