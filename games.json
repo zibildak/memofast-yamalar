@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 364,
+  "catalogVersion": 365,
   "patches": [
     {
       "id": "inner-scales-2",
@@ -1381,8 +1381,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-14T21:35:09.2985915Z",
-      "freeKey": "FpG5eSt7D1CbhOzcCcmVmLkECdHckNR7ttO0pVL1+kI=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1422,8 +1420,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-14T21:25:04.5663444Z",
-      "freeKey": "xxbmjHkm5EVhFiNuZ4C47c/0a6LlEeQ+hLjfs5P2zXI=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1463,7 +1459,7 @@
       "id": "silver-palace",
       "gameName": "Silver Palace",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": "patches/silver-palace/cover-bfaad155ac.jpg",
       "hero": "patches/silver-palace/hero-62ea2829cc.jpg",
@@ -1477,7 +1473,7 @@
         "Anime"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -1493,12 +1489,12 @@
       },
       "package": {
         "url": null,
-        "size": 2798876,
-        "sha256": "0b2cf4b831a8ffdf60da9bd8dea31392a412eccd819e98a937246eb76557b3ff",
+        "size": 5597736,
+        "sha256": "d4ef50705fe440bb94c0e298ce535c5cf474877fe2cc31b1a60f127e001d73a9",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.0/silver-palace-1.0.mfp",
-          "size": 2798940,
-          "sha256": "f025a0beb1ed39749c60c47456a9b91826ff02be466bc645459406b67da0ff7d"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.1/silver-palace-1.1.mfp",
+          "size": 5597848,
+          "sha256": "314b5ed7c56503e70bca9e0502452b2f0660f82a6d1a25c2091edead22978884"
         }
       },
       "installer": null,
@@ -2779,8 +2775,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-14T20:16:01.4985896Z",
-      "freeKey": "91+6dpQpW4seY1i3aEmlbf3St8qxex+o4vfVMaFOTeA=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2822,8 +2816,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-14T19:57:10.2110622Z",
-      "freeKey": "w8sxTwLJA+WkM/Jc4/O0xmPRQ2kRCRuHl1uZvBIR7yY=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
