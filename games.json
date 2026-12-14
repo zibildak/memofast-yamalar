@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 363,
+  "catalogVersion": 364,
   "patches": [
     {
       "id": "inner-scales-2",
@@ -1464,7 +1464,7 @@
       "gameName": "Silver Palace",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": "patches/silver-palace/cover-bfaad155ac.jpg",
       "hero": "patches/silver-palace/hero-62ea2829cc.jpg",
       "color": "#26352C",
@@ -1477,8 +1477,8 @@
         "Anime"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-12",
-      "comingSoon": true,
+      "updatedAt": "2026-12-14",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1486,13 +1486,20 @@
       },
       "detect": {
         "mustExist": [],
-        "steamAppId": null
+        "steamAppId": 1698500,
+        "paths": [
+          "%USERPROFILE%\\Epic Games\\SilverPalaceLauncherEpic\\epic\\Game\\Silver Palace Epic"
+        ]
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 2798876,
+        "sha256": "0b2cf4b831a8ffdf60da9bd8dea31392a412eccd819e98a937246eb76557b3ff",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.0/silver-palace-1.0.mfp",
+          "size": 2798940,
+          "sha256": "f025a0beb1ed39749c60c47456a9b91826ff02be466bc645459406b67da0ff7d"
+        }
       },
       "installer": null,
       "mobile": null
