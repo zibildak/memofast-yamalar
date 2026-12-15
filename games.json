@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 368,
+  "catalogVersion": 369,
   "patches": [
     {
       "id": "silver-palace-mobil",
@@ -8599,7 +8599,7 @@
       "id": "where-winds-meet-mobil",
       "gameName": "Where Winds Meet Mobil",
       "title": "Mobil Türkçe Yama",
-      "version": "1.1",
+      "version": "1.2",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -8615,7 +8615,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-05",
+      "updatedAt": "2026-12-15",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -8629,12 +8629,12 @@
       },
       "package": {
         "url": null,
-        "size": 57387277,
-        "sha256": "7588f6f571faa92fc21bcb0119b16e51d2f731d0ba846682adedac70cf0068ec",
+        "size": 61653968,
+        "sha256": "eb67670c2006ee94ac0f6a47534bec67629e03fec2026bde21f44fd344992565",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/where-winds-meet-mobil-v1.1/where-winds-meet-mobil-1.1.mfp",
-          "size": 57388173,
-          "sha256": "a7ee14256f4b9b4254d13349b43b154be31c75a4d08259878b2e7640ae90c5bb"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/where-winds-meet-mobil-v1.2/where-winds-meet-mobil-1.2.mfp",
+          "size": 61654928,
+          "sha256": "f887745f322aa7c468c6e82b0ae3837bc925885180abc962c2fed753ddea79d7"
         }
       },
       "installer": null,
