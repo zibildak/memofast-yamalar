@@ -1,4 +1,4 @@
 {
-  "data": "{\r\n  \"version\": \"1.0.28\",\r\n  \"notes\": [\r\n    \"Güvenlik eklentileri\",\r\n    \"Birkaç küçük düzeltme\"\r\n  ],\r\n  \"url\": \"https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.28.exe\",\r\n  \"sha256\": \"ed3531634da40fdbce6ba55abc356bc1e9ecae34845a47b245ad85aa2236672b\",\r\n  \"size\": 83933608,\r\n  \"mandatory\": true,\r\n  \"publishedAt\": \"2026-12-08\"\r\n}",
-  "sig": "jcVwDWWNbaWU3Y7qioU/izGXT71LTla/qvVpAUYGFNtYdVhrghj7xyxKjaR3e7YBj3t7j3TRKI9k7P8AWvCrfw=="
+  "data": "{\r\n  \"version\": \"1.0.29\",\r\n  \"notes\": [\r\n    \"çeşitli düzeltmeler ve iyileştirmeler yapıldı\",\r\n    \"nasıl kullanılır videoları eklendi\",\r\n    \"pro kod zaman çizelgesi düzeltildi\"\r\n  ],\r\n  \"url\": \"https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.29.exe\",\r\n  \"sha256\": \"1e08aabc7501c08891ad2a15e49ad097dfdbba08c70e97a10d7c1ae4bb53dc4e\",\r\n  \"size\": 83953401,\r\n  \"mandatory\": true,\r\n  \"publishedAt\": \"2026-12-15\"\r\n}",
+  "sig": "QLYAc7yHhttw+nKcOm3I+et/0pJwfMoabZgonc0H8+QDROeliH6GyhZuOWWh/EzUkWqrs893BxRYb+a742zbtg=="
 }
