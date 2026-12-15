@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 372,
+  "catalogVersion": 373,
   "patches": [
+    {
+      "id": "silent-hill-2-dublaj-seslendirme",
+      "gameName": "SILENT HILL 2 Dublaj",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "\"Benim adım... Maria,\" kadın gülümsüyor. Yüzü, sesi... Tıpkı onun gibi.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Korku",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-15",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2124490
+      },
+      "package": {
+        "url": null,
+        "size": 297124036,
+        "sha256": "27475b1a54c12e9b7eb558ab5dcf9fcca6a2064698cb80765ead2ac25ef0654a",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silent-hill-2-dublaj-seslendirme-v1.0/silent-hill-2-dublaj-seslendirme-1.0.mfp",
+          "size": 297128596,
+          "sha256": "7711b37c150fdec5595986b24f9247d9b1cb9c09c7befc25a400852a9fd1542b"
+        }
+      },
+      "installer": null,
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "silent-hill-2",
       "gameName": "SILENT HILL 2",
