@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 369,
+  "catalogVersion": 370,
   "patches": [
+    {
+      "id": "silent-hill-2",
+      "gameName": "SILENT HILL 2",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "\"Benim adım... Maria,\" kadın gülümsüyor. Yüzü, sesi... Tıpkı onun gibi.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Korku",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-15",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2124490
+      },
+      "package": {
+        "url": null,
+        "size": 3493639,
+        "sha256": "1d56a64961928e8c10b54d0b8abc577f35a38f2b60ac0e244ac3485ef6081480",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silent-hill-2-v1.0/silent-hill-2-1.0.mfp",
+          "size": 3493719,
+          "sha256": "9fdd1f6fd09eb6cc114a2f2be79eb6abbcd5b405c1dfd6ab4af09a18854100d3"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "silver-palace-mobil",
       "gameName": "Silver Palace Mobil",
