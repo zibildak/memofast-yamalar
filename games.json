@@ -1,9 +1,9 @@
 {
-  "catalogVersion": 373,
+  "catalogVersion": 374,
   "patches": [
     {
       "id": "silent-hill-2-dublaj-seslendirme",
-      "gameName": "SILENT HILL 2 Dublaj",
+      "gameName": "SILENT HILL 2",
       "title": "Türkçe Dublaj",
       "version": "1.0",
       "tier": "pro",
