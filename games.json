@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 370,
+  "catalogVersion": 371,
   "patches": [
     {
       "id": "silent-hill-2",
@@ -296,7 +296,9 @@
       "gameName": "Beer Thirty",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
+      "freeUntil": "2026-12-18T11:43:07.7411589Z",
+      "freeKey": "onfdLQNugNLmhaaCWyV6bsIhbHlaA7tBccixd9qOAFc=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -309,8 +311,8 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-13",
-      "comingSoon": true,
+      "updatedAt": "2026-12-15",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -322,9 +324,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 58860989,
+        "sha256": "f49d724919e391bb5ff0d380e9fb3abf9e7d33e2050c7d396add834749a345ff",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/beer-thirty-v1.0/beer-thirty-1.0.mfp",
+          "size": 58861917,
+          "sha256": "3c8f9fde17fa41ae825c4047a3474d57b128214a1851a18dd41686c99e35ab4e"
+        }
       },
       "installer": null,
       "mobile": null
