@@ -1,12 +1,13 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "notes": [
-    "Güvenlik eklentileri",
-    "Birkaç küçük düzeltme"
+    "çeşitli düzeltmeler ve iyileştirmeler yapıldı",
+    "nasıl kullanılır videoları eklendi",
+    "pro kod zaman çizelgesi düzeltildi"
   ],
-  "url": "https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.28.exe",
-  "sha256": "ed3531634da40fdbce6ba55abc356bc1e9ecae34845a47b245ad85aa2236672b",
-  "size": 83933608,
+  "url": "https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.29.exe",
+  "sha256": "1e08aabc7501c08891ad2a15e49ad097dfdbba08c70e97a10d7c1ae4bb53dc4e",
+  "size": 83953401,
   "mandatory": true,
-  "publishedAt": "2026-12-08"
+  "publishedAt": "2026-12-15"
 }
