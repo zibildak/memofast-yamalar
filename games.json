@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 371,
+  "catalogVersion": 372,
   "patches": [
     {
       "id": "silent-hill-2",
@@ -2213,8 +2213,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-15T15:58:57.6732011Z",
-      "freeKey": "dzcZLVcu7raH5XhbUPGKR+tf2Iqk6x3IVRnWKdkF4AQ=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2372,7 +2370,9 @@
       "gameName": "The Tram",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
+      "freeUntil": "2026-12-18T17:25:19.688646Z",
+      "freeKey": "ezO3ZT9RkdJUa0mSylbfYmAwgQJNNFqQQM/Xa2t5ADo=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2384,8 +2384,8 @@
         "Yarış"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-15",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -2397,9 +2397,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 17627310,
+        "sha256": "e80da40bc6300ed2e3559ce9be00a0e11a97eaea04525dfb535b61886d95b9d3",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-tram-v1.0/the-tram-1.0.mfp",
+          "size": 17627598,
+          "sha256": "f25ba7a68586e4d36877272ee3e063318c66a75a0b2b62ea4900510073a963f2"
+        }
       },
       "installer": null,
       "mobile": null
@@ -2820,8 +2824,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-15T15:58:30.4986882Z",
-      "freeKey": "TgA/T+YDXXixi/JDiQ7lrorVx6AiLH/P/BGnw2Oxkbw=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
