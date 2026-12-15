@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 367,
+  "catalogVersion": 368,
   "patches": [
     {
       "id": "silver-palace-mobil",
@@ -10309,7 +10309,7 @@
       "id": "where-winds-meet",
       "gameName": "Where Winds Meet",
       "title": "Türkçe Yama",
-      "version": "1.8",
+      "version": "1.9",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -10347,12 +10347,12 @@
       },
       "package": {
         "url": null,
-        "size": 75643513,
-        "sha256": "7a87616d8238f93cd60fd28b40e44d0b556bf79002f65e6eac1d546ed9f4261a",
+        "size": 184827330,
+        "sha256": "71a98762002fe110b522a0ed5972763cb7ee17f7a59068ceeeccd9401e92c464",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/where-winds-meet-v1.8/where-winds-meet-1.8.mfp",
-          "size": 75644697,
-          "sha256": "8f32f9c9b8ecdd129c10521901a3bec08aad3eae5754be20b7735b37d9f94e7e"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/where-winds-meet-v1.9/where-winds-meet-1.9.mfp",
+          "size": 184830178,
+          "sha256": "c258779db32438f30128b12560300a4f624dbef2ca2a5f577faba0b144d3037a"
         }
       },
       "installer": null,
