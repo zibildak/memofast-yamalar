@@ -1,13 +1,13 @@
 {
-  "version": "1.0.29",
+  "version": "1.0.30",
   "notes": [
-    "çeşitli düzeltmeler ve iyileştirmeler yapıldı",
-    "nasıl kullanılır videoları eklendi",
-    "pro kod zaman çizelgesi düzeltildi"
+    "Sol menüye Dublaj bölümü eklendi, Türkçe dublajlı oyunların hepsi orada",
+    "Kartlardaki dublaj ve mobil ikonları büyütüldü, PC yamalarına bilgisayar ikonu eklendi",
+    "Sol menü sadeleştirildi: Yamalarım artık ana sayfanın ortasından açılıyor, Oylama kaldırıldı"
   ],
-  "url": "https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.29.exe",
-  "sha256": "1e08aabc7501c08891ad2a15e49ad097dfdbba08c70e97a10d7c1ae4bb53dc4e",
-  "size": 83953401,
+  "url": "https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.30.exe",
+  "sha256": "7fe169fc4cd0536c013b45608bb6351b45166dcb3e654d1bc715d420ac16a321",
+  "size": 83953837,
   "mandatory": true,
-  "publishedAt": "2026-12-15"
+  "publishedAt": "2026-12-16"
 }
