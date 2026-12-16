@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 376,
+  "catalogVersion": 377,
   "patches": [
     {
       "id": "the-witcher-3-wild-hunt-remastered-seslendirme",
@@ -1245,7 +1245,9 @@
       "gameName": "Hoodies Squad: Alcoholypse",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
+      "freeUntil": "2026-12-19T20:40:24.8764374Z",
+      "freeKey": "P5F0Hjyr5Ab6c0KfPUYDZPxJ+kmjXHw5vFhyBZjEgdc=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1257,8 +1259,8 @@
         "Hikâye odaklı"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-13",
-      "comingSoon": true,
+      "updatedAt": "2026-12-16",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1270,9 +1272,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 242008,
+        "sha256": "c8af2195ead5c210ee9ca3196412f7288810591382091e6a732cc8ddb4d1dec5",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/hoodies-squad-alcoholypse-v1.0/hoodies-squad-alcoholypse-1.0.mfp",
+          "size": 242040,
+          "sha256": "e3756d2933ef17412f8a0f2988130877338951f0595526a1fe7742376aa512c6"
+        }
       },
       "installer": null,
       "mobile": null
