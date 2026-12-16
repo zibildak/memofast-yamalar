@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 377,
+  "catalogVersion": 378,
   "patches": [
     {
       "id": "the-witcher-3-wild-hunt-remastered-seslendirme",
@@ -1649,7 +1649,7 @@
       "id": "silver-palace",
       "gameName": "Silver Palace",
       "title": "Türkçe Yama",
-      "version": "1.1",
+      "version": "1.2",
       "tier": "pro",
       "cover": "patches/silver-palace/cover-bfaad155ac.jpg",
       "hero": "patches/silver-palace/hero-62ea2829cc.jpg",
@@ -1663,7 +1663,7 @@
         "Anime"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-16",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -1679,12 +1679,12 @@
       },
       "package": {
         "url": null,
-        "size": 5597736,
-        "sha256": "d4ef50705fe440bb94c0e298ce535c5cf474877fe2cc31b1a60f127e001d73a9",
+        "size": 8396764,
+        "sha256": "9a6dcdaf7ff9b4b1b0c95b100f7ede9be8cc24f9966cecf654e4763318ce86b0",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.1/silver-palace-1.1.mfp",
-          "size": 5597848,
-          "sha256": "314b5ed7c56503e70bca9e0502452b2f0660f82a6d1a25c2091edead22978884"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.2/silver-palace-1.2.mfp",
+          "size": 8396924,
+          "sha256": "4e98db1b614abf1b71fc0d81620a874656797d7fe478e1743f0c941dd747004d"
         }
       },
       "installer": null,
