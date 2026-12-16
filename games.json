@@ -1,6 +1,56 @@
 {
-  "catalogVersion": 375,
+  "catalogVersion": 376,
   "patches": [
+    {
+      "id": "the-witcher-3-wild-hunt-remastered-seslendirme",
+      "gameName": "The Witcher 3 Wild Hunt Remastered",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "The Witcher 3: Wild Hunt — Remastered, bu övülen rol yapma oyununu bir dizi yükseltme ve geliştirmeyle günümüze taşıyor. Kiralık canavar avcısı Rivialı Geralt olun ve evlatlık kızınız Ciri'yi bulmak için karanlık fantastik bir açık dünyada destansı bir yolculuğa çıkın.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Açık dünya",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-16",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 292030
+      },
+      "package": {
+        "url": null,
+        "size": 1883791641,
+        "sha256": "8d1eae9353b15ca9b3a07a5f8998038096b5db978aca0c0838a795d0e34708e5",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-witcher-3-wild-hunt-remastered-seslendirme-v1.0/the-witcher-3-wild-hunt-remastered-seslendirme-1.0.mfp",
+          "size": 1883820409,
+          "sha256": "fa6d72b3f2ea4549b6d3fddc421d3bf1a87a25dd7d0cade5209c372ecb55b6fc"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "silent-hill-2-dublaj-seslendirme",
       "gameName": "SILENT HILL 2",
@@ -224,8 +274,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-16T18:44:53.4375065Z",
-      "freeKey": "XGl34CibHiEWbTWm3OsZ0/kakI1VyWAGR8ZZjICC6x8=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2203,8 +2251,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-16T07:55:21.0002534Z",
-      "freeKey": "PmONzIJCRyHkY/+6HGtR2Sc0Jqsey/puQiXzhYCKNXo=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
