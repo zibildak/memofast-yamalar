@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 378,
+  "catalogVersion": 379,
   "patches": [
     {
       "id": "the-witcher-3-wild-hunt-remastered-seslendirme",
@@ -5286,8 +5286,8 @@
     {
       "id": "soulframe-dublaj",
       "gameName": "Soulframe",
-      "title": "Türkçe Yama",
-      "version": "1.5",
+      "title": "Türkçe Dublaj",
+      "version": "1.6",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -5303,13 +5303,12 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-17",
       "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Oyun dosyasına işlenir",
-        "Seslendirme": "MemoFast ekibi",
-        "Çeviren": "MemoFast ekibi"
+        "Seslendirme": "MemoFast ekibi"
       },
       "detect": {
         "mustExist": [],
@@ -5320,12 +5319,12 @@
       },
       "package": {
         "url": null,
-        "size": 86808391,
-        "sha256": "999df0e03a5324d35cd75ec049bb32ad434c1f24bee7ebd3015c8c2533defee9",
+        "size": 90202244,
+        "sha256": "f8cad75d49dfc97945d1a9a744131f6f082822aaacbb64fe7dad93e9fa3ae520",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-dublaj-v1.5/soulframe-dublaj-1.5.mfp",
-          "size": 86809735,
-          "sha256": "6a6155e4700076f865c1afde94fb873d25d73225a8db8411b8be950f78347d7f"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-dublaj-v1.6/soulframe-dublaj-1.6.mfp",
+          "size": 90203652,
+          "sha256": "d3508f27b65c5c251d7b652d3985223caddd55d00981131a3d17da79d2ff6599"
         }
       },
       "installer": {
@@ -5335,7 +5334,8 @@
         "env": {},
         "watchFiles": []
       },
-      "mobile": null
+      "mobile": null,
+      "kind": "dublaj-oyun"
     },
     {
       "id": "toto-s-journey",
