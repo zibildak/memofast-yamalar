@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 379,
+  "catalogVersion": 380,
   "patches": [
     {
       "id": "the-witcher-3-wild-hunt-remastered-seslendirme",
@@ -1649,7 +1649,7 @@
       "id": "silver-palace",
       "gameName": "Silver Palace",
       "title": "Türkçe Yama",
-      "version": "1.2",
+      "version": "1.3",
       "tier": "pro",
       "cover": "patches/silver-palace/cover-bfaad155ac.jpg",
       "hero": "patches/silver-palace/hero-62ea2829cc.jpg",
@@ -1662,8 +1662,8 @@
         "Açık dünya",
         "Anime"
       ],
-      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-16",
+      "warning": "LÜTFEN OKU! Oyun önce bir kez açılıp güncellemesini bitirmeli, yama ondan sonra oyun kapalıyken kurulmalı.\r\nBu zip sadece 1.0.1.11 sürümü için. Oyun güncellenince yama çalışmayabilir; yeni sürüm gelince haber ver, yenilerim.\r\nYama oyunun kendi dosyasını değiştiriyor, ban riski var.",
+      "updatedAt": "2026-12-17",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -1679,12 +1679,12 @@
       },
       "package": {
         "url": null,
-        "size": 8396764,
-        "sha256": "9a6dcdaf7ff9b4b1b0c95b100f7ede9be8cc24f9966cecf654e4763318ce86b0",
+        "size": 66222242,
+        "sha256": "cb4520ca35cd92d3be992c5c48214eedeaea989c913176a365864696e8680798",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.2/silver-palace-1.2.mfp",
-          "size": 8396924,
-          "sha256": "4e98db1b614abf1b71fc0d81620a874656797d7fe478e1743f0c941dd747004d"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.3/silver-palace-1.3.mfp",
+          "size": 66223282,
+          "sha256": "c88ad9b0b00d56191b9f1e55e4b2528bf5d85bd9039956d513e1a3803d9f83cf"
         }
       },
       "installer": null,
