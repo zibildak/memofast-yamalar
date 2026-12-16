@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 374,
+  "catalogVersion": 375,
   "patches": [
     {
       "id": "silent-hill-2-dublaj-seslendirme",
@@ -1383,8 +1383,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-15T21:05:13.2874313Z",
-      "freeKey": "vadE8PiYHGEWjXBqYjhbm3ajn/9vfFlkh0OfujXIUWQ=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2677,7 +2675,9 @@
       "gameName": "Sandcastle",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
+      "freeUntil": "2026-12-19T06:32:42.2008647Z",
+      "freeKey": "FjimRtt/DM2pyu6f5v7o2vksreE9XSEfpveODxsluyg=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2688,8 +2688,8 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-16",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -2701,9 +2701,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 46570070,
+        "sha256": "cf7702b34fd126995688b6390450d48250e51c49271e2a82da674a9e8f50b3e9",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sandcastle-v1.0/sandcastle-1.0.mfp",
+          "size": 46570806,
+          "sha256": "e87e1cca6b6bff1121d7c1ec36d10abbe4333e7bc14e26302e0b8caa2f87d6b7"
+        }
       },
       "installer": null,
       "mobile": null
