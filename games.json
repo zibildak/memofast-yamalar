@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 391,
+  "catalogVersion": 392,
   "patches": [
     {
       "id": "blackfrost-the-long-dark-2",
@@ -4669,7 +4669,7 @@
       "id": "the-last-caretaker",
       "gameName": "The Last Caretaker",
       "title": "Türkçe Yama",
-      "version": "1.1",
+      "version": "1.2",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -4683,7 +4683,7 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-18",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -4696,12 +4696,12 @@
       },
       "package": {
         "url": null,
-        "size": 7059201,
-        "sha256": "b245a5bf22c4bc665f07511cb6a46b60a694da50b5484c831c478467774e23aa",
+        "size": 7518918,
+        "sha256": "7c362652d6f4324775af87d2e13b23d601a897c95c9eb5c03677263f7376159d",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-last-caretaker-v1.1/the-last-caretaker-1.1.mfp",
-          "size": 7059329,
-          "sha256": "14ed798c1402c1c594f856acda5c723a38628b1a5fa4737d612eb54e49620e30"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-last-caretaker-v1.2/the-last-caretaker-1.2.mfp",
+          "size": 7519062,
+          "sha256": "a590cc175c25fec485e4811c230c5585553c197729a3858a27fd530831185210"
         }
       },
       "installer": null,
