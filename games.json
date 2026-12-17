@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 380,
+  "catalogVersion": 381,
   "patches": [
     {
       "id": "the-witcher-3-wild-hunt-remastered-seslendirme",
@@ -3464,7 +3464,7 @@
       "id": "the-last-caretaker",
       "gameName": "The Last Caretaker",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -3478,7 +3478,7 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-17",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -3491,12 +3491,12 @@
       },
       "package": {
         "url": null,
-        "size": 7300153,
-        "sha256": "672e34b86ae4ae93048e198066083f1c73e84834f152a4e5109dcbf832c1daf9",
+        "size": 7059201,
+        "sha256": "b245a5bf22c4bc665f07511cb6a46b60a694da50b5484c831c478467774e23aa",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-last-caretaker-v1.0/the-last-caretaker-1.0.mfp",
-          "size": 7300281,
-          "sha256": "16d59894725f1cadfae539b1c9579f435e6c6e7c75437d868ee2b311a4096a43"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-last-caretaker-v1.1/the-last-caretaker-1.1.mfp",
+          "size": 7059329,
+          "sha256": "14ed798c1402c1c594f856acda5c723a38628b1a5fa4737d612eb54e49620e30"
         }
       },
       "installer": null,
