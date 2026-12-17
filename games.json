@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 390,
+  "catalogVersion": 391,
   "patches": [
+    {
+      "id": "blackfrost-the-long-dark-2",
+      "gameName": "BLACKFROST: The Long Dark 2",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Aurora'nın ortaya çıkışından ve dünyanın kararmasından beş yıl sonra, Harmont halkı ve onun uçsuz bucaksız vahşi çevresi Sessiz Kıyamet'te hayatta kalma mücadelesi veriyor. Türün öncüsünden bir dizi yeni tehlikeye ve yepyeni bir hayatta kalma sanal alanına karşı tek başınıza veya başkalarıyla birlikte hayatta kalın. Birlikte yaşayın. Yalnız öl.",
+      "genres": [
+        "Aksiyon",
+        "Simülasyon",
+        "Strateji",
+        "Hayatta kalma",
+        "Açık dünya",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-18",
+      "comingSoon": true,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1586260
+      },
+      "package": {
+        "url": null,
+        "size": 0,
+        "sha256": "",
+        "sealed": null
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "mountain-temple-divination-blessings",
       "gameName": "Mountain Temple: Divination & Blessings",
