@@ -1,9 +1,9 @@
 {
-  "catalogVersion": 384,
+  "catalogVersion": 385,
   "patches": [
     {
       "id": "soulframe-seslendirme",
-      "gameName": "Soulframe Dublaj",
+      "gameName": "Soulframe",
       "title": "Türkçe Dublaj",
       "version": "1.7",
       "tier": "pro",
