@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 388,
+  "catalogVersion": 389,
   "patches": [
     {
       "id": "soulframe-seslendirme",
@@ -1984,8 +1984,8 @@
         "Simülasyon"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-17",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1996,9 +1996,9 @@
         "steamAppId": 5303380
       },
       "package": {
-        "url": null,
-        "size": 0,
-        "sha256": "",
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/fih-v1.0/fih-1.0.zip",
+        "size": 16715770,
+        "sha256": "29817b42be851e537a78ef0691abbce390910516762e58ec4570912815a21f08",
         "sealed": null
       },
       "installer": null,
