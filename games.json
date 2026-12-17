@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 386,
+  "catalogVersion": 387,
   "patches": [
     {
       "id": "soulframe-seslendirme",
@@ -194,7 +194,7 @@
       "id": "silver-palace-mobil",
       "gameName": "Silver Palace Mobil",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": "patches/silver-palace-mobil/cover-b2f217a5c9.png",
       "hero": null,
@@ -208,7 +208,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-17",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -222,12 +222,12 @@
       },
       "package": {
         "url": null,
-        "size": 2799008,
-        "sha256": "6a2ca774ffd42e68e385fefd50d9da5a7e2b18ac8ca325a0618c523c8115173d",
+        "size": 4131237,
+        "sha256": "782b00d13af9d1816048d7ef4ef7869d81d02c7e75989fae68fb7610dcb82128",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-mobil-v1.0/silver-palace-mobil-1.0.mfp",
-          "size": 2799072,
-          "sha256": "803abf9d6a76f4dacb63a22839694f2a2ab9603b209d769b86016d5f7e4403b1"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-mobil-v1.1/silver-palace-mobil-1.1.mfp",
+          "size": 4131317,
+          "sha256": "ead1fd727e413e2641a93307f743f896bb16cb12176627928e03b1b1256488ac"
         }
       },
       "installer": null,
