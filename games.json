@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 381,
+  "catalogVersion": 382,
   "patches": [
     {
       "id": "the-witcher-3-wild-hunt-remastered-seslendirme",
@@ -5287,7 +5287,7 @@
       "id": "soulframe-dublaj",
       "gameName": "Soulframe",
       "title": "Türkçe Dublaj",
-      "version": "1.6",
+      "version": "1.7",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -5322,9 +5322,9 @@
         "size": 90202244,
         "sha256": "f8cad75d49dfc97945d1a9a744131f6f082822aaacbb64fe7dad93e9fa3ae520",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-dublaj-v1.6/soulframe-dublaj-1.6.mfp",
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-dublaj-v1.7/soulframe-dublaj-1.7.mfp",
           "size": 90203652,
-          "sha256": "d3508f27b65c5c251d7b652d3985223caddd55d00981131a3d17da79d2ff6599"
+          "sha256": "d9f4614118739c6ddfbce19b2f9d3665356531937351b0363e5ca8ef5432dee2"
         }
       },
       "installer": {
