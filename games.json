@@ -1,6 +1,60 @@
 {
-  "catalogVersion": 382,
+  "catalogVersion": 383,
   "patches": [
+    {
+      "id": "soulframe-seslendirme",
+      "gameName": "Soulframe Dublaj",
+      "title": "Türkçe Dublaj",
+      "version": "1.7",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "Soulframeyi Türkçe Dublaj oynayabilirsiniz, npc ler de dahil tüm oyun türkçe dublaj yapılmıştır",
+      "about": "Warframe'in yaratıcılarından yeni bir Fantastik Aksiyon RPG'si doğuyor. Dünyayı kasıp kavuran bir yozlaşmaya karşı mücadele ederken kılıç, yay ve büyüyle efsanenizi yaratın.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Açık dünya",
+        "Souls-like",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-17",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4095380,
+        "paths": [
+          "%LOCALAPPDATA%\\Soulframe\\Downloaded\\Public"
+        ]
+      },
+      "package": {
+        "url": null,
+        "size": 90202244,
+        "sha256": "f8cad75d49dfc97945d1a9a744131f6f082822aaacbb64fe7dad93e9fa3ae520",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/soulframe-seslendirme-v1.7/soulframe-seslendirme-1.7.mfp",
+          "size": 90203652,
+          "sha256": "bb385ae6511591b3deba504481914668a2f0e00d7cae8bd40526786188746318"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "the-witcher-3-wild-hunt-remastered-seslendirme",
       "gameName": "The Witcher 3 Wild Hunt Remastered",
