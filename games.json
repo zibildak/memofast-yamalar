@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 387,
+  "catalogVersion": 388,
   "patches": [
     {
       "id": "soulframe-seslendirme",
@@ -2823,7 +2823,7 @@
       "gameName": "Act Normal",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2833,8 +2833,8 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-17",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -2846,9 +2846,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 8952,
+        "sha256": "657eb4e07b318df6b690b777c6abf86bc6cd2004a0adff49aceaee06e5ec5575",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/act-normal-v1.0/act-normal-1.0.mfp",
+          "size": 8984,
+          "sha256": "d7d0855d43702401ba67ed7ac2b4a3e5b473aa7cab4be00dfaec15d84931c21e"
+        }
       },
       "installer": null,
       "mobile": null
