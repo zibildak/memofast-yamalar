@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 394,
+  "catalogVersion": 395,
   "patches": [
     {
       "id": "blackfrost-the-long-dark-2",
@@ -3742,9 +3742,9 @@
     {
       "id": "tankrat",
       "gameName": "TankRat",
-      "title": "Türkçe Yama",
+      "title": "Türkçe Yama Demo",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -3757,8 +3757,8 @@
         "Hikâye odaklı"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-18",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -3770,9 +3770,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 2648050,
+        "sha256": "bc4d62b5348f81a0cce8f5e5bdfaadf10874dfa59d451e494dfdab51a3e2e639",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/tankrat-v1.0/tankrat-1.0.mfp",
+          "size": 2648114,
+          "sha256": "76b587960ff488656ddde68294dbb6845c63481524b73a6b6eba65978aecaa4e"
+        }
       },
       "installer": null,
       "mobile": null
