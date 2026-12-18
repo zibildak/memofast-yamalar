@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 392,
+  "catalogVersion": 393,
   "patches": [
     {
       "id": "blackfrost-the-long-dark-2",
@@ -3707,7 +3707,7 @@
       "gameName": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -3719,8 +3719,8 @@
         "Anime"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-18",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -3732,9 +3732,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 27605026,
+        "sha256": "fe965dcabfce1d2fdc3ff751cfddd53a9622de75d2b50e1f6dbdd772bb56ba4b",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sakura-no-uta-to-dance-over-the-cherry-blossoms-v1.0/sakura-no-uta-to-dance-over-the-cherry-blossoms-1.0.mfp",
+          "size": 27605474,
+          "sha256": "0578b4b86966a030003caea52ea21ca8e89130b6ccf1a8cd828c7285fed1f27d"
+        }
       },
       "installer": null,
       "mobile": null
