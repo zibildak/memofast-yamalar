@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 393,
+  "catalogVersion": 394,
   "patches": [
     {
       "id": "blackfrost-the-long-dark-2",
@@ -1589,8 +1589,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-18T11:43:07.7411589Z",
-      "freeKey": "onfdLQNugNLmhaaCWyV6bsIhbHlaA7tBccixd9qOAFc=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -3665,8 +3663,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-18T17:25:19.688646Z",
-      "freeKey": "ezO3ZT9RkdJUa0mSylbfYmAwgQJNNFqQQM/Xa2t5ADo=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -11395,7 +11391,7 @@
       "id": "once-human",
       "gameName": "Once Human",
       "title": "Türkçe Yama",
-      "version": "1.13",
+      "version": "1.14",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -11412,7 +11408,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-18",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -11426,12 +11422,12 @@
       },
       "package": {
         "url": null,
-        "size": 27043225,
-        "sha256": "6cb505f29d5783b3670cdfa10c0c1b7b6565a1b0a4c2d1ffaabc3b1c707e33d2",
+        "size": 28625147,
+        "sha256": "73d0d002bc8e0a23d3472b2752336e85a81de46f83dd47f44b7f2e4ee52e6d6f",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-v1.13/once-human-1.13.mfp",
-          "size": 27043657,
-          "sha256": "c4c7098057915d1452a495667c3c35ca6b8687b9a7efe0b726a55f79a1d130b0"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/once-human-v1.14/once-human-1.14.mfp",
+          "size": 28625611,
+          "sha256": "b3dded1f957c1f550b7806c2778df2d550aeb602c1eacee9ace8099f236cef01"
         }
       },
       "installer": null,
