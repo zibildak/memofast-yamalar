@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 395,
+  "catalogVersion": 396,
   "patches": [
     {
       "id": "blackfrost-the-long-dark-2",
@@ -3860,7 +3860,7 @@
       "gameName": "50 Trillion Grains Of Sand",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -3871,8 +3871,8 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-18",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -3884,9 +3884,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 1280806,
+        "sha256": "934be910b2b28616563d607d1123b16455800085aff2fda129b98365834858d1",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/50-trillion-grains-of-sand-v1.0/50-trillion-grains-of-sand-1.0.mfp",
+          "size": 1280854,
+          "sha256": "8bd8e153e87c1dee1a31a58ab47ad5cf83ac11d75ca43d9e9d6d0d50ed3ebfd2"
+        }
       },
       "installer": null,
       "mobile": null
