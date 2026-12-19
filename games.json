@@ -1,6 +1,72 @@
 {
-  "catalogVersion": 398,
+  "catalogVersion": 399,
   "patches": [
+    {
+      "id": "cyberpunk-2077-seslendirme",
+      "gameName": "Cyberpunk 2077",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera hikâyesidir.",
+      "genres": [
+        "Aksiyon",
+        "RPG",
+        "Açık dünya",
+        "Nişancı",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-19",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1091500
+      },
+      "package": {
+        "url": null,
+        "size": 3884371343,
+        "sha256": "bf5d7c99f592c2b22147929055d1f4da60091ab1f7ed7f4776755fd1da35689a",
+        "sealed": {
+          "url": "",
+          "size": 3884430639,
+          "sha256": "432940f8ecac563e72ba5814acd17edeab7a0a3a9256460cd222b42c979e681f",
+          "parts": [
+            {
+              "url": "https://github.com/zibildak/memofast-yamalar/releases/download/cyberpunk-2077-seslendirme-v1.0/cyberpunk-2077-seslendirme-1.0.mfp.001",
+              "size": 1048576000,
+              "sha256": "c4ec3103dd56ea73bbac6d902a310bd6e65fb8afe72f1e16f8bbfc85f4c2bada"
+            },
+            {
+              "url": "https://github.com/zibildak/memofast-yamalar/releases/download/cyberpunk-2077-seslendirme-v1.0/cyberpunk-2077-seslendirme-1.0.mfp.002",
+              "size": 1048576000,
+              "sha256": "1369c8a20025527c1c1774898a25232e2339b01a491549398d91e12be61d6825"
+            },
+            {
+              "url": "https://github.com/zibildak/memofast-yamalar/releases/download/cyberpunk-2077-seslendirme-v1.0/cyberpunk-2077-seslendirme-1.0.mfp.003",
+              "size": 1048576000,
+              "sha256": "78b89c2257d88cc53daccf22c975f1c22e48983c0ff009cce86165c4f221f7e1"
+            },
+            {
+              "url": "https://github.com/zibildak/memofast-yamalar/releases/download/cyberpunk-2077-seslendirme-v1.0/cyberpunk-2077-seslendirme-1.0.mfp.004",
+              "size": 738702639,
+              "sha256": "02827133a3c4c56ce641e38fc2b193430345446f7b0e6841e983790e78343f5f"
+            }
+          ]
+        }
+      },
+      "installer": null,
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "blackfrost-the-long-dark-2",
       "gameName": "BLACKFROST: The Long Dark 2",
