@@ -1,4 +1,4 @@
 {
-  "data": "{\r\n  \"version\": \"1.0.30\",\r\n  \"notes\": [\r\n    \"Sol menüye Dublaj bölümü eklendi, Türkçe dublajlı oyunların hepsi orada\",\r\n    \"Kartlardaki dublaj ve mobil ikonları büyütüldü, PC yamalarına bilgisayar ikonu eklendi\",\r\n    \"Sol menü sadeleştirildi: Yamalarım artık ana sayfanın ortasından açılıyor, Oylama kaldırıldı\"\r\n  ],\r\n  \"url\": \"https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.30.exe\",\r\n  \"sha256\": \"7fe169fc4cd0536c013b45608bb6351b45166dcb3e654d1bc715d420ac16a321\",\r\n  \"size\": 83953837,\r\n  \"mandatory\": true,\r\n  \"publishedAt\": \"2026-12-16\"\r\n}",
-  "sig": "AS2KsdN75FYCH2FeuIwJGR+8pJ4KBvgjslA2F9r9igqo6JXaHgUE21xCfINZhhR95E65DCNN3k1K7FQjbXsqcg=="
+  "data": "{\r\n  \"version\": \"1.0.31\",\r\n  \"notes\": [\r\n    \"Oyun dublajlarını kurmak için zorunlu güncelleme eklendi güncelleme yapmanız önerilir\"\r\n  ],\r\n  \"url\": \"https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.31.exe\",\r\n  \"sha256\": \"85731b451b9aabe9947130c649feb4bcf1cff70d046b6094b7220b05decc10f5\",\r\n  \"size\": 83961318,\r\n  \"mandatory\": true,\r\n  \"publishedAt\": \"2026-12-19\"\r\n}",
+  "sig": "jQhVgaQzxC4S54VlFJORcLKN8JcbO9W83kg8re9NboZ59erqYQ3epkumhXQgJh9hFxeXHrXAdGDn4HX6SXubHg=="
 }
