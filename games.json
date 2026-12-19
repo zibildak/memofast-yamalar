@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 396,
+  "catalogVersion": 397,
   "patches": [
     {
       "id": "blackfrost-the-long-dark-2",
@@ -2293,7 +2293,7 @@
       "gameName": "Snowed In",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2307,8 +2307,8 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-13",
-      "comingSoon": true,
+      "updatedAt": "2026-12-19",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -2320,9 +2320,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 202723391,
+        "sha256": "5251236b6aead8a50646bbad9e117f03ce5548f28f2638b62f3138e23ae78543",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/snowed-in-v1.0/snowed-in-1.0.mfp",
+          "size": 202726511,
+          "sha256": "b00ba6f532533198a5c6c97e23f0cb4dc6cd9d3d0d65bb26a2ca8ea76b66aa70"
+        }
       },
       "installer": null,
       "mobile": null
@@ -3937,8 +3941,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-19T06:32:42.2008647Z",
-      "freeKey": "FjimRtt/DM2pyu6f5v7o2vksreE9XSEfpveODxsluyg=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
