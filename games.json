@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 397,
+  "catalogVersion": 398,
   "patches": [
     {
       "id": "blackfrost-the-long-dark-2",
@@ -3801,12 +3801,12 @@
         "İnşa etme",
         "Çok oyunculu"
       ],
-      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "warning": "DİKKAT! YAMAYI KURDUKTAN SONRA AYARLARDAN DİLİ ALMANCA (DE) SEÇİN",
+      "updatedAt": "2026-12-19",
+      "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Dosya ekleme / değiştirme",
+        "Kurulum": "Oyun dosyasına işlenir",
         "Çeviren": "MemoFast ekibi"
       },
       "detect": {
@@ -3814,12 +3814,18 @@
         "steamAppId": 5533400
       },
       "package": {
-        "url": null,
-        "size": 0,
-        "sha256": "",
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dropnauts-v1.0/dropnauts-1.0.zip",
+        "size": 571133,
+        "sha256": "aeef6493d04f8bfb9def982ba362aa871f4de8eb4329a38ca5f0eddb255d823a",
         "sealed": null
       },
-      "installer": null,
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -true \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -true \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
       "mobile": null
     },
     {
