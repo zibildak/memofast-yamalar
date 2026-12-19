@@ -1,6 +1,68 @@
 {
-  "catalogVersion": 399,
+  "catalogVersion": 400,
   "patches": [
+    {
+      "id": "red-dead-redemption-2-seslendirme",
+      "gameName": "Red Dead Redemption 2",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Arthur Morgan ve Van der Linde çetesi kaçıyor. Federal ajanlar ve ödül avcılarının amansız takibi altında çete üyeleri hayatta kalabilmek için soyguna, yağmaya ve dövüşmeye devam ederek çetin toprakları geçmek zorunda.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Açık dünya",
+        "Nişancı",
+        "Hikâye odaklı",
+        "Çok oyunculu"
+      ],
+      "warning": "UYARI! Bilgisayarınızda ScriptHookRDR2 ve Lenny's Mod Loader kurulu değilse oyun İngilizce kalır, bu mod loaderleri kurup öyle dublajı ekleyin",
+      "updatedAt": "2026-12-20",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1174180
+      },
+      "package": {
+        "url": null,
+        "size": 2746651466,
+        "sha256": "27b0e2e09f610d098bb48589c2f287657d9eb30de33dc82621b6f47f6926b283",
+        "sealed": {
+          "url": "",
+          "size": 2746693402,
+          "sha256": "0a5b7e426f729a23413a9bff5da30b9cb43c4ec5fedd332dd51582e62c5d7aa7",
+          "parts": [
+            {
+              "url": "https://github.com/zibildak/memofast-yamalar/releases/download/red-dead-redemption-2-seslendirme-v1.0/red-dead-redemption-2-seslendirme-1.0.mfp.001",
+              "size": 1048576000,
+              "sha256": "e7b0a0a3b14d8105306e4601cd6c93fb24afcb0faaa6fe0639f83731c2166781"
+            },
+            {
+              "url": "https://github.com/zibildak/memofast-yamalar/releases/download/red-dead-redemption-2-seslendirme-v1.0/red-dead-redemption-2-seslendirme-1.0.mfp.002",
+              "size": 1048576000,
+              "sha256": "eab9c1f76096f188e547dbb8234fa46aa72c9b0d604d88d1ad2514d47f873d82"
+            },
+            {
+              "url": "https://github.com/zibildak/memofast-yamalar/releases/download/red-dead-redemption-2-seslendirme-v1.0/red-dead-redemption-2-seslendirme-1.0.mfp.003",
+              "size": 649541402,
+              "sha256": "85178bceadf0ce71bf9e7892af475f07d30f2c4ae41c3da5d7747343fcdf6842"
+            }
+          ]
+        }
+      },
+      "installer": null,
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "cyberpunk-2077-seslendirme",
       "gameName": "Cyberpunk 2077",
@@ -2515,8 +2577,6 @@
       "title": "Türkçe Yama",
       "version": "1.0",
       "tier": "pro",
-      "freeUntil": "2026-12-19T20:40:24.8764374Z",
-      "freeKey": "P5F0Hjyr5Ab6c0KfPUYDZPxJ+kmjXHw5vFhyBZjEgdc=",
       "cover": null,
       "hero": null,
       "color": "#26352C",
