@@ -1,13 +1,11 @@
 {
-  "version": "1.0.30",
+  "version": "1.0.31",
   "notes": [
-    "Sol menüye Dublaj bölümü eklendi, Türkçe dublajlı oyunların hepsi orada",
-    "Kartlardaki dublaj ve mobil ikonları büyütüldü, PC yamalarına bilgisayar ikonu eklendi",
-    "Sol menü sadeleştirildi: Yamalarım artık ana sayfanın ortasından açılıyor, Oylama kaldırıldı"
+    "Oyun dublajlarını kurmak için zorunlu güncelleme eklendi güncelleme yapmanız önerilir"
   ],
-  "url": "https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.30.exe",
-  "sha256": "7fe169fc4cd0536c013b45608bb6351b45166dcb3e654d1bc715d420ac16a321",
-  "size": 83953837,
+  "url": "https://github.com/zibildak/memofast-yamalar/releases/download/launcher/MemoFast-1.0.31.exe",
+  "sha256": "85731b451b9aabe9947130c649feb4bcf1cff70d046b6094b7220b05decc10f5",
+  "size": 83961318,
   "mandatory": true,
-  "publishedAt": "2026-12-16"
+  "publishedAt": "2026-12-19"
 }
