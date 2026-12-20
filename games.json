@@ -1,6 +1,57 @@
 {
-  "catalogVersion": 401,
+  "catalogVersion": 402,
   "patches": [
+    {
+      "id": "my-summer-car",
+      "gameName": "My Summer Car",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Yaz Arabam, mükemmel bir araba sahibi olma, inşa etme, tamir etme, ayarlama, bakım VE kalıcı ölüm hayatında hayatta kalma simülatörüdür. Oyuna yüzlerce parça ile başlıyorsunuz ve hem arabayı hem de motoru birleştiriyorsunuz.",
+      "genres": [
+        "Korku",
+        "Simülasyon",
+        "Hayatta kalma",
+        "Açık dünya",
+        "İnşa etme",
+        "Yarış",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-20",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 516750
+      },
+      "package": {
+        "url": null,
+        "size": 24888698,
+        "sha256": "d2cfe5c09c75e8ae4b13163ae5387a160ccb56f7e6f582333feb4329524575f0",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/my-summer-car-v1.0/my-summer-car-1.0.mfp",
+          "size": 24889098,
+          "sha256": "ad38e452ec0fb9f2ea10fc453c758bda937616967f5864a4fb7efb4ef0774079"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "red-dead-redemption-2-seslendirme",
       "gameName": "Red Dead Redemption 2",
