@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 404,
+  "catalogVersion": 405,
   "patches": [
     {
       "id": "the-skin-stapler",
@@ -3574,8 +3574,8 @@
         "Hikâye odaklı"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-21",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -3586,9 +3586,9 @@
         "steamAppId": 4980620
       },
       "package": {
-        "url": null,
-        "size": 0,
-        "sha256": "",
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sanitarium-enhanced-v1.0/sanitarium-enhanced-1.0.zip",
+        "size": 4764484,
+        "sha256": "df0d9ed1a2173ade08837ac6ea6d182f949ced2e89cd946aacc1528e02f58947",
         "sealed": null
       },
       "installer": null,
