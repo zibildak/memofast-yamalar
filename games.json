@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 402,
+  "catalogVersion": 403,
   "patches": [
+    {
+      "id": "the-skin-stapler",
+      "gameName": "The Skin Stapler",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "The Skin Stapler, çürümekte olan ve suçla dolu Carrion City'de geçen, retro tarzda bir PSX grindhouse korku macerasıdır. Oyuncular, yalnızca The Skin Stapler olarak bilinen gizemli bir seri katili avlayan bıkkın dedektif Dick Slater'ı ve onun hevesli çaylak ortağı Robbie Knox'u takip ediyor.",
+      "genres": [
+        "Aksiyon",
+        "Korku",
+        "Nişancı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-20",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4310610
+      },
+      "package": {
+        "url": null,
+        "size": 205708,
+        "sha256": "711806808f5314838e1c687bed26aa1aaaaa005e850f69006dbcd5af174d4dac",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-skin-stapler-v1.0/the-skin-stapler-1.0.mfp",
+          "size": 205740,
+          "sha256": "d664eecdc40fd27acb98c128fb292a9c7c75dff00433cf85b4f61ccb2270771e"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "my-summer-car",
       "gameName": "My Summer Car",
