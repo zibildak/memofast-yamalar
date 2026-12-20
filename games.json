@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 400,
+  "catalogVersion": 401,
   "patches": [
     {
       "id": "red-dead-redemption-2-seslendirme",
@@ -3755,7 +3755,7 @@
       "gameName": "Hardpack Rally",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -3767,11 +3767,11 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
-      "comingSoon": true,
+      "updatedAt": "2026-12-20",
+      "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Dosya ekleme / değiştirme",
+        "Kurulum": "Oyun dosyasına işlenir",
         "Çeviren": "MemoFast ekibi"
       },
       "detect": {
@@ -3780,11 +3780,21 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 615443,
+        "sha256": "849e9bc03f872a71e7ebcc89612e5dd3b31c08b2c982694b6e8c8ba340b8b915",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/hardpack-rally-v1.0/hardpack-rally-1.0.mfp",
+          "size": 615475,
+          "sha256": "31cb73eb3d2b5e37eab4715a255a897eb5c403a4b6da329ddc4925c47238718d"
+        }
       },
-      "installer": null,
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
       "mobile": null
     },
     {
