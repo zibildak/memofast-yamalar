@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 407,
+  "catalogVersion": 408,
   "patches": [
     {
       "id": "the-skin-stapler",
@@ -1116,7 +1116,7 @@
       "gameName": "Dragon Up! Together",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1129,8 +1129,8 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-17",
-      "comingSoon": true,
+      "updatedAt": "2026-12-22",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1142,9 +1142,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 51874,
+        "sha256": "d009b5910977432074f3a247616a1bec402b71fa9c0e0e7db0d274f2e0565a4d",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dragon-up-together-v1.0/dragon-up-together-1.0.mfp",
+          "size": 51906,
+          "sha256": "5bde0cf4e26ca195cdb0d8271f09f1c4d6bed7994f43020b9d0776defbd30172"
+        }
       },
       "installer": null,
       "mobile": null
