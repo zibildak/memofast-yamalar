@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 405,
+  "catalogVersion": 406,
   "patches": [
     {
       "id": "the-skin-stapler",
@@ -3560,8 +3560,8 @@
       "id": "sanitarium-enhanced",
       "gameName": "Sanitarium Enhanced",
       "title": "Türkçe Yama",
-      "version": "1.0",
-      "tier": "free",
+      "version": "1.1",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -3586,10 +3586,14 @@
         "steamAppId": 4980620
       },
       "package": {
-        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sanitarium-enhanced-v1.0/sanitarium-enhanced-1.0.zip",
+        "url": null,
         "size": 4764484,
         "sha256": "df0d9ed1a2173ade08837ac6ea6d182f949ced2e89cd946aacc1528e02f58947",
-        "sealed": null
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sanitarium-enhanced-v1.1/sanitarium-enhanced-1.1.mfp",
+          "size": 4764580,
+          "sha256": "2f05acf3d99e2b74163b1088669c7359c76cd692aeb1f2dc6f19a11139f49e5d"
+        }
       },
       "installer": null,
       "mobile": null
