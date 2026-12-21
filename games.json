@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 406,
+  "catalogVersion": 407,
   "patches": [
     {
       "id": "the-skin-stapler",
@@ -1772,7 +1772,7 @@
       "gameName": "Fakutori",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1783,8 +1783,8 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-13",
-      "comingSoon": true,
+      "updatedAt": "2026-12-22",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1796,9 +1796,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 33622242,
+        "sha256": "86751f335bd3b4966f6845450d22e0bc0bec6dc55a75ef4ea4037064318cc046",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/fakutori-v1.0/fakutori-1.0.mfp",
+          "size": 33622786,
+          "sha256": "0cc038a1f40c1ea7bf4740bb42d76a49f62f40756cd5cd2623f2e0e384401d3c"
+        }
       },
       "installer": null,
       "mobile": null
