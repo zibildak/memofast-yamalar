@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 408,
+  "catalogVersion": 409,
   "patches": [
+    {
+      "id": "the-elder-scrolls-v-skyrim-special-edition-seslendirme",
+      "gameName": "The Elder Scrolls V Skyrim Special Edition",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "200'den fazla Yılın Oyunu ödülünün sahibi olan The Elder Scrolls V: Skyrim Special Edition, destansı bir hikâyeye çarpıcı detaylarıyla hayat veriyor. Special Edition, çok olumlu eleştiriler alan oyunu ve yepyeni özellikler sunan eklentileri içeriyor.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Açık dünya",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-22",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 489830
+      },
+      "package": {
+        "url": null,
+        "size": 1755528120,
+        "sha256": "9f10224cf2c64420b06ed336aa35464a553a16e6287b9eed634b321b1555b5df",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-elder-scrolls-v-skyrim-special-edition-seslendirme-v1.0/the-elder-scrolls-v-skyrim-special-edition-seslendirme-1.0.mfp",
+          "size": 1755554936,
+          "sha256": "6fe0cd7a4cd7fe0d7b5c0c64c587ce2aee5c0d382042ecd1b52a219eeb1d86ae"
+        }
+      },
+      "installer": null,
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "the-skin-stapler",
       "gameName": "The Skin Stapler",
