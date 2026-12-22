@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 413,
+  "catalogVersion": 414,
   "patches": [
     {
       "id": "the-elder-scrolls-v-skyrim-special-edition-seslendirme",
@@ -11784,7 +11784,7 @@
       "id": "wuthering-waves",
       "gameName": "Wuthering Waves",
       "title": "Türkçe Yama",
-      "version": "1.6",
+      "version": "1.7",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -11802,7 +11802,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-23",
       "comingSoon": false,
       "changelog": [
         {
@@ -11831,12 +11831,12 @@
       },
       "package": {
         "url": null,
-        "size": 15230253,
-        "sha256": "408c4e9e3b152b12fa4220b79399d4e790e37e0ed4a649d9459f0727178cbf4e",
+        "size": 16306006,
+        "sha256": "9bb59d38447551c3323c949daa0be819da0e9eb2cec2725a41fa82311241cdf3",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/wuthering-waves-v1.6/wuthering-waves-1.6.mfp",
-          "size": 15230509,
-          "sha256": "e433a6ff8a18b8b231f0a1e3c07ff7e27bbebb308678caa4d44f986e75572810"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/wuthering-waves-v1.7/wuthering-waves-1.7.mfp",
+          "size": 16306278,
+          "sha256": "53d9dec534fb9487cd7d698bc868f74a9c7de2ac49f60022266f761fd2bf54e2"
         }
       },
       "installer": null,
