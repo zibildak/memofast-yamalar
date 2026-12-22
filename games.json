@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 409,
+  "catalogVersion": 410,
   "patches": [
     {
       "id": "the-elder-scrolls-v-skyrim-special-edition-seslendirme",
@@ -3122,7 +3122,7 @@
       "id": "silver-palace",
       "gameName": "Silver Palace",
       "title": "Türkçe Yama",
-      "version": "1.4",
+      "version": "1.5",
       "tier": "pro",
       "cover": "patches/silver-palace/cover-bfaad155ac.jpg",
       "hero": "patches/silver-palace/hero-62ea2829cc.jpg",
@@ -3136,7 +3136,7 @@
         "Anime"
       ],
       "warning": "LÜTFEN OKU! Oyun önce bir kez açılıp güncellemesini bitirmeli, yama ondan sonra oyun kapalıyken kurulmalı.\r\nBu zip sadece 1.0.1.11 sürümü için. Oyun güncellenince yama çalışmayabilir; yeni sürüm gelince haber ver, yenilerim.\r\nYama oyunun kendi dosyasını değiştiriyor, ban riski var.",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-22",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -3152,12 +3152,12 @@
       },
       "package": {
         "url": null,
-        "size": 71552026,
-        "sha256": "5d74c64af21419ce8598049bfcce3cc46bd96ffc37df9251b400ca980f21450b",
+        "size": 144700510,
+        "sha256": "771796fdbd4a36bd44effe8bd5dfe05588d8734cee61817a2a9888a1ea651eb2",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.4/silver-palace-1.4.mfp",
-          "size": 71553146,
-          "sha256": "3a7bd186cb79e239a2cd81604c70936d1c263e491364b9420d1632aea2b1c189"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-v1.5/silver-palace-1.5.mfp",
+          "size": 144702734,
+          "sha256": "b2bc1dd4cee8c88d253321265387aae87b0a324695d67e515e101d55332b522f"
         }
       },
       "installer": null,
