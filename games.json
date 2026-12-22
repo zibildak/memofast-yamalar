@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 410,
+  "catalogVersion": 411,
   "patches": [
     {
       "id": "the-elder-scrolls-v-skyrim-special-edition-seslendirme",
@@ -1609,7 +1609,7 @@
       "id": "silver-palace-mobil",
       "gameName": "Silver Palace Mobil",
       "title": "Türkçe Yama",
-      "version": "1.1",
+      "version": "1.2",
       "tier": "pro",
       "cover": "patches/silver-palace-mobil/cover-b2f217a5c9.png",
       "hero": null,
@@ -1623,7 +1623,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-22",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -1633,16 +1633,16 @@
       },
       "detect": {
         "mustExist": [],
-        "steamAppId": null
+        "steamAppId": 1698500
       },
       "package": {
         "url": null,
-        "size": 4131237,
-        "sha256": "782b00d13af9d1816048d7ef4ef7869d81d02c7e75989fae68fb7610dcb82128",
+        "size": 4132154,
+        "sha256": "fc0bb409ffe09f4b155bc1a454c578552f9ccf7b3a8a3edbe396bb83fd152a36",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-mobil-v1.1/silver-palace-mobil-1.1.mfp",
-          "size": 4131317,
-          "sha256": "ead1fd727e413e2641a93307f743f896bb16cb12176627928e03b1b1256488ac"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-mobil-v1.2/silver-palace-mobil-1.2.mfp",
+          "size": 4132234,
+          "sha256": "71792a702c212f2c8b1af50b56d873bdd225e35a142e1ff2bc15e470518dc9dd"
         }
       },
       "installer": null,
