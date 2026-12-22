@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 414,
+  "catalogVersion": 415,
   "patches": [
     {
       "id": "the-elder-scrolls-v-skyrim-special-edition-seslendirme",
@@ -4599,7 +4599,7 @@
       "id": "winter-whiskers",
       "gameName": "Winter Whiskers",
       "title": "Türkçe Yama",
-      "version": "1.1",
+      "version": "1.2",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -4610,7 +4610,7 @@
         "Simülasyon"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-23",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -4623,12 +4623,12 @@
       },
       "package": {
         "url": null,
-        "size": 320541828,
-        "sha256": "e2e0ca15ecf6733a266dd9a87d2fa103b3371d5a485e6bb5561af01f3e4f4457",
+        "size": 319072690,
+        "sha256": "fcd792bb2d137a30e60b82fd36c3f4744720e1b60524895fd0c74dbae5ebf22d",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/winter-whiskers-v1.1/winter-whiskers-1.1.mfp",
-          "size": 320546740,
-          "sha256": "98fe0722beca576e025a3abb145ddbf8cb78672a5c9e32ff4166e992144bb80c"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/winter-whiskers-v1.2/winter-whiskers-1.2.mfp",
+          "size": 319077586,
+          "sha256": "a03b27f18863b56a123c917e9d756cf00712a7659a1e19b294d6f24eb78dc318"
         }
       },
       "installer": null,
