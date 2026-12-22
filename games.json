@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 411,
+  "catalogVersion": 412,
   "patches": [
     {
       "id": "the-elder-scrolls-v-skyrim-special-edition-seslendirme",
@@ -1642,7 +1642,7 @@
         "sealed": {
           "url": "https://github.com/zibildak/memofast-yamalar/releases/download/silver-palace-mobil-v1.2/silver-palace-mobil-1.2.mfp",
           "size": 4132234,
-          "sha256": "71792a702c212f2c8b1af50b56d873bdd225e35a142e1ff2bc15e470518dc9dd"
+          "sha256": "7ac6b45cfa7afe1bfc543acb19074a4121be6283fd7d36876c544594d732d408"
         }
       },
       "installer": null,
