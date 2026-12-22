@@ -1,6 +1,55 @@
 {
-  "catalogVersion": 415,
+  "catalogVersion": 416,
   "patches": [
+    {
+      "id": "mount-blade-ii-bannerlord-seslendirme",
+      "gameName": "Mount & Blade II Bannerlord",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "free",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Strateji/Aksiyon RYO. Karakterini yarat ve diplomasi, zanaat ve ticaretle ilgilenirken, bir yandan da devasa bir orta çağ sandbox haritasında yeni topraklar fethet. Derin ve sezgisel dövüş sistemini kullanarak gerçek zamanlı büyük savaşlarda birliklerine önderlik et ve askerlerinle birlikte savaş.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Simülasyon",
+        "Strateji",
+        "Açık dünya",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-23",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 261550
+      },
+      "package": {
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/mount-blade-ii-bannerlord-seslendirme-v1.0/mount-blade-ii-bannerlord-seslendirme-1.0.zip",
+        "size": 104161815,
+        "sha256": "335fffbe7cbea4a02639820f19ec57ec5ce4bddbb93d0bec05692aeefe826cf7",
+        "sealed": null
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "the-elder-scrolls-v-skyrim-special-edition-seslendirme",
       "gameName": "The Elder Scrolls V Skyrim Special Edition",
