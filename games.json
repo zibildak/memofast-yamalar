@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 421,
+  "catalogVersion": 422,
   "patches": [
     {
       "id": "pistonica",
@@ -11904,7 +11904,7 @@
         "sealed": {
           "url": "https://github.com/zibildak/memofast-yamalar/releases/download/nte-neverness-to-everness-v1.9/nte-neverness-to-everness-1.9.mfp",
           "size": 16585612,
-          "sha256": "62335e3947cff3dbec815cfd2169e4e3d364075ce037ef519c4b8e7541aa8ca0"
+          "sha256": "7cfade0412fa0bb439662916a271cdb08980667cef61313a644c9f3fc2641499"
         }
       },
       "installer": null,
