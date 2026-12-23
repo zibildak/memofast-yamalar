@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 420,
+  "catalogVersion": 421,
   "patches": [
     {
       "id": "pistonica",
@@ -11867,7 +11867,7 @@
       "id": "nte-neverness-to-everness",
       "gameName": "NTE: Neverness to Everness",
       "title": "Türkçe Yama",
-      "version": "1.8",
+      "version": "1.9",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -11885,7 +11885,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-24",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -11899,12 +11899,12 @@
       },
       "package": {
         "url": null,
-        "size": 15696827,
-        "sha256": "8979f465f097c55101487972250ae2518826448285a316418d1b87085c186bfc",
+        "size": 16585340,
+        "sha256": "cf34272e960239bd683ec31989db2e59248abe51305745df408259ea0f2156fe",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/nte-neverness-to-everness-v1.8/nte-neverness-to-everness-1.8.mfp",
-          "size": 15697083,
-          "sha256": "d2ca2a1bbe4f5494711a28242ee176d0897dae85f09a5643a5950c0e51f44099"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/nte-neverness-to-everness-v1.9/nte-neverness-to-everness-1.9.mfp",
+          "size": 16585612,
+          "sha256": "62335e3947cff3dbec815cfd2169e4e3d364075ce037ef519c4b8e7541aa8ca0"
         }
       },
       "installer": null,
