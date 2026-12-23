@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 417,
+  "catalogVersion": 418,
   "patches": [
+    {
+      "id": "pistonica",
+      "gameName": "Pistonica",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Pistonica, kaynak yönetimi becerilerinizi test eden, tamamen buhar ve mekanik fabrika otomasyonu oyunudur. Tropikal adayı birinci şahıs olarak keşfedin, teknoloji araştırın, maden çıkarın, aletler yapın ve ticaret malları satın - hepsi de garip bir radyo sinyali yüzünden.",
+      "genres": [
+        "Simülasyon",
+        "Strateji",
+        "Açık dünya",
+        "İnşa etme"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-23",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 5190470
+      },
+      "package": {
+        "url": null,
+        "size": 1313150,
+        "sha256": "d42dd33174800ec2fcf0883de79d4ee93f88b74eb5d94a215d91b3926c00aed8",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/pistonica-v1.0/pistonica-1.0.mfp",
+          "size": 1313198,
+          "sha256": "b06b86260795aa05aa3b146aad2a8f0a5100d0038e7bc66ebbc82c7421c98d71"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "grape-stomper",
       "gameName": "Grape Stomper",
