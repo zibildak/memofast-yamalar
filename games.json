@@ -1,11 +1,11 @@
 {
-  "catalogVersion": 419,
+  "catalogVersion": 420,
   "patches": [
     {
       "id": "pistonica",
       "gameName": "Pistonica",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -32,12 +32,12 @@
       },
       "package": {
         "url": null,
-        "size": 1313150,
-        "sha256": "d42dd33174800ec2fcf0883de79d4ee93f88b74eb5d94a215d91b3926c00aed8",
+        "size": 1313144,
+        "sha256": "49fecb61839b399703d3e90a5cb8962b2615f701b4732e7eb259cb5cf83949fd",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/pistonica-v1.0/pistonica-1.0.mfp",
-          "size": 1313198,
-          "sha256": "b06b86260795aa05aa3b146aad2a8f0a5100d0038e7bc66ebbc82c7421c98d71"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/pistonica-v1.1/pistonica-1.1.mfp",
+          "size": 1313192,
+          "sha256": "4214dda83c6c2f0f614bc49a9720d22045cc2344e706f737b169c97d59bd8f46"
         }
       },
       "installer": null,
