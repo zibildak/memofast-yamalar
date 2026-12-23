@@ -1,6 +1,45 @@
 {
-  "catalogVersion": 416,
+  "catalogVersion": 417,
   "patches": [
+    {
+      "id": "grape-stomper",
+      "gameName": "Grape Stomper",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Üzümleri çıplak ayakla ezin! Geleneksel şarap yapımından esinlenen birinci şahıs bakış açılı bir artımlı oyun. Üzümleri ezin, şarap satın ve şaraphanenizi otomatikleştirmek için yükseltmeler satın alın. Çıplak ayakla üzüm ezmekten başlayıp bir dizi yoğun çalışan makineye geçin ve her gün daha fazla kazanın. Sırları mahzenin derinliklerinde bekliyor.",
+      "genres": [
+        "Simülasyon"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-23",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4634150
+      },
+      "package": {
+        "url": null,
+        "size": 64294817,
+        "sha256": "aa2ef3e057c7417f36aa926e1fdceefa063975540031649cf3ab5392898e703f",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/grape-stomper-v1.0/grape-stomper-1.0.mfp",
+          "size": 64295825,
+          "sha256": "fcdeeb034db259e8000e4b0c426d5bcc31d92101de7e6457ded8002295a7c5c0"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "mount-blade-ii-bannerlord-seslendirme",
       "gameName": "Mount & Blade II Bannerlord",
