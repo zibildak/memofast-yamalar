@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 418,
+  "catalogVersion": 419,
   "patches": [
     {
       "id": "pistonica",
@@ -11914,7 +11914,7 @@
       "id": "wuthering-waves",
       "gameName": "Wuthering Waves",
       "title": "Türkçe Yama",
-      "version": "1.7",
+      "version": "1.8",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -11961,12 +11961,12 @@
       },
       "package": {
         "url": null,
-        "size": 16306006,
-        "sha256": "9bb59d38447551c3323c949daa0be819da0e9eb2cec2725a41fa82311241cdf3",
+        "size": 32092702,
+        "sha256": "71163ada6879075711ff38574f9a1348e01122762df3de24d08544477bd702d4",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/wuthering-waves-v1.7/wuthering-waves-1.7.mfp",
-          "size": 16306278,
-          "sha256": "53d9dec534fb9487cd7d698bc868f74a9c7de2ac49f60022266f761fd2bf54e2"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/wuthering-waves-v1.8/wuthering-waves-1.8.mfp",
+          "size": 32093214,
+          "sha256": "7f682104071c27be5cce3a2314e2dffbd80f79e1b152cb4dba052fa35d8042b9"
         }
       },
       "installer": null,
