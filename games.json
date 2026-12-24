@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 423,
+  "catalogVersion": 424,
   "patches": [
     {
       "id": "tainted-grail-the-fall-of-avalon",
@@ -5184,7 +5184,7 @@
       "id": "defilade",
       "gameName": "Defilade",
       "title": "Türkçe Yama",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -5197,7 +5197,7 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-24",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -5210,12 +5210,12 @@
       },
       "package": {
         "url": null,
-        "size": 14816695,
-        "sha256": "0597bf4e2ff7d2c828f4d9210042534735406ce3f26df30e90e7bbfa74e904ba",
+        "size": 4984297,
+        "sha256": "61c6b1263020b1dd9ab94a77fff169a2f4894de462bb059f85643aa2cc94f550",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/defilade-v1.0/defilade-1.0.mfp",
-          "size": 14816951,
-          "sha256": "ab08053096751f58d43d2b164c27772294798abbd914e4f4b61efc835bc268d8"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/defilade-v1.1/defilade-1.1.mfp",
+          "size": 4984393,
+          "sha256": "42041f1e01c9f408b82199a545196212df58a673f9fc48acc0877222489e0bba"
         }
       },
       "installer": {
