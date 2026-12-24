@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 424,
+  "catalogVersion": 425,
   "patches": [
+    {
+      "id": "the-last-plague-blight",
+      "gameName": "The Last Plague: Blight",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "The Last Plague: Blight, gerçekçiliğe ve sürükleyiciliğe dayanan otantik bir hayatta kalma deneyimidir. Acımasız bir açık dünyanın tehlikelerine göğüs gerin, gizemli bir hastalığın kökenini ortaya çıkarın ve Blight'ı sona erdirme konusunda insanlığın son umudu olun.",
+      "genres": [
+        "Hayatta kalma",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-24",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1564600
+      },
+      "package": {
+        "url": null,
+        "size": 66552,
+        "sha256": "80ada90e4204f90bd6872b6c99e23df4f69bcacbc963772c0eed608d058a7652",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-last-plague-blight-v1.0/the-last-plague-blight-1.0.mfp",
+          "size": 66584,
+          "sha256": "2648348ddbfed8919594d6234052d987ebb82d2abc2f982c62b7bb97d0f2bd5c"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "tainted-grail-the-fall-of-avalon",
       "gameName": "Tainted Grail: The Fall of Avalon",
