@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 422,
+  "catalogVersion": 423,
   "patches": [
+    {
+      "id": "tainted-grail-the-fall-of-avalon",
+      "gameName": "Tainted Grail: The Fall of Avalon",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Bu birinci şahıs, açık dünya RPG'sinde Arthur efsanelerinin karanlık bir yeniden tasavvuruna adım atın. Sonsuz sonbaharda sıkışıp kalmış bir dünyayı keşfedin, düşen efsanelere tanık olun ve karmaşık, dallara ayrılan bir hikayeyle örülmüş anlamlı seçimler yapın.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Açık dünya",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-24",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1466060
+      },
+      "package": {
+        "url": null,
+        "size": 24610608,
+        "sha256": "579d336f31d19feeed8d3d79d440e3a5cac7378569e333aa2f70c50c55d006cd",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/tainted-grail-the-fall-of-avalon-v1.0/tainted-grail-the-fall-of-avalon-1.0.mfp",
+          "size": 24611008,
+          "sha256": "07b0cd2d20b57158c0e1491775f34b16ceaeca5456012f5b0ac2bdce45221c31"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "pistonica",
       "gameName": "Pistonica",
