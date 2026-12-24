@@ -1,6 +1,56 @@
 {
-  "catalogVersion": 425,
+  "catalogVersion": 426,
   "patches": [
+    {
+      "id": "the-blood-of-dawnwalker-seslendirme",
+      "gameName": "The Blood of Dawnwalker",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "The Blood of Dawnwalker; 14. yüzyıl Avrupa'sında geçen, açık dünyalı bir karanlık fantezi aksiyon rol yapma oyunudur. Gündüzleri insan, geceleri vampir olan Coen olarak aileni kurtarmaya çalış, yaptıkların ve çözdüğün sırlar ile hikâyene şekil ver.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "RPG",
+        "Açık dünya",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-25",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 3751260
+      },
+      "package": {
+        "url": null,
+        "size": 1067666082,
+        "sha256": "878b5b649f6cf382407750e190008be8a119d1e4b4f0d1f5bbc455fe83cdb911",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-blood-of-dawnwalker-seslendirme-v1.0/the-blood-of-dawnwalker-seslendirme-1.0.mfp",
+          "size": 1067682402,
+          "sha256": "d24fc6ba6ccdd78859c7a1eb7765faff08d2c562b1bdc96b315eb63af6458d72"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "the-last-plague-blight",
       "gameName": "The Last Plague: Blight",
