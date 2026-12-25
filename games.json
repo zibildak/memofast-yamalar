@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 428,
+  "catalogVersion": 429,
   "patches": [
     {
       "id": "heartopia",
@@ -1707,8 +1707,8 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-17",
-      "comingSoon": true,
+      "updatedAt": "2026-12-25",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1719,9 +1719,9 @@
         "steamAppId": 4935330
       },
       "package": {
-        "url": null,
-        "size": 0,
-        "sha256": "",
+        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-backrooms-threshold-v1.0/the-backrooms-threshold-1.0.zip",
+        "size": 181756,
+        "sha256": "be342a86d7e418bc6a801d6ecb40c1a8c89f430b94223ef5d563c75cdd5b6ace",
         "sealed": null
       },
       "installer": null,
