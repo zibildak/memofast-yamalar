@@ -1,6 +1,53 @@
 {
-  "catalogVersion": 427,
+  "catalogVersion": 428,
   "patches": [
+    {
+      "id": "heartopia",
+      "gameName": "Heartopia",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Yaratıcılık, özgürlük ve huzur için tasarlanmış çok oyunculu bir yaşam simülasyonu oyunu olan Heartopia'ya hoş geldiniz. Hayalinizdeki evi inşa edin, çok çeşitli hobileri keşfedin ve sonsuz olanaklarla dolu bir kasabada arkadaşlarınızla samimi bağlar kurun.",
+      "genres": [
+        "Simülasyon",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-25",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4025700
+      },
+      "package": {
+        "url": null,
+        "size": 2629202,
+        "sha256": "2bceefe553cb89144260ea7b0d95d9ba5233cd955e2de132edc464f12ecf0ac8",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/heartopia-v1.0/heartopia-1.0.mfp",
+          "size": 2629266,
+          "sha256": "df4651f16b4cad4e870de9d9bebef9b487d8fae6320f625114a0b4d2001712b6"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null
+    },
     {
       "id": "the-blood-of-dawnwalker-seslendirme",
       "gameName": "The Blood of Dawnwalker",
