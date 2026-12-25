@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 426,
+  "catalogVersion": 427,
   "patches": [
     {
       "id": "the-blood-of-dawnwalker-seslendirme",
@@ -2753,7 +2753,7 @@
       "gameName": "Tribes of the Ridge",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2765,8 +2765,8 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-13",
-      "comingSoon": true,
+      "updatedAt": "2026-12-25",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -2778,9 +2778,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 3944188,
+        "sha256": "d03113e11a671b2afaa066c38a048d5aa6b2b1bf772835c153f15cb537915184",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/tribes-of-the-ridge-v1.0/tribes-of-the-ridge-1.0.mfp",
+          "size": 3944268,
+          "sha256": "bf580e8f94b459085960899900b300ec9db50be2b4f07727f60a83888ad567c5"
+        }
       },
       "installer": null,
       "mobile": null
