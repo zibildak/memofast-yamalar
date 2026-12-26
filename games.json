@@ -1,6 +1,63 @@
 {
-  "catalogVersion": 431,
+  "catalogVersion": 432,
   "patches": [
+    {
+      "id": "alan-wake-2-seslendirme",
+      "gameName": "Alan Wake 2",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": "patches/alan-wake-2-seslendirme/cover-a3d4f04443.jpg",
+      "hero": "patches/alan-wake-2-seslendirme/hero-bc6f09b04c.jpg",
+      "color": "#26352C",
+      "description": "",
+      "about": "",
+      "genres": [
+        "Aksiyon",
+        "Gerilim",
+        "Korku",
+        "Polisiye"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-26",
+      "comingSoon": false,
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "Oyun, iki paralel hikâye arasında geçiş yapmanıza olanak tanır: Bright Falls kasabasındaki ritüel cinayetlerini soruşturan FBI ajanı Saga Anderson ve 13 yıldır hapsolduğu Karanlık Dünya'dan (Dark Place) yazdığı hikâyelerle kaçmaya çalışan yazar Alan Wake."
+          ]
+        }
+      ],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": null
+      },
+      "package": {
+        "url": null,
+        "size": 421210422,
+        "sha256": "0fabec381b178f03565af01b979b1c2762bddbaa9de0e2d0361bf8be87a5ebff",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/alan-wake-2-seslendirme-v1.0/alan-wake-2-seslendirme-1.0.mfp",
+          "size": 421216870,
+          "sha256": "a87914e06b94696062cb8e75a7499cf44492b9b42ccc91564b839fa0d5905fc1"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "heartopia",
       "gameName": "Heartopia",
