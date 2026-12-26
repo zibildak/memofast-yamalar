@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 430,
+  "catalogVersion": 431,
   "patches": [
     {
       "id": "heartopia",
@@ -1550,7 +1550,7 @@
       "gameName": "Lumi: A Cat in the Mist",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1561,11 +1561,11 @@
         "Bulmaca"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-17",
-      "comingSoon": true,
+      "updatedAt": "2026-12-26",
+      "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Dosya ekleme / değiştirme",
+        "Kurulum": "Oyun dosyasına işlenir",
         "Çeviren": "MemoFast ekibi"
       },
       "detect": {
@@ -1574,11 +1574,21 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 648101,
+        "sha256": "9cab630179d36caeebec7a077db3c4271ae16573e2e6134395845dfd05a7c93c",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/lumi-a-cat-in-the-mist-v1.0/lumi-a-cat-in-the-mist-1.0.mfp",
+          "size": 648133,
+          "sha256": "1670d0f6ab02928f604e8d7d454a5094615ef19a6639d5e631158d119d361adf"
+        }
       },
-      "installer": null,
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
       "mobile": null
     },
     {
