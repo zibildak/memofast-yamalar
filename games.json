@@ -1,6 +1,55 @@
 {
-  "catalogVersion": 435,
+  "catalogVersion": 436,
   "patches": [
+    {
+      "id": "terraria-mobil",
+      "gameName": "Terraria Mobil",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": "patches/terraria-mobil/cover-c4af695f28.png",
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "KAZ! SAVAŞ! KEŞFET! İNŞA ET! Milyonlarca Terrarian'dan oluşan topluluğa katıl!",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Hayatta kalma",
+        "Açık dünya",
+        "İnşa etme",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-28",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Telefona kurulur (USB)",
+        "Platform": "Android",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": null
+      },
+      "package": {
+        "url": null,
+        "size": 3257028,
+        "sha256": "14738e8817be0037899ee026f7da9798676f40f43d4d42f139a722fef2c8ac84",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/terraria-mobil-v1.0/terraria-mobil-1.0.mfp",
+          "size": 3257108,
+          "sha256": "7765f973d5728c5f93421ada04f26ecdf24343ac7e2abcf87aa5f198bb774ac6"
+        }
+      },
+      "installer": null,
+      "mobile": {
+        "package": "com.and.games505.TerrariaPaid",
+        "targetPath": "Android/data/com.and.games505.TerrariaPaid/files",
+        "mustExist": []
+      }
+    },
     {
       "id": "need-for-speed-most-wanted",
       "gameName": "Need for Speed Most Wanted",
