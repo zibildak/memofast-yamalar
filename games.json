@@ -1,6 +1,50 @@
 {
-  "catalogVersion": 433,
+  "catalogVersion": 434,
   "patches": [
+    {
+      "id": "need-for-speed-most-wanted",
+      "gameName": "Need for Speed Most Wanted",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Kemerinizi bağlayın, gaza basın ve problem çıkartın",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Simülasyon",
+        "Açık dünya",
+        "Yarış",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-27",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1262560
+      },
+      "package": {
+        "url": null,
+        "size": 2618030,
+        "sha256": "3d278a3625aa9f54f1c1ec1b5d4918abe86fe4cb7a88046d12b671f6ce8d547b",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/need-for-speed-most-wanted-v1.0/need-for-speed-most-wanted-1.0.mfp",
+          "size": 2618094,
+          "sha256": "b5c73be6725321d88fdcf0ccae2d62a1a1765497bddd5bd7ff0459f2936eb4f2"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "need-for-speed-most-wanted-seslendirme",
       "gameName": "Need for Speed Most Wanted",
