@@ -1,6 +1,57 @@
 {
-  "catalogVersion": 432,
+  "catalogVersion": 433,
   "patches": [
+    {
+      "id": "need-for-speed-most-wanted-seslendirme",
+      "gameName": "Need for Speed Most Wanted",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Kemerinizi bağlayın, gaza basın ve problem çıkartın",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Simülasyon",
+        "Açık dünya",
+        "Yarış",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-27",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1262560
+      },
+      "package": {
+        "url": null,
+        "size": 258783914,
+        "sha256": "a4a5e2c68ac52b0b5892037c080405e98d2c9f62c53983f0225e85330f7bebf6",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/need-for-speed-most-wanted-seslendirme-v1.0/need-for-speed-most-wanted-seslendirme-1.0.mfp",
+          "size": 258787882,
+          "sha256": "9d357ec0609bd296615161d9b9122d00e46f44814a5998192ac6fc44781fcfc3"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "alan-wake-2-seslendirme",
       "gameName": "Alan Wake 2",
