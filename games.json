@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 434,
+  "catalogVersion": 435,
   "patches": [
     {
       "id": "need-for-speed-most-wanted",
@@ -6697,7 +6697,7 @@
       "id": "convrgence",
       "gameName": "CONVRGENCE",
       "title": "Türkçe Yama",
-      "version": "1.1",
+      "version": "1.2",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -6710,7 +6710,7 @@
         "Nişancı"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-27",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -6723,12 +6723,12 @@
       },
       "package": {
         "url": null,
-        "size": 22333915,
-        "sha256": "83b047f0fbbb3732fbfc7efea363024f60ccbc5ced880c78fa0978d363ecfbbf",
+        "size": 18097164,
+        "sha256": "99df5dddd9a480c4c7a9364165f5ff84dc0f5d49a834818e33b6b0ba57132e8b",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/convrgence-v1.1/convrgence-1.1.mfp",
-          "size": 22334283,
-          "sha256": "a98912f00b2e399e097d727c7ee776b555fc3f930b528cccab54072d6a7ed4e7"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/convrgence-v1.2/convrgence-1.2.mfp",
+          "size": 18097468,
+          "sha256": "45098037b72e59be5f803304e1e3163bbc5e48d9794230f6b8cc533db927b1c0"
         }
       },
       "installer": {
