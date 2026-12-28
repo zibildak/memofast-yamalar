@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 436,
+  "catalogVersion": 437,
   "patches": [
     {
       "id": "terraria-mobil",
@@ -11349,7 +11349,7 @@
       "id": "permafrost",
       "gameName": "Permafrost",
       "title": "Türkçe Yama",
-      "version": "1.4",
+      "version": "1.5",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -11364,8 +11364,8 @@
         "İnşa etme",
         "Çok oyunculu"
       ],
-      "warning": "",
-      "updatedAt": "2026-10-23",
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-28",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -11379,12 +11379,12 @@
       },
       "package": {
         "url": null,
-        "size": 617255,
-        "sha256": "8ed29e8da6e940a86af519792730fa877799255b2557e3137357627493269b8e",
+        "size": 627546,
+        "sha256": "e362957fbc995d62e2e9a348c37743bc0df1fa2247298e73d0e9644511aedb18",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/permafrost-v1.4/permafrost-1.4.mfp",
-          "size": 617287,
-          "sha256": "8f50ee1f1a5f0da2cc3926c6feb6b9f1f685fba857dbf0510898b8a034e29685"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/permafrost-v1.5/permafrost-1.5.mfp",
+          "size": 627578,
+          "sha256": "3cc589cc48bd57a797e3ca76117dded224fc023d8717a35bd317fa5a268ff54a"
         }
       },
       "installer": null,
