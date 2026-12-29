@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 439,
+  "catalogVersion": 440,
   "patches": [
     {
       "id": "days-gone-seslendirme",
@@ -1761,7 +1761,7 @@
       "gameName": "Drunken Hog: Dystopian Pub & Brewing Simulator",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1773,8 +1773,8 @@
         "Hikâye odaklı"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-17",
-      "comingSoon": true,
+      "updatedAt": "2026-12-29",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1786,9 +1786,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 73845908,
+        "sha256": "316f660c3bb2dbf534abf1c0853e9a15d6912c86f2d62595ad6e8aa2adaf1f56",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/drunken-hog-dystopian-pub-brewing-simulator-v1.0/drunken-hog-dystopian-pub-brewing-simulator-1.0.mfp",
+          "size": 73847060,
+          "sha256": "2ebcd8ae0e85d0494b50a3f5319eabcffe3d8208358b8fd842d3154a7577a703"
+        }
       },
       "installer": null,
       "mobile": null
