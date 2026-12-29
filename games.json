@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 437,
+  "catalogVersion": 438,
   "patches": [
     {
       "id": "terraria-mobil",
@@ -149,7 +149,7 @@
       "id": "alan-wake-2-seslendirme",
       "gameName": "Alan Wake 2",
       "title": "Türkçe Dublaj",
-      "version": "1.0",
+      "version": "1.1",
       "tier": "pro",
       "cover": "patches/alan-wake-2-seslendirme/cover-a3d4f04443.jpg",
       "hero": "patches/alan-wake-2-seslendirme/hero-bc6f09b04c.jpg",
@@ -163,7 +163,7 @@
         "Polisiye"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-29",
       "comingSoon": false,
       "changelog": [
         {
@@ -184,12 +184,12 @@
       },
       "package": {
         "url": null,
-        "size": 421210422,
-        "sha256": "0fabec381b178f03565af01b979b1c2762bddbaa9de0e2d0361bf8be87a5ebff",
+        "size": 437357646,
+        "sha256": "687db153ff2826d925af715d5bcdc1f1cf740a5142f1227456c0030b37e16cff",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/alan-wake-2-seslendirme-v1.0/alan-wake-2-seslendirme-1.0.mfp",
-          "size": 421216870,
-          "sha256": "a87914e06b94696062cb8e75a7499cf44492b9b42ccc91564b839fa0d5905fc1"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/alan-wake-2-seslendirme-v1.1/alan-wake-2-seslendirme-1.1.mfp",
+          "size": 437364350,
+          "sha256": "638161f93c3f4ddce40d66b4cf4789c29f036ed8d02191215e154112eae9589b"
         }
       },
       "installer": {
