@@ -1,6 +1,53 @@
 {
-  "catalogVersion": 438,
+  "catalogVersion": 439,
   "patches": [
+    {
+      "id": "days-gone-seslendirme",
+      "gameName": "Days Gone",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Salgın sonrası ölümün kol gezdiği Amerika'da motosiklet sür ve savaş. Bu açık dünya aksiyon-macera oyununda, yaşamak için bir neden arayan ve hayatta kalmak için savaşarak Bozuk Yol'da motosiklet süren bir başıboş ve ganimet avcısı Deacon St. John olarak oyna.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Korku",
+        "Hayatta kalma",
+        "Açık dünya",
+        "Nişancı",
+        "Hikâye odaklı",
+        "Çok oyunculu"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-29",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 1259420
+      },
+      "package": {
+        "url": null,
+        "size": 1111933569,
+        "sha256": "7bf988809874d0dca707e30256f2bfeee891c965b83e674c3e23cc2602253889",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/days-gone-seslendirme-v1.0/days-gone-seslendirme-1.0.mfp",
+          "size": 1111950561,
+          "sha256": "1edcf20c0893cae3b36bfe221174aa1f20a507d2d4955419f5073fa01832bdda"
+        }
+      },
+      "installer": null,
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "terraria-mobil",
       "gameName": "Terraria Mobil",
