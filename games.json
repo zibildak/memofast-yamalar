@@ -1,6 +1,49 @@
 {
-  "catalogVersion": 441,
+  "catalogVersion": 442,
   "patches": [
+    {
+      "id": "terminus-day-zero",
+      "gameName": "Terminus Day Zero",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Terminus: Day Zero, Terminus: Zombie Survivors dünyasında geçen ücretsiz, kısa bir zombi hayatta kalma macerasıdır. Salgının ilk gününde Daisy evde yalnızdır ve ölümler giderek yaklaşmaktadır. Saklanın, kapıları kapatın ve koşun.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Korku",
+        "Hayatta kalma",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-30",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4416390
+      },
+      "package": {
+        "url": null,
+        "size": 65906761,
+        "sha256": "b78f6ef324dd6c02a3f93ee9e26e6cc80e6a41b33969d97472f1707313615dba",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/terminus-day-zero-v1.0/terminus-day-zero-1.0.mfp",
+          "size": 65907785,
+          "sha256": "e4063060448a2268128425732c81b5791d7335d7542fbb9fc5fbefc4c141954d"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "days-gone-seslendirme",
       "gameName": "Days Gone",
