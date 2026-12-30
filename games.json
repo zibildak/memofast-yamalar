@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 440,
+  "catalogVersion": 441,
   "patches": [
     {
       "id": "days-gone-seslendirme",
@@ -1420,7 +1420,7 @@
       "gameName": "Blood Axe",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1433,8 +1433,8 @@
         "Souls-like"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-17",
-      "comingSoon": true,
+      "updatedAt": "2026-12-30",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1446,9 +1446,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 212748,
+        "sha256": "130b726bb3dbfe8068764a8854cac6547349c3f1b9c3c84ddd1b3541f8ad1009",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/blood-axe-v1.0/blood-axe-1.0.mfp",
+          "size": 212780,
+          "sha256": "071028d1b138abf5d11270c111ab86f99caa819cfea67e7f9148eac443ddfd65"
+        }
       },
       "installer": null,
       "mobile": null
