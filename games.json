@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 445,
+  "catalogVersion": 446,
   "patches": [
     {
       "id": "order-of-the-sinking-star",
@@ -4791,7 +4791,7 @@
       "gameName": "Dropnauts",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -4815,10 +4815,14 @@
         "steamAppId": 5533400
       },
       "package": {
-        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dropnauts-v1.0/dropnauts-1.0.zip",
+        "url": null,
         "size": 571133,
         "sha256": "aeef6493d04f8bfb9def982ba362aa871f4de8eb4329a38ca5f0eddb255d823a",
-        "sealed": null
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/dropnauts-v1.0/dropnauts-1.0.mfp",
+          "size": 571165,
+          "sha256": "fe5bf2d13d183dc5ee5def4a972e59238eea74182c7ef1c1441bc8f98edab9b6"
+        }
       },
       "installer": {
         "script": "kur.ps1",
