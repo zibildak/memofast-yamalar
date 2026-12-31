@@ -1,6 +1,47 @@
 {
-  "catalogVersion": 448,
+  "catalogVersion": 449,
   "patches": [
+    {
+      "id": "castlevania-belmont-s-curse",
+      "gameName": "Castlevania Belmont's Curse",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Crimson Curse - Kaderin Umutsuzlukta mı Yeşerecek, Yoksa Kurtuluşta mı? Castlevania: Dracula's Curse'ten 23 yıl sonra geçen bu hikâyede, KONAMI, Evil Empire ve Motion Twin'den yepyeni bir 2B Aksiyon-Keşif oyununda Rose Belmont'un macerasına eşlik et.",
+      "genres": [
+        "Aksiyon",
+        "RPG",
+        "Platform"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2027-01-01",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 4231820
+      },
+      "package": {
+        "url": null,
+        "size": 9637433,
+        "sha256": "282dc0e5bc045b6fc035bd6fc5f746cf42b1724e3556ddc1f8f103de9a1ad1de",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/castlevania-belmont-s-curse-v1.0/castlevania-belmont-s-curse-1.0.mfp",
+          "size": 9637609,
+          "sha256": "2536c35f59da6be3c7b5e17d91d9fd2ae521b05b0dac04e6c74c224a30da1b1a"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "order-of-the-sinking-star",
       "gameName": "Order of the Sinking Star",
