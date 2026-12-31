@@ -1,6 +1,48 @@
 {
-  "catalogVersion": 443,
+  "catalogVersion": 444,
   "patches": [
+    {
+      "id": "order-of-the-sinking-star",
+      "gameName": "Order of the Sinking Star",
+      "title": "Türkçe Yama",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Braid ve The Witness’ın yaratıcısı Jonathan Blow imzalı Order of the Sinking Star, büyülü ve gizemli bir dünyada geçen hikâye odaklı bir macera oyunudur. Özenle hazırlanmış, bağlantılı 1.000'den fazla bulmacayı çöz, oynanabilir eşsiz kahramanları keşfet, oyun mekaniklerinde ustalaş ve gizemi çöz.",
+      "genres": [
+        "Macera",
+        "Açık dünya",
+        "Bulmaca",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2026-12-31",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Dosya ekleme / değiştirme",
+        "Çeviren": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 499170
+      },
+      "package": {
+        "url": null,
+        "size": 161052,
+        "sha256": "e187b15786a34940973087d1ebf6fbe5d960bb17e47eae0ea0b009645e23b6a5",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/order-of-the-sinking-star-v1.0/order-of-the-sinking-star-1.0.mfp",
+          "size": 161084,
+          "sha256": "6c60eb31731723f0e0520bdd54ea320afaad58b7475525279fe6f0a7af309e40"
+        }
+      },
+      "installer": null,
+      "mobile": null
+    },
     {
       "id": "mewgenics",
       "gameName": "Mewgenics",
