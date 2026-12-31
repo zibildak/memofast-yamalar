@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 444,
+  "catalogVersion": 445,
   "patches": [
     {
       "id": "order-of-the-sinking-star",
@@ -2093,7 +2093,7 @@
       "gameName": "The Backrooms : Threshold",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -2117,10 +2117,14 @@
         "steamAppId": 4935330
       },
       "package": {
-        "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-backrooms-threshold-v1.0/the-backrooms-threshold-1.0.zip",
+        "url": null,
         "size": 181756,
         "sha256": "be342a86d7e418bc6a801d6ecb40c1a8c89f430b94223ef5d563c75cdd5b6ace",
-        "sealed": null
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/the-backrooms-threshold-v1.0/the-backrooms-threshold-1.0.mfp",
+          "size": 181788,
+          "sha256": "1d41f68d82d311efaaea8863f88e3bc0b4b58ad591688480723b4999d613fe9d"
+        }
       },
       "installer": null,
       "mobile": null
