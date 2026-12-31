@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 447,
+  "catalogVersion": 448,
   "patches": [
     {
       "id": "order-of-the-sinking-star",
@@ -5320,7 +5320,7 @@
       "id": "winter-whiskers",
       "gameName": "Winter Whiskers",
       "title": "Türkçe Yama",
-      "version": "1.2",
+      "version": "1.3",
       "tier": "pro",
       "cover": null,
       "hero": null,
@@ -5331,7 +5331,7 @@
         "Simülasyon"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-31",
       "comingSoon": false,
       "changelog": [],
       "info": {
@@ -5344,12 +5344,12 @@
       },
       "package": {
         "url": null,
-        "size": 319072690,
-        "sha256": "fcd792bb2d137a30e60b82fd36c3f4744720e1b60524895fd0c74dbae5ebf22d",
+        "size": 323830754,
+        "sha256": "57ad35dd3d05a9fa14d8bdeeafe1911caa2f3ff1c78b703450c3cd77c59a4c2e",
         "sealed": {
-          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/winter-whiskers-v1.2/winter-whiskers-1.2.mfp",
-          "size": 319077586,
-          "sha256": "a03b27f18863b56a123c917e9d756cf00712a7659a1e19b294d6f24eb78dc318"
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/winter-whiskers-v1.3/winter-whiskers-1.3.mfp",
+          "size": 323835714,
+          "sha256": "4d1798ec3cb0ba02b5e49228033d0caa3978b9bbd9e14035b8897395da5992b9"
         }
       },
       "installer": null,
