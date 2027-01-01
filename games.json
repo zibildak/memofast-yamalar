@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 452,
+  "catalogVersion": 453,
   "patches": [
     {
       "id": "red-dead-redemption-seslendirme",
@@ -3493,7 +3493,7 @@
       "gameName": "Salt and Soil: A Frontier Family Sim",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -3507,11 +3507,11 @@
         "İnşa etme"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-13",
-      "comingSoon": true,
+      "updatedAt": "2027-01-01",
+      "comingSoon": false,
       "changelog": [],
       "info": {
-        "Kurulum": "Dosya ekleme / değiştirme",
+        "Kurulum": "Oyun dosyasına işlenir",
         "Çeviren": "MemoFast ekibi"
       },
       "detect": {
@@ -3520,11 +3520,21 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 1648109,
+        "sha256": "4099f5c2be17f11d286b72264cfe5eae9704c3ffb1727542cc888595e10624ba",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/salt-and-soil-a-frontier-family-sim-v1.0/salt-and-soil-a-frontier-family-sim-1.0.mfp",
+          "size": 1648157,
+          "sha256": "381dcb0f9c176813a44fb76d5a3071a4eb7fad1abe152108d055e2eb456d7c58"
+        }
       },
-      "installer": null,
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
       "mobile": null
     },
     {
