@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 451,
+  "catalogVersion": 452,
   "patches": [
     {
       "id": "red-dead-redemption-seslendirme",
@@ -1685,7 +1685,7 @@
       "gameName": "Sort In Silence",
       "title": "Türkçe Yama",
       "version": "1.0",
-      "tier": "free",
+      "tier": "pro",
       "cover": null,
       "hero": null,
       "color": "#26352C",
@@ -1697,8 +1697,8 @@
         "Çok oyunculu"
       ],
       "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
-      "updatedAt": "2026-12-17",
-      "comingSoon": true,
+      "updatedAt": "2027-01-01",
+      "comingSoon": false,
       "changelog": [],
       "info": {
         "Kurulum": "Dosya ekleme / değiştirme",
@@ -1710,9 +1710,13 @@
       },
       "package": {
         "url": null,
-        "size": 0,
-        "sha256": "",
-        "sealed": null
+        "size": 35238120,
+        "sha256": "fd77b13f221da6554f9a54470564d8c663ac2ea359786361f8ea1f9930df0bf0",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/sort-in-silence-v1.0/sort-in-silence-1.0.mfp",
+          "size": 35238680,
+          "sha256": "402640508ddeb0f4671175333e4d320b335a94e7c5a730f310c9b910fd965813"
+        }
       },
       "installer": null,
       "mobile": null
