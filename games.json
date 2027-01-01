@@ -1,6 +1,56 @@
 {
-  "catalogVersion": 449,
+  "catalogVersion": 450,
   "patches": [
+    {
+      "id": "red-dead-redemption-seslendirme",
+      "gameName": "Red Dead Redemption",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Red Dead Redemption 2’nin öncülü olan ve büyük beğeni toplayan bu oyunun ilk PC sürümünde eski kanun kaçağı John Martson meşhur Van der Linde çetesinin son kalan üyelerinin peşine düşüyor.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Açık dünya",
+        "Nişancı",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2027-01-01",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2668510
+      },
+      "package": {
+        "url": null,
+        "size": 1505219092,
+        "sha256": "49a72d8d0c43dba04fc564526fb1b9b652d3a7bf324bfd583f7ca8cd231070f0",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/red-dead-redemption-seslendirme-v1.0/red-dead-redemption-seslendirme-1.0.mfp",
+          "size": 1505242084,
+          "sha256": "577049c87ee19f96e24d7877c440ab8947e18429dee9007e71658dc6c499c5e0"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "castlevania-belmont-s-curse",
       "gameName": "Castlevania Belmont's Curse",
