@@ -1,6 +1,55 @@
 {
-  "catalogVersion": 454,
+  "catalogVersion": 455,
   "patches": [
+    {
+      "id": "marvel-s-spider-man-2-seslendirme",
+      "gameName": "Marvel's Spider-Man 2",
+      "title": "Türkçe Dublaj",
+      "version": "1.0",
+      "tier": "pro",
+      "cover": null,
+      "hero": null,
+      "color": "#26352C",
+      "description": "",
+      "about": "Birlikte. Daha İyiye. Eleştirmenlerce beğenilen Spider-Man serisinin PC'deki heyecan verici bu bölümünde, Sembiyotun inanılmaz gücü, Peter Parker ve Miles Morales'i hayatlarını, arkadaşlıklarını ve koruma görevlerini dengelemeye çalışırken amansız bir kavgaya sürüklüyor.",
+      "genres": [
+        "Aksiyon",
+        "Macera",
+        "Açık dünya",
+        "Hikâye odaklı"
+      ],
+      "warning": "Bu yama orijinal oyuna sadık kalınarak hazırlandı; tüm ayrıntılar özenle ölçülüp oyuna uyumlu şekilde entegre edildi. Orijinal dosyalar yedeklenir, istediğin an tek tıkla geri alınır. Yine de her koşulda garanti verilemez; online oyunlarda hesap kısıtlaması (ban) riski olabilir.",
+      "updatedAt": "2027-01-02",
+      "comingSoon": false,
+      "changelog": [],
+      "info": {
+        "Kurulum": "Oyun dosyasına işlenir",
+        "Seslendirme": "MemoFast ekibi"
+      },
+      "detect": {
+        "mustExist": [],
+        "steamAppId": 2651280
+      },
+      "package": {
+        "url": null,
+        "size": 786353280,
+        "sha256": "a432134fbb395ac9fb5343629bf1cdd860d1fc3780a916d498ceb6a3f8f104c3",
+        "sealed": {
+          "url": "https://github.com/zibildak/memofast-yamalar/releases/download/marvel-s-spider-man-2-seslendirme-v1.0/marvel-s-spider-man-2-seslendirme-1.0.mfp",
+          "size": 786365296,
+          "sha256": "c531a6f15cf5366f1b6c12b3e56312b8636de0c5603fa427c68b10f0df06fa63"
+        }
+      },
+      "installer": {
+        "script": "kur.ps1",
+        "installArgs": "-Mode kur -Oyun \"{oyun}\"",
+        "uninstallArgs": "-Mode kaldir -Oyun \"{oyun}\"",
+        "env": {},
+        "watchFiles": []
+      },
+      "mobile": null,
+      "kind": "dublaj-oyun"
+    },
     {
       "id": "red-dead-redemption",
       "gameName": "Red Dead Redemption",
